@@ -1,0 +1,612 @@
+{
+  "charlottes-web": {
+    "title": "Charlotte’s Web",
+    "author": "E.B. White",
+    "cover_image": "covers/charlottes-web.jpg",
+    "grade": "4th Grade",
+    "lexile": "600L",
+    "arScore": "4.4",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/charlottes-web.json"
+  },
+  "because-of-winn-dixie": {
+    "title": "Because of Winn-Dixie",
+    "author": "Kate DiCamillo",
+    "cover_image": "covers/because-of-winn-dixie.jpg",
+    "grade": "4th Grade",
+    "lexile": "610L",
+    "arScore": "3.9",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/because-of-winn-dixie.json"
+  },
+  "tale-of-despereaux": {
+    "title": "The Tale of Despereaux",
+    "author": "Kate DiCamillo",
+    "cover_image": "covers/the-tale-of-despereaux.jpg",
+    "grade": "4th Grade",
+    "lexile": "670L",
+    "arScore": "4.7",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-tale-of-despereaux.json"
+  },
+  "sarah-plain-and-tall": {
+    "title": "Sarah, Plain and Tall",
+    "author": "Patricia MacLachlan",
+    "cover_image": "covers/sarah-plain-and-tall.jpg",
+    "grade": "4th Grade",
+    "lexile": "560L",
+    "arScore": "3.9",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/sarah-plain-and-tall.json"
+  },
+  "island-of-the-blue-dolphins": {
+    "title": "Island of the Blue Dolphins",
+    "author": "Scott O’Dell",
+    "cover_image": "covers/island-of-the-blue-dolphins.jpg",
+    "grade": "4th Grade",
+    "lexile": "1000L",
+    "arScore": "5.4",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/island-of-the-blue-dolphins.json"
+  },
+  "love-that-dog": {
+    "title": "Love That Dog",
+    "author": "Sharon Creech",
+    "cover_image": "covers/love-that-dog.jpg",
+    "grade": "4th Grade",
+    "lexile": "1010L",
+    "arScore": "4.5",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/love-that-dog.json"
+  },
+  "mixed-up-files": {
+    "title": "From the Mixed-Up Files of Mrs. Basil E. Frankweiler",
+    "author": "E.L. Konigsburg",
+    "cover_image": "covers/From-the-Mixed-Up-Files-of Mrs.-Basil-E.-Frankweiler.jpg",
+    "grade": "4th Grade",
+    "lexile": "700L",
+    "arScore": "4.7",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/From-the-Mixed-Up-Files-of Mrs.-Basil-E.-Frankweiler.json"
+  },
+  "edward-tulane": {
+    "title": "The Miraculous Journey of Edward Tulane",
+    "author": "Kate DiCamillo",
+    "cover_image": "covers/the-miraculous-journey-of-edward-tulane.jpg",
+    "grade": "4th Grade",
+    "lexile": "700L",
+    "arScore": "4.4",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-miraculous-journey-of-edward-tulane.json"
+  },
+  "shiloh": {
+    "title": "Shiloh",
+    "author": "Phyllis Reynolds Naylor",
+    "cover_image": "covers/shiloh.jpg",
+    "grade": "4th Grade",
+    "lexile": "890L",
+    "arScore": "4.4",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/shiloh.json"
+  },
+  "fried-worms": {
+    "title": "How to Eat Fried Worms",
+    "author": "Thomas Rockwell",
+    "cover_image": "covers/how-to-eat-fried-worms.jpg",
+    "grade": "4th Grade",
+    "lexile": "650L",
+    "arScore": "3.5",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/how-to-eat-fried-worms.json"
+  },
+  "wonder": {
+    "title": "Wonder",
+    "author": "R.J. Palacio",
+    "cover_image": "covers/wonder.jpg",
+    "grade": "5th Grade",
+    "lexile": "790L",
+    "arScore": "4.8",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/wonder.json"
+  },
+  "holes": {
+    "title": "Holes",
+    "author": "Louis Sachar",
+    "cover_image": "covers/holes.jpg",
+    "grade": "5th Grade",
+    "lexile": "660L",
+    "arScore": "4.6",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/holes.json"
+  },
+  "esperanza-rising": {
+    "title": "Esperanza Rising",
+    "author": "Pam Muñoz Ryan",
+    "cover_image": "covers/esperanza-rising.jpg",
+    "grade": "5th Grade",
+    "lexile": "750L",
+    "arScore": "5.3",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/esperanza-rising.json"
+  },
+  "watsons-birmingham": {
+    "title": "The Watsons Go to Birmingham – 1963",
+    "author": "Christopher Paul Curtis",
+    "cover_image": "covers/watsons-go-to-birmingham-1963.jpg",
+    "grade": "5th Grade",
+    "lexile": "920L",
+    "arScore": "5.0",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/watsons-go-to-birmingham-1963.json"
+  },
+  "bridge-to-terabithia": {
+    "title": "Bridge to Terabithia",
+    "author": "Katherine Paterson",
+    "cover_image": "covers/bridge-to-terabithia.jpg",
+    "grade": "5th Grade",
+    "lexile": "810L",
+    "arScore": "4.6",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/bridge-to-terabithia.json"
+  },
+  "war-saved-my-life": {
+    "title": "The War That Saved My Life",
+    "author": "Kimberly Brubaker Bradley",
+    "cover_image": "covers/the-war-that-saved-my-life.jpg",
+    "grade": "5th Grade",
+    "lexile": "580L",
+    "arScore": "4.1",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-war-that-saved-my-life.json"
+  },
+  "city-of-ember": {
+    "title": "The City of Ember",
+    "author": "Jeanne DuPrau",
+    "cover_image": "covers/the-city-of-ember.jpg",
+    "grade": "5th Grade",
+    "lexile": "680L",
+    "arScore": "5.0",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-city-of-ember.json"
+  },
+  "phantom-tollbooth": {
+    "title": "The Phantom Tollbooth",
+    "author": "Norton Juster",
+    "cover_image": "covers/the-phantom-tollbooth.jpg",
+    "grade": "5th Grade",
+    "lexile": "1000L",
+    "arScore": "4.9",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-phantom-tollbooth.json"
+  },
+  "number-the-stars": {
+    "title": "Number the Stars",
+    "author": "Lois Lowry",
+    "cover_image": "covers/number-the-stars.jpg",
+    "grade": "5th Grade",
+    "lexile": "670L",
+    "arScore": "4.5",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/number-the-stars.json"
+  },
+  "boy-back-class": {
+    "title": "The Boy at the Back of the Class",
+    "author": "Onjali Q. Raúf",
+    "cover_image": "covers/the-boy-at-the-back-of-the-class.jpg",
+    "grade": "5th Grade",
+    "lexile": "940L",
+    "arScore": "5.4",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/the-boy-at-the-back-of-the-class.json"
+  },
+  "The Night Diary": {
+    "title": "The Night Diary",
+    "author": "Veera Hiranandani",
+    "cover_image": "covers/The-Night-Diary.jpg",
+    "grade": "6th Grade",
+    "lexile": "700L",
+    "arScore": "4.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/The-Night-Diary.json"
+  },
+  "Percy Jackson and the Olympians: The Lightning Thief": {
+    "title": "Percy Jackson and the Olympians: The Lightning Thief",
+    "author": "Rick Riordan",
+    "cover_image": "covers/Percy-Jackson-and-the-Olympians.jpg",
+    "grade": "6th Grade",
+    "lexile": "740L",
+    "arScore": "4.7",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/Percy-Jackson-and-the-Olympians.json"
+  },
+  "wrinkle-in-time": {
+    "title": "A Wrinkle in Time",
+    "author": "Madeleine L’Engle",
+    "cover_image": "covers/a-wrinkle-in-time.jpg",
+    "grade": "6th Grade",
+    "lexile": "740L",
+    "arScore": "4.7",
+    "totalQuestions": 40,
+    "dataFile": "data/questions/a-wrinkle-in-time.json"
+  },
+  "hatchet": {
+    "title": "Hatchet",
+    "author": "Gary Paulsen",
+    "cover_image": "covers/hatchet.jpg",
+    "grade": "6th Grade",
+    "lexile": "1020L",
+    "arScore": "5.7",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/hatchet.json"
+  },
+  "tuck-everlasting": {
+    "title": "Tuck Everlasting",
+    "author": "Natalie Babbitt",
+    "cover_image": "covers/tuck-everlasting.jpg",
+    "grade": "6th Grade",
+    "lexile": "770L",
+    "arScore": "5.0",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/tuck-everlasting.json"
+  },
+  "giver": {
+    "title": "The Giver",
+    "author": "Lois Lowry",
+    "cover_image": "covers/the-giver.jpg",
+    "grade": "6th Grade",
+    "lexile": "760L",
+    "arScore": "5.7",
+    "totalQuestions": 59,
+    "dataFile": "data/questions/the-giver.json"
+  },
+  "walk-two-moons": {
+    "title": "Walk Two Moons",
+    "author": "Sharon Creech",
+    "cover_image": "covers/walk-two-moons.jpg",
+    "grade": "6th Grade",
+    "lexile": "770L",
+    "arScore": "4.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/walk-two-moons.json"
+  },
+  "anne-of-green-gables": {
+    "title": "Anne of Green Gables",
+    "author": "L.M. Montgomery",
+    "cover_image": "covers/anne-of-green-gables.jpg",
+    "grade": "6th Grade",
+    "lexile": "990L",
+    "arScore": "7.3",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/anne-of-green-gables.json"
+  },
+  "egypt-game": {
+    "title": "The Egypt Game",
+    "author": "Zilpha Keatley Snyder",
+    "cover_image": "covers/the-egypt-game.jpg",
+    "grade": "6th Grade",
+    "lexile": "1010L",
+    "arScore": "6.4",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-egypt-game.json"
+  },
+  "maniac-magee": {
+    "title": "Maniac Magee",
+    "author": "Jerry Spinelli",
+    "cover_image": "covers/maniac-magee.jpg",
+    "grade": "6th Grade",
+    "lexile": "820L",
+    "arScore": "4.7",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/maniac-magee.json"
+  },
+  "girl-who-drank-moon": {
+    "title": "The Girl Who Drank the Moon",
+    "author": "Kelly Barnhill",
+    "cover_image": "covers/the-girl-who-drank-the-moon.jpg",
+    "grade": "6th Grade",
+    "lexile": "640L",
+    "arScore": "4.8",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-girl-who-drank-the-moon.json"
+  },
+  "outsiders": {
+    "title": "The Outsiders",
+    "author": "S.E. Hinton",
+    "cover_image": "covers/the-outsiders.jpg",
+    "grade": "7th Grade",
+    "lexile": "750L",
+    "arScore": "4.7",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-outsiders.json"
+  },
+  "red-fern": {
+    "title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "cover_image": "covers/where-the-red-fern-grows.jpg",
+    "grade": "7th Grade",
+    "lexile": "700L",
+    "arScore": "4.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/where-the-red-fern-grows.json"
+  },
+  "fever-1793": {
+    "title": "Fever 1793",
+    "author": "Laurie Halse Anderson",
+    "cover_image": "covers/fever-1793.jpg",
+    "grade": "7th Grade",
+    "lexile": "580L",
+    "arScore": "4.6",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/fever-1793.json"
+  },
+  "Middle School: The Worst Years of My Life": {
+    "title": "Middle School: The Worst Years of My Life",
+    "author": "James Patterson",
+    "cover_image": "covers/middle-school-the-worst-years-of-my-life.jpg",
+    "grade": "6th Grade",
+    "lexile": "700L",
+    "arScore": "4.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/middle-school-the-worst-years-of-my-life.json"
+  },
+  "chains": {
+    "title": "Chains",
+    "author": "Laurie Halse Anderson",
+    "cover_image": "covers/chains.jpg",
+    "grade": "7th Grade",
+    "lexile": "780L",
+    "arScore": "5.2",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/chains.json"
+  },
+  "roll-of-thunder": {
+    "title": "Roll of Thunder, Hear My Cry",
+    "author": "Mildred D. Taylor",
+    "cover_image": "covers/roll-of-thunder-hear-my-cry.jpg",
+    "grade": "7th Grade",
+    "lexile": "920L",
+    "arScore": "5.7",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/roll-of-thunder-hear-my-cry.json"
+  },
+  "sounder": {
+    "title": "Sounder",
+    "author": "William H. Armstrong",
+    "cover_image": "covers/sounder.jpg",
+    "grade": "7th Grade",
+    "lexile": "900L",
+    "arScore": "5.3",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/sounder.json"
+  },
+  "long-walk-water": {
+    "title": "A Long Walk to Water",
+    "author": "Linda Sue Park",
+    "cover_image": "covers/a-long-walk-to-water.jpg",
+    "grade": "7th Grade",
+    "lexile": "720L",
+    "arScore": "5.0",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/a-long-walk-to-water.json"
+  },
+  "al-capone": {
+    "title": "Al Capone Does My Shirts",
+    "author": "Gennifer Choldenko",
+    "cover_image": "covers/al-capone-does-my-shirt.jpg",
+    "grade": "7th Grade",
+    "lexile": "600L",
+    "arScore": "3.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/al-capone-does-my-shirt.json"
+  },
+  "drums-girls-dangerous-pie": {
+    "title": "Drums, Girls, and Dangerous Pie",
+    "author": "Jordan Sonnenblick",
+    "cover_image": "covers/drums-girls-and-dangerous-pie.jpg",
+    "grade": "7th Grade",
+    "lexile": "940L",
+    "arScore": "5.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/drums-girls-and-dangerous-pie.json"
+  },
+  "hoot": {
+    "title": "Hoot",
+    "author": "Carl Hiaasen",
+    "cover_image": "covers/hoot.jpg",
+    "grade": "7th Grade",
+    "lexile": "760L",
+    "arScore": "5.2",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/hoot.json"
+  },
+  "to-kill-a-mockingbird": {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "cover_image": "covers/to-kill-a-mockingbird.jpg",
+    "grade": "8th Grade",
+    "lexile": "870L",
+    "arScore": "5.6",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/to-kill-a-mockingbird.json"
+  },
+  "animal-farm": {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "cover_image": "covers/animal-farm.jpg",
+    "grade": "8th Grade",
+    "lexile": "1170L",
+    "arScore": "7.3",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/animal-farm.json"
+  },
+  "hobbit": {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "cover_image": "covers/the-hobbit.jpg",
+    "grade": "8th Grade",
+    "lexile": "1000L",
+    "arScore": "6.6",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-hobbit.json"
+  },
+  "call-of-the-wild": {
+    "title": "Call of the Wild",
+    "author": "Jack London",
+    "cover_image": "covers/call-of-the-wild.jpg",
+    "grade": "8th Grade",
+    "lexile": "1010L",
+    "arScore": "8.0",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/call-of-the-wild.json"
+  },
+  "little-women": {
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "cover_image": "covers/little-women.jpg",
+    "grade": "8th Grade",
+    "lexile": "1300L",
+    "arScore": "7.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/little-women.json"
+  },
+  "diary-anne-frank": {
+    "title": "The Diary of Anne Frank",
+    "author": "Anne Frank",
+    "cover_image": "covers/the-diary-of-anne-frank.jpg",
+    "grade": "8th Grade",
+    "lexile": "1080L",
+    "arScore": "6.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-diary-of-anne-frank.json"
+  },
+  "tree-grows-brooklyn": {
+    "title": "A Tree Grows in Brooklyn",
+    "author": "Betty Smith",
+    "cover_image": "covers/a-tree-grows-in-brooklyn.jpg",
+    "grade": "8th Grade",
+    "lexile": "810L",
+    "arScore": "6.7",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/a-tree-grows-in-brooklyn.json"
+  },
+  "enders-game": {
+    "title": "Ender’s Game",
+    "author": "Orson Scott Card",
+    "cover_image": "covers/enders-game.jpg",
+    "grade": "8th Grade",
+    "lexile": "780L",
+    "arScore": "5.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/enders-game.json"
+  },
+  "i-am-malala": {
+    "title": "I Am Malala (Young Readers Edition)",
+    "author": "Malala Yousafzai",
+    "cover_image": "covers/i-am-malala.jpg",
+    "grade": "8th Grade",
+    "lexile": "830L",
+    "arScore": "5.9",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/i-am-malala.json"
+  },
+  "of-mice-and-men": {
+    "title": "Of Mice and Men",
+    "author": "John Steinbeck",
+    "cover_image": "covers/of-mice-and-men.jpg",
+    "grade": "8th Grade",
+    "lexile": "1070L",
+    "arScore": "4.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/of-mice-and-men.json"
+  },
+  "romeo-juliet": {
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "cover_image": "covers/romeo-and-juliet.jpg",
+    "grade": "9th Grade",
+    "lexile": "N/A",
+    "arScore": "8.6",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/romeo-and-juliet.json"
+  },
+  "odyssey": {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "cover_image": "covers/the-odyssey.jpg",
+    "grade": "9th Grade",
+    "lexile": "1130L",
+    "arScore": "10.3",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-odyssey.json"
+  },
+  "lord-of-the-flies": {
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "cover_image": "covers/lord-of-the-flies.jpg",
+    "grade": "9th Grade",
+    "lexile": "770L",
+    "arScore": "5.0",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/lord-of-the-flies.json"
+  },
+  "fahrenheit-451": {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "cover_image": "covers/fahrenheit-451.jpg",
+    "grade": "9th Grade",
+    "lexile": "890L",
+    "arScore": "5.2",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/fahrenheit-451.json"
+  },
+  "night": {
+    "title": "Night",
+    "author": "Elie Wiesel",
+    "cover_image": "covers/night.jpg",
+    "grade": "9th Grade",
+    "lexile": "570L",
+    "arScore": "5.4",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/night.json"
+  },
+  "book-thief": {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "cover_image": "covers/the-book-thief.jpg",
+    "grade": "9th Grade",
+    "lexile": "730L",
+    "arScore": "5.1",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-book-thief.json"
+  },
+  "things-fall-apart": {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "cover_image": "covers/things-fall-apart.jpg",
+    "grade": "9th Grade",
+    "lexile": "890L",
+    "arScore": "6.1",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/things-fall-apart.json"
+  },
+  "speak": {
+    "title": "Speak",
+    "author": "Laurie Halse Anderson",
+    "cover_image": "covers/speak.jpg",
+    "grade": "9th Grade",
+    "lexile": "670L",
+    "arScore": "4.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/speak.json"
+  },
+  "house-on-mango-street": {
+    "title": "The House on Mango Street",
+    "author": "Sandra Cisneros",
+    "cover_image": "covers/the-house-on-mango-street.jpg",
+    "grade": "9th Grade",
+    "lexile": "870L",
+    "arScore": "4.5",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-house-on-mango-street.json"
+  }
+}

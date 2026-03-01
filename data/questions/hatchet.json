@@ -1,0 +1,630 @@
+{
+  "title": "Hatchet",
+  "author": "Gary Paulsen",
+  "grade": "6th-7th Grade",
+  "lexile": "1020L",
+  "arLevel": "5.7",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the protagonist of Hatchet?",
+          "choices": [
+            "Brian Robeson",
+            "Derek Holtzer",
+            "Terry",
+            "Caleb O'Brien"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where is Brian traveling when the story begins?",
+          "choices": [
+            "From New York to Alaska",
+            "From New York to the Canadian oil fields",
+            "From Chicago to Florida",
+            "From Toronto to Montreal"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What gift does Brian’s mother give him before the flight?",
+          "choices": [
+            "A compass",
+            "A pocketknife",
+            "A hatchet",
+            "A whistle"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What happens to the pilot during the flight?",
+          "choices": [
+            "He falls asleep",
+            "He has a heart attack",
+            "He runs out of fuel",
+            "He jumps out"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does Brian crash-land the plane?",
+          "choices": [
+            "On a riverbank in the Canadian wilderness",
+            "On a highway near a town",
+            "In the ocean",
+            "On a snowy mountaintop"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is Brian’s main tool for survival after the crash?",
+          "choices": [
+            "Fishing line",
+            "A hatchet",
+            "A lighter",
+            "A rifle"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is 'the Secret' that Brian keeps thinking about?",
+          "choices": [
+            "His father's new job",
+            "His mother's new car",
+            "His mother's affair that led to the divorce",
+            "His failing grades"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What insects torment Brian repeatedly in the early days?",
+          "choices": [
+            "Bees",
+            "Mosquitoes and blackflies",
+            "Wasps",
+            "Ants"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What animal leaves quills in Brian’s leg and sparks the idea for fire?",
+          "choices": [
+            "Skunk",
+            "Porcupine",
+            "Hedgehog",
+            "Raccoon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Brian finally make fire?",
+          "choices": [
+            "By rubbing sticks together",
+            "With a magnifying glass",
+            "By striking the hatchet against stone to make sparks",
+            "With matches he finds"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What food does Brian first find in quantity that helps him survive?",
+          "choices": [
+            "Berries",
+            "Cattail roots",
+            "Turtle eggs",
+            "Fish"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where does Brian later find a steady source of protein he can dig up?",
+          "choices": [
+            "Bird nests in trees",
+            "Turtle eggs buried in sand",
+            "Rabbit warrens",
+            "Deer carcasses"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What simple weapon does Brian make to catch fish?",
+          "choices": [
+            "A bow and arrow",
+            "A net",
+            "A two‑pronged spear",
+            "A trap line"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What animal sprays Brian when he tries to protect his food?",
+          "choices": [
+            "Skunk",
+            "Bear",
+            "Wolverine",
+            "Moose"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What natural disaster later overturns Brian’s progress and flips the plane?",
+          "choices": [
+            "Earthquake",
+            "Hailstorm",
+            "Wildfire",
+            "Tornado"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does the pilot allow Brian to try the controls before the heart attack?",
+          "choices": [
+            "He wants a nap",
+            "He recognizes Brian’s anxiety and thinks a brief lesson might calm him",
+            "He is testing Brian for a future job",
+            "He needs to write in the logbook"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Brian’s repeated memory of 'the Secret' reveal about his emotional state?",
+          "choices": [
+            "He is indifferent to the divorce",
+            "He feels betrayed and confused, carrying anger and guilt he cannot voice",
+            "He is excited about a new family",
+            "He blames his father entirely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian begin calling himself 'not just Brian' but 'the new Brian' after making fire?",
+          "choices": [
+            "He decides to change his name legally",
+            "He recognizes a shift from panic to problem‑solving resilience",
+            "He wants to impress animals",
+            "He no longer misses home"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the moose attack symbolize in Brian’s journey?",
+          "choices": [
+            "Nature’s random danger that ignores human plans",
+            "A test Brian fails completely",
+            "The end of his hope",
+            "Punishment for taking eggs"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Brian stop daydreaming about rescue as often and start planning days?",
+          "choices": [
+            "He forgets his parents",
+            "He learns that focusing on one solvable task at a time keeps him alive and emotionally steady",
+            "He is sure rescue will never come",
+            "He wants to build a cabin"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Brian learn about hunger and 'the gut cherries'?",
+          "choices": [
+            "All berries are safe if washed",
+            "Trial and error teach him to read the land and accept mistakes without quitting",
+            "He should never eat plants",
+            "Hunger is imaginary"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Brian careful not to waste his hatchet?",
+          "choices": [
+            "It is a gift from his father",
+            "It is the only tool that reliably multiplies his abilities (fire, shelter, food)",
+            "It looks valuable",
+            "He fears wolves will steal it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian leave marks and signals near the lake?",
+          "choices": [
+            "To scare animals",
+            "To keep a record and increase the chance of being seen if a plane passes",
+            "For decoration",
+            "To map buried treasure"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Brian’s reaction to the bear at the berry patch show?",
+          "choices": [
+            "He is fearless now",
+            "He learns coexistence—back away, observe, and accept nature’s presence without needless aggression",
+            "He decides to hunt the bear",
+            "He abandons the area forever"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian fashion a bow and arrows even after catching fish with a spear?",
+          "choices": [
+            "He is bored",
+            "He understands ranged tools are more efficient and safer for hunting birds and small game",
+            "He wants souvenirs",
+            "He plans to trade with campers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the crash‑site visit for the survival pack reveal about his mindset?",
+          "choices": [
+            "He avoids hard tasks",
+            "He plans strategically and accepts long risks for long‑term gains",
+            "He wants to relive the worst moment",
+            "He expects to find people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian keep talking to himself in the wilderness?",
+          "choices": [
+            "He’s losing his mind",
+            "Self‑talk keeps him focused, organizes steps, and wards off panic",
+            "He practices speeches",
+            "He thinks animals understand English"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Brian’s patience at the fish pond indicate about his learning?",
+          "choices": [
+            "He gives up quickly",
+            "He observes patterns, adjusts techniques, and values small successes over luck",
+            "He chooses sleep over food",
+            "He stops using tools"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian store food even after daily catches improve?",
+          "choices": [
+            "He fears getting lazy",
+            "He anticipates scarcity and bad weather, adopting the long view common to wilderness survivors",
+            "He wants to brag",
+            "He is preparing to sell it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the deeper reason Brian rejects eating all the turtle eggs at once?",
+          "choices": [
+            "He dislikes eggs",
+            "He learns restraint and planning, spreading nutrition over days for stability",
+            "He thinks they are poisonous",
+            "He saves them for guests"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Paulsen structure early chapters to mirror Brian’s panic?",
+          "choices": [
+            "Long descriptive paragraphs with no action",
+            "Short sentences, sensory overload, and immediate problems that crowd out reflection",
+            "Flashbacks only",
+            "Dialogue‑heavy scenes with many characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What role does the hatchet play as a symbol?",
+          "choices": [
+            "It symbolizes money and status",
+            "It symbolizes human ingenuity and the thin line between vulnerability and capability",
+            "It symbolizes violence only",
+            "It symbolizes luck"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the setting (northern lake, dense forest, changing weather) function thematically?",
+          "choices": [
+            "As a neutral backdrop",
+            "As an indifferent force that demands humility, observation, and adaptation",
+            "As a villain with plans",
+            "As a paradise without risk"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the tornado sequence placed late in the novel?",
+          "choices": [
+            "To reset stakes, testing whether Brian’s habits and mindset—not just luck—can rebuild what’s lost",
+            "To introduce a new villain",
+            "To force him to move to a town",
+            "To end the story abruptly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Brian’s relationship to time change?",
+          "choices": [
+            "He counts only hours",
+            "He shifts from clock time to task time, measuring days by successes like firewood, food, and repairs",
+            "He keeps a strict hourly log",
+            "He stops noticing time entirely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does discovering the survival pack not solve everything at once?",
+          "choices": [
+            "It is empty",
+            "Tools help, but mindset and skills still determine outcomes; equipment is only as good as the user",
+            "He loses it in the lake",
+            "Animals steal it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Brian’s view of animals evolve?",
+          "choices": [
+            "From enemies to resources only",
+            "From fear to respect; he accepts a shared landscape with boundaries",
+            "He becomes a vegetarian",
+            "He domesticates most animals"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In what way does the narrative use repetition (remembering steps, checking fire) to build theme?",
+          "choices": [
+            "To pad the word count",
+            "To show that survival is habit—discipline and routine protect against panic and mistakes",
+            "To confuse readers",
+            "To hide time jumps"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How is the rescue ultimately triggered?",
+          "choices": [
+            "A scheduled pickup",
+            "An emergency transmitter in the survival pack that a passing pilot detects",
+            "A forest ranger’s patrol",
+            "Bright smoke signals"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Brian’s first successful hunt portrayed with mixed feelings?",
+          "choices": [
+            "He regrets trying",
+            "The scene respects life taken for food, showing gravity rather than triumphal violence",
+            "He becomes sick permanently",
+            "It was illegal"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Brian’s internal narration shift from beginning to end?",
+          "choices": [
+            "From confident to confused",
+            "From scattered panic to measured analysis with intentional decisions",
+            "From silent to talkative",
+            "It does not change"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of Brian cleaning and organizing the shelter repeatedly?",
+          "choices": [
+            "He is bored",
+            "Order gives control and calm, turning a dangerous place into a livable home",
+            "He wants visitors",
+            "It prevents rain"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Brian consider the bow and arrow one of his greatest achievements?",
+          "choices": [
+            "It looks impressive",
+            "It converts knowledge, patience, and iteration into a reliable food source, proving learned skill over luck",
+            "It was easy",
+            "It scares predators forever"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper conflict underlies Brian’s survival story?",
+          "choices": [
+            "Choosing colleges",
+            "A boy grappling with divorce, identity, and self‑trust while confronting a world that will not bend to feelings",
+            "A political conspiracy",
+            "A treasure hunt"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel treat technology after the survival pack appears?",
+          "choices": [
+            "Tech is always superior to skill",
+            "Tech is helpful but not a substitute for awareness; tools amplify, they do not replace, human judgment",
+            "Skill is useless now",
+            "Brian discards his tools"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Paulsen center the novel on a single character alone in the wild?",
+          "choices": [
+            "To reduce dialogue costs",
+            "To focus readers on problem‑solving, grit, and introspection without distractions",
+            "To avoid creating other characters",
+            "To make the book shorter"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the author likely want readers to feel about wilderness?",
+          "choices": [
+            "It is a theme park",
+            "Respect and humility—beauty coupled with real risk that demands preparation",
+            "Hatred",
+            "Indifference"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include realistic failures (missing fish, wrong berries, smoke in eyes)?",
+          "choices": [
+            "For slapstick humor",
+            "To teach that learning is iterative; mistakes are data, not doom",
+            "To embarrass Brian",
+            "To fill pages"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the purpose of keeping 'the Secret' present throughout?",
+          "choices": [
+            "To distract readers",
+            "To tie outer survival to inner honesty, showing emotional burdens that cannot be solved with tools",
+            "To hide clues for a sequel",
+            "To make adults look bad"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end the book with a quick rescue after the transmitter activates?",
+          "choices": [
+            "To avoid writing an ending",
+            "To underline that change is internal—Brian’s growth matters more than the logistics of getting home",
+            "To set up a cliffhanger",
+            "To please pilots"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel encourage real‑world preparedness for readers?",
+          "choices": [
+            "By discouraging outdoor activity",
+            "By modeling calm checklists, observation, and respect for tools and environment",
+            "By endorsing reckless risk",
+            "By suggesting luck controls outcomes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why depict the moose and tornado as impersonal forces rather than villains?",
+          "choices": [
+            "To avoid suspense",
+            "To show nature acts without malice; survival means adapting, not taking revenge",
+            "To keep the rating low",
+            "To introduce fantasy elements"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What authorial aim is served by detailed sensory descriptions (smell of smoke, feel of quills, taste of berries)?",
+          "choices": [
+            "Random decoration",
+            "Immersion that helps readers practice empathy by 'being there' through the senses",
+            "To lengthen chapters",
+            "To replace plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why show Brian returning to everyday life changed?",
+          "choices": [
+            "To show nothing mattered",
+            "To suggest resilience transfers—habits of attention and patience apply back home",
+            "To criticize cities",
+            "To forget the wilderness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message about agency does Hatchet offer to middle‑grade readers?",
+          "choices": [
+            "Adults fix problems",
+            "Focused choices, practice, and perseverance can transform fear into capability",
+            "Luck is everything",
+            "Give up when plans fail"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why keep the prose lean and direct?",
+          "choices": [
+            "To mimic Brian’s clarity under pressure and keep tension brisk for young readers",
+            "To hide themes",
+            "To make it childish",
+            "To reduce vocabulary"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel balance realism with hope?",
+          "choices": [
+            "By giving Brian superpowers",
+            "By showing hard setbacks alongside problem‑solving victories that are earned, not magical",
+            "By removing danger",
+            "By adding comic sidekicks"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the pedagogical value of Hatchet in classrooms?",
+          "choices": [
+            "It discourages science",
+            "It promotes inquiry, cause‑and‑effect reasoning, and reflective writing about perseverance",
+            "It focuses on fantasy tropes",
+            "It replaces lab safety"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why avoid making the divorce storyline the sole focus?",
+          "choices": [
+            "It is unimportant",
+            "To show multiple strands of growth—emotional honesty and practical competence—can develop together",
+            "To keep parents from complaining",
+            "To hide the theme"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What reader action does the author likely hope to inspire?",
+          "choices": [
+            "Ignoring challenges",
+            "Trying new skills thoughtfully, respecting nature, and reflecting on how we respond to stress",
+            "Mocking mistakes",
+            "Avoiding teamwork"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

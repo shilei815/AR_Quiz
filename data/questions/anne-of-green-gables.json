@@ -1,0 +1,630 @@
+{
+  "title": "Anne of Green Gables",
+  "author": "L. M. Montgomery",
+  "grade": "6th-7th Grade",
+  "lexile": "990L",
+  "arLevel": "4.5",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Why do Matthew and Marilla originally send for a child from the asylum?",
+          "choices": [
+            "To adopt a baby girl",
+            "To help Matthew with farm work at Green Gables",
+            "To keep Marilla company while she sews",
+            "To expand their family for social standing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What mistake leads to Anne being sent instead of a boy?",
+          "choices": [
+            "A wrong letter from the stationmaster",
+            "A mix-up at the orphanage that assigns Anne to them",
+            "Anne boards the train without permission",
+            "Marilla requests a girl by accident"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Anne’s full name as she proudly introduces herself?",
+          "choices": [
+            "Anne Shirley",
+            "Anne Cuthbert",
+            "Anne Blythe",
+            "Anne Barry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which town do Matthew and Marilla live near?",
+          "choices": [
+            "White Sands",
+            "Carmody",
+            "Avonlea on Prince Edward Island",
+            "Charlottetown"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What physical feature of herself does Anne dislike most at the beginning?",
+          "choices": [
+            "Her freckles",
+            "Her red hair",
+            "Her height",
+            "Her thinness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who becomes Anne’s “bosom friend”?",
+          "choices": [
+            "Diana Barry",
+            "Ruby Gillis",
+            "Jane Andrews",
+            "Josie Pye"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What nickname does Gilbert Blythe call Anne that angers her?",
+          "choices": [
+            "Carrots",
+            "Red mop",
+            "Cherry top",
+            "Ginger"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Anne break her slate over Gilbert’s head?",
+          "choices": [
+            "He mocks her family",
+            "He steals her book",
+            "He insults her hair by calling her 'Carrots' in class",
+            "He pulls her braid"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What happens at Diana’s first tea with Anne?",
+          "choices": [
+            "They drink raspberry cordial by accident and Diana becomes ill",
+            "They forget to add sugar",
+            "A cat spills the teapot",
+            "They quarrel over school"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who saves Minnie May during her croup illness?",
+          "choices": [
+            "Marilla",
+            "Rachel Lynde",
+            "Anne using instructions she recalls",
+            "Gilbert with a doctor"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Anne try to dye her hair with, causing a disaster?",
+          "choices": [
+            "Walnut stain",
+            "Store-bought dye that turns it green",
+            "Beet juice",
+            "Soot and oil"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What prized accessory does Matthew buy for Anne?",
+          "choices": [
+            "A lace collar",
+            "A puff-sleeved dress",
+            "A straw hat with flowers",
+            "A silver brooch"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the outspoken neighbor who often advises Marilla?",
+          "choices": [
+            "Mrs. Barry",
+            "Rachel Lynde",
+            "Mrs. Allan",
+            "Aunt Josephine"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of the minister’s wife who befriends Anne?",
+          "choices": [
+            "Mrs. Allan",
+            "Mrs. Spencer",
+            "Mrs. Lynde",
+            "Mrs. Barry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which place name does Anne give to the avenue of blooming trees?",
+          "choices": [
+            "Lovers’ Lane",
+            "The White Way of Delight",
+            "Idlewild",
+            "Violet Vale"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Anne’s vivid imagination most often help her do?",
+          "choices": [
+            "Avoid chores and responsibilities",
+            "Transform hardship into hope and beauty, making ordinary life feel meaningful",
+            "Impress teachers with false stories",
+            "Win arguments with Rachel Lynde"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Marilla, initially strict, begin to soften toward Anne?",
+          "choices": [
+            "Anne never makes mistakes again",
+            "Anne’s earnest honesty, kindness, and gratitude slowly win Marilla’s trust and affection",
+            "Marilla wants Matthew to be happy, so she pretends to like Anne",
+            "Rachel Lynde tells her to"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Anne’s rivalry with Gilbert mainly reveal about her character?",
+          "choices": [
+            "She cannot forgive anyone",
+            "She is fiercely proud and sensitive but capable of growth and reconciliation",
+            "She dislikes boys entirely",
+            "She wants to leave school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Anne’s friendship with Diana function as a theme?",
+          "choices": [
+            "It shows school popularity rules",
+            "It illustrates chosen family, loyalty, and mutual encouragement in growing up",
+            "It highlights jealousy between neighbors",
+            "It warns against imagination"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Anne devastated by the hair-dye incident beyond simple vanity?",
+          "choices": [
+            "She fears Marilla will punish her harshly",
+            "Her red hair symbolizes the shame she wants to escape, and the failed change feels like fate denying her belonging",
+            "She worries Gilbert will laugh again",
+            "She hates stores"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Matthew’s quiet support of Anne (like buying the dress) suggest?",
+          "choices": [
+            "He wants her to stop school",
+            "He values Anne’s happiness and individuality even when Marilla focuses on practicality",
+            "He dislikes Marilla’s rules",
+            "He wants to move to town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Rachel Lynde eventually respect Anne deeply?",
+          "choices": [
+            "Anne becomes famous",
+            "Anne flatters her frequently",
+            "Anne’s courage, quick repentance, and steady helpfulness prove her character over time",
+            "Anne gives her gifts"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the cordial incident teach about adult judgment?",
+          "choices": [
+            "Adults never make mistakes",
+            "Strict rules always protect children",
+            "Well-meaning adults can err, and forgiveness can restore trust",
+            "Children should refuse visits"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme emerges from Anne’s academic perseverance?",
+          "choices": [
+            "Competition is harmful",
+            "Education provides agency, confidence, and a path to independence",
+            "Only boys should study algebra",
+            "Grades determine worth"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Josephine Barry’s opinion of Anne change, and what does that indicate?",
+          "choices": [
+            "She remains skeptical, showing adults never change",
+            "She grows fond of Anne after witnessing her sincerity and spirit, suggesting first impressions can be revised",
+            "She moves away to avoid Anne",
+            "She only tolerates Anne for Diana’s sake"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Anne embarrassed by her plain clothes early on?",
+          "choices": [
+            "She dislikes sewing",
+            "She thinks appearance determines acceptance and fears her imagination cannot compensate for poverty",
+            "She wants to be a fashion designer",
+            "Her friends tease her constantly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Gilbert’s consistent respect for Anne over the years imply?",
+          "choices": [
+            "He wants to defeat her",
+            "He admires her intelligence and integrity, even when she snubs him",
+            "He plans to leave Avonlea",
+            "He dislikes competition"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Marilla’s faith influence her parenting of Anne?",
+          "choices": [
+            "She uses it to shame Anne",
+            "Her faith guides her toward discipline mixed with compassion and truthfulness",
+            "She ignores it",
+            "It makes her avoid Rachel Lynde"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Anne’s apology to Rachel after their first quarrel reveal?",
+          "choices": [
+            "She is manipulative",
+            "She understands relationships matter more than pride and learns to govern her temper through humility",
+            "She wants a reward",
+            "She fears losing Diana"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is emphasized by the Avonlea community’s involvement in one another’s lives?",
+          "choices": [
+            "Nosiness destroys all friendship",
+            "Small communities can be intrusive yet nurturing, shaping character through shared accountability",
+            "Only gossip matters",
+            "Independence is impossible"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How do Matthew and Marilla symbolize complementary forms of love for Anne?",
+          "choices": [
+            "Both enforce the same strict rules",
+            "Matthew offers gentle affirmation while Marilla offers steadiness and moral guidance, creating a balanced home",
+            "Both spoil Anne equally to make up for the past",
+            "Both are distant but fair"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper significance does Green Gables hold for Anne beyond shelter?",
+          "choices": [
+            "It is near school",
+            "It is the first place she feels chosen, safe, and loved; it becomes the root of her identity and imagination",
+            "It has the best garden in Avonlea",
+            "It helps her win prizes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Anne’s tendency to dramatize events serve her growth?",
+          "choices": [
+            "It embarrasses her beyond repair",
+            "It allows her to reflect, make meaning, and later laugh at herself—turning errors into lessons",
+            "It stops her from studying",
+            "It loses her friends"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the Lake of Shining Waters more than a fancy name?",
+          "choices": [
+            "It makes maps confusing",
+            "Naming places helps Anne claim beauty in a world that once overlooked her, reshaping environment through language",
+            "It annoys Rachel Lynde",
+            "It hides a secret"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In what way does the slate-breaking incident echo throughout the book?",
+          "choices": [
+            "It ruins school forever",
+            "It initiates a long arc of pride, misunderstanding, and eventual reconciliation that matures both Anne and Gilbert",
+            "It causes Anne to leave Avonlea",
+            "It forces Mr. Phillips to resign"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Anne’s success at Queen’s Academy thematically important?",
+          "choices": [
+            "It proves she is better than everyone",
+            "It demonstrates diligence and maturing priorities, showing imagination and scholarship can coexist",
+            "It keeps her away from Avonlea forever",
+            "It makes Gilbert jealous"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the puff-sleeved dress represent in Anne’s development?",
+          "choices": [
+            "Materialism",
+            "A symbol that she is seen and cherished for who she is, not merely corrected",
+            "A bribe to behave",
+            "A fashion trend only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the raspberry cordial mistake work as structural irony?",
+          "choices": [
+            "Readers know it is wine while Anne does not, creating humorous but consequential misunderstanding about responsibility and intent",
+            "There is no irony",
+            "It was planned by Rachel",
+            "It shows Diana lied"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Anne’s rescue of Minnie May a pivotal community moment?",
+          "choices": [
+            "It flatters the Barrys",
+            "It redeems the earlier mistake and earns trust by turning knowledge and courage into service",
+            "It impresses Mr. Phillips",
+            "It helps her get a prize"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper idea lies in Anne’s struggle with vanity?",
+          "choices": [
+            "Vanity is always a sin",
+            "Anne learns to value inner character while still enjoying beauty, achieving balance instead of denial",
+            "Vanity helps her win friends",
+            "Appearance determines destiny"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Josie Pye function in contrast to Anne?",
+          "choices": [
+            "She supports Anne always",
+            "Her pettiness and needling highlight Anne’s efforts to grow in generosity and self-control",
+            "She is a mentor figure",
+            "She disappears from the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Mr. Phillips’s classroom problematic for Anne’s growth?",
+          "choices": [
+            "He assigns too much math",
+            "Favoritism and humiliation undercut true learning, pushing Anne to seek better examples and self-discipline",
+            "He makes lessons too easy",
+            "He lets students lead"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the narrative effect of Anne’s letters and recitations?",
+          "choices": [
+            "They slow the plot",
+            "They give readers access to her voice and values, while advancing themes of expression and community recognition",
+            "They replace dialogue entirely",
+            "They mock education"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Anne handle jealousy as Diana spends time with others?",
+          "choices": [
+            "She ends the friendship",
+            "She dramatizes feelings, then chooses trust and generosity, strengthening the friendship",
+            "She gossips to Rachel Lynde",
+            "She leaves school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Anne eventually reconcile with Gilbert?",
+          "choices": [
+            "They are forced by Marilla",
+            "Maturation and shared academic respect dissolve old pride, allowing friendship and cooperation to grow",
+            "She wants his notes",
+            "He apologizes publicly in church"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why does Montgomery make Anne an orphan with a difficult past?",
+          "choices": [
+            "To make her mysterious and perfect",
+            "To evoke sympathy while exploring resilience, imagination, and found family as healing forces",
+            "To shorten the story",
+            "To make her dependent on Diana for housing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does Anne’s imagination serve in the narrative design?",
+          "choices": [
+            "To distract from the plot",
+            "To add humor and show how hope reframes hardship into beauty without denying reality",
+            "To confuse the reader about setting",
+            "To skip character development"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Rachel Lynde’s blunt criticism early on?",
+          "choices": [
+            "For comic insult only",
+            "To test Anne’s temper and begin her journey from impulsiveness toward humility and empathy",
+            "To set Rachel as the villain",
+            "To create a courtroom scene"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the novel balance sentiment with comedy?",
+          "choices": [
+            "To keep the chapters short",
+            "To mirror real family life where laughter and sorrow live together, making growth believable for young readers",
+            "To qualify as satire",
+            "To hide serious themes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why give Avonlea such a strong communal presence?",
+          "choices": [
+            "To limit the number of scenes at Green Gables",
+            "To show how communities shape identity, offer accountability, and transmit values",
+            "To ridicule small towns",
+            "To create obstacles for romance"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author emphasizing by framing education as both competitive and cooperative?",
+          "choices": [
+            "Competition is the only virtue",
+            "Learning thrives when excellence meets mutual respect, inviting characters to uplift one another",
+            "Only the top student matters",
+            "Cooperation ruins ambition"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Montgomery linger on nature imagery (e.g., White Way of Delight)?",
+          "choices": [
+            "Tourism promotion",
+            "To celebrate the restorative power of beauty and language in healing Anne’s spirit",
+            "To fill page count",
+            "To hide plot gaps"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Aunt Josephine’s changing view of Anne?",
+          "choices": [
+            "To add a wealthy antagonist",
+            "To show how frank adults can be won by authenticity and courage, challenging class-based assumptions",
+            "To remove Diana from scenes",
+            "To provide gifts only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the purpose of the puff-sleeve dress episode in authorial terms?",
+          "choices": [
+            "Product placement",
+            "To validate Anne’s longing to be seen and to critique strict utilitarianism through a tender act of generosity",
+            "To mock fashion",
+            "To set up a prank"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end the novel with Anne choosing to stay at Green Gables after Matthew’s death?",
+          "choices": [
+            "To show she fears the world",
+            "To emphasize gratitude, duty, and love—maturity means choosing service to family and community without abandoning dreams",
+            "To avoid writing new settings",
+            "To punish Anne for ambition"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Gilbert offered as both rival and ally?",
+          "choices": [
+            "To confuse readers about genre",
+            "To model healthy competition maturing into collaboration and respect",
+            "To eliminate other classmates",
+            "To add random conflict"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why portray Marilla’s emotional reserve so carefully?",
+          "choices": [
+            "To make her unsympathetic",
+            "To highlight that love can be steady and undemonstrative yet profound, broadening the definition of care",
+            "To make Anne cry more",
+            "To set up a sequel twist"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Montgomery use episodic chapters (scrapes and triumphs)?",
+          "choices": [
+            "To mimic magazine serialization and to show character growth via small choices that accumulate meaning",
+            "To avoid a single plot",
+            "To pad the length",
+            "To spotlight side characters only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What effect does giving Anne a strong moral imagination have on readers?",
+          "choices": [
+            "It teaches exaggeration",
+            "It invites readers to practice empathy—imagining others’ feelings to guide kinder choices",
+            "It replaces rules",
+            "It discourages study"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the story avoid a grand romantic resolution for Anne?",
+          "choices": [
+            "Romance is banned",
+            "To keep focus on Bildung—self-discovery, education, and family bonds—rather than fast wish-fulfillment",
+            "To end abruptly",
+            "To set up a cliffhanger only"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

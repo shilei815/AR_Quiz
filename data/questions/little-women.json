@@ -1,0 +1,630 @@
+{
+  "title": "Little Women",
+  "author": "Louisa May Alcott",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is the family name of the four main sisters in Little Women?",
+          "choices": [
+            "Bennett",
+            "March",
+            "Laurence",
+            "Brooke"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which four sisters are the main characters in the story?",
+          "choices": [
+            "Meg, Jo, Beth, and Amy",
+            "Meg, Jane, Lizzy, and Amy",
+            "Jo, Beth, Mary, and Amy",
+            "Meg, Jo, Beth, and Mary"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "During which major war is Little Women set?",
+          "choices": [
+            "The American Civil War",
+            "The Revolutionary War",
+            "World War I",
+            "The War of 1812"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where is Mr. March at the beginning of the novel?",
+          "choices": [
+            "Working at a bank in town",
+            "Serving as a chaplain in the army far from home",
+            "Traveling in Europe with Laurie",
+            "Living with Aunt March permanently"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the March sisters call their mother?",
+          "choices": [
+            "Mama",
+            "Mother",
+            "Marmee",
+            "Auntie"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which sister is most interested in writing stories and plays?",
+          "choices": [
+            "Meg",
+            "Jo",
+            "Beth",
+            "Amy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which sister is shy, gentle, and loves to play the piano?",
+          "choices": [
+            "Meg",
+            "Jo",
+            "Beth",
+            "Amy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which sister is artistic and dreams of becoming a famous painter?",
+          "choices": [
+            "Meg",
+            "Jo",
+            "Beth",
+            "Amy"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which sister is the oldest and most concerned with being proper and ladylike?",
+          "choices": [
+            "Meg",
+            "Jo",
+            "Beth",
+            "Amy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is the rich boy who lives next door to the March family?",
+          "choices": [
+            "John Brooke",
+            "Fred Vaughn",
+            "Laurie (Theodore Laurence)",
+            "Professor Bhaer"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is Laurie\u2019s wealthy grandfather?",
+          "choices": [
+            "Mr. Laurence",
+            "Mr. Brooke",
+            "Mr. March",
+            "Mr. Vaughn"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who becomes Meg\u2019s husband?",
+          "choices": [
+            "Laurie",
+            "Mr. March",
+            "John Brooke, Laurie\u2019s tutor",
+            "Professor Bhaer, Jo\u2019s friend"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What serious illness does Beth contract after visiting a poor family with sick children?",
+          "choices": [
+            "Influenza",
+            "Scarlet fever",
+            "Measles",
+            "Pneumonia"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Amy do to Jo\u2019s manuscript of stories when she is angry and wants revenge?",
+          "choices": [
+            "She hides it in Aunt March\u2019s house",
+            "She mails it to a publisher without asking",
+            "She tears it up and burns it in the fire",
+            "She gives it to Laurie to read aloud"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where does Jo eventually travel to focus on her writing and gain independence?",
+          "choices": [
+            "New York City to work as a governess and sell stories",
+            "London to visit wealthy relatives",
+            "California to join her father",
+            "Paris to study art"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Jo\u2019s frustration about not being able to fight in the war suggest about her personality?",
+          "choices": [
+            "She prefers to stay home and avoid challenges",
+            "She wishes she could be brave and active like a soldier instead of being limited by society\u2019s expectations for girls",
+            "She dislikes her father for going to war",
+            "She does not care about the war at all"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is suggested by the March family giving up their Christmas breakfast for the Hummel family?",
+          "choices": [
+            "Charity and selflessness bring true joy, even when a family has very little to share",
+            "Christmas is only about gifts and food",
+            "Helping others always leads to rewards of money",
+            "Families should never give anything away"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can we infer about Meg when she feels embarrassed by her simple clothes at the Moffats\u2019 party?",
+          "choices": [
+            "She is always proud and selfish",
+            "She deeply wishes for wealth and finery but also struggles with knowing those desires may not match her values",
+            "She thinks her family is not good enough for her",
+            "She plans to leave her home immediately"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Jo\u2019s temper and her difficulty in controlling it suggest about a central struggle in her character?",
+          "choices": [
+            "She is perfect and never makes mistakes",
+            "She knows her anger can hurt others and must learn patience and self-control as part of growing up",
+            "She wants to be feared by her sisters",
+            "She enjoys causing arguments"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is shown when Beth repeatedly finds happiness in small acts of kindness and simple music?",
+          "choices": [
+            "Wealth and fame are the only paths to joy",
+            "A quiet, loving spirit can make an ordinary life meaningful and beautiful",
+            "Shyness is always a weakness",
+            "Children should not help at home"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Amy\u2019s desire to marry someone rich not presented as completely silly or wrong?",
+          "choices": [
+            "The book suggests that women cannot work at all",
+            "The story acknowledges that women had limited choices, and Amy is practical about wanting stability, even as she learns to value character over money",
+            "The author believes only rich people are good",
+            "Amy never changes her mind"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Laurie\u2019s early behavior around the March girls suggest about his need for family?",
+          "choices": [
+            "He only wants people to admire his wealth",
+            "He loves playing tricks on them to feel superior",
+            "He feels lonely in his large house and longs to be part of a warm, active family like the Marches",
+            "He dislikes noise and laughter"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What can we infer from Jo refusing Laurie\u2019s marriage proposal, even though she loves him as a friend?",
+          "choices": [
+            "She secretly hates Laurie",
+            "She fears leaving home for any reason",
+            "She understands that their personalities would clash in marriage and that their relationship works better as deep friendship",
+            "She wants to punish Laurie for past mistakes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is suggested by the different paths the four sisters take\u2014marriage, art, teaching, and home life?",
+          "choices": [
+            "There is only one correct path for all women",
+            "Each person must discover her own way to a good life, and success can look different for different people",
+            "Work outside the home is always wrong",
+            "Marriage is the only happy ending"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Beth\u2019s reaction to her illness and approaching death suggest about her character?",
+          "choices": [
+            "She is bitter and angry at everyone",
+            "She is quietly accepting, thinking more about the comfort of her family than her own fear",
+            "She refuses to speak to her sisters",
+            "She enjoys the attention and fuss"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can we infer when Jo eventually opens a school for boys at Plumfield with Professor Bhaer?",
+          "choices": [
+            "She gives up her dreams completely",
+            "She finds a way to combine her love of stories, children, and independence into a meaningful life",
+            "She no longer enjoys learning",
+            "She does it only for the money"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is suggested when Marmee tells the girls that they each have a \"burden\" or weakness to overcome?",
+          "choices": [
+            "People never change, so they should not try",
+            "Everyone has a character flaw that can be faced and improved with effort and love",
+            "Only children have faults",
+            "Weaknesses should be ignored"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can we infer about Meg when she learns to be content as a poor minister\u2019s wife?",
+          "choices": [
+            "She stops caring about her family",
+            "She discovers that love, partnership, and simple comforts mean more to her than fancy clothes and parties",
+            "She regrets marrying John Brooke",
+            "She plans to leave him for a richer man"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Amy\u2019s growth from a vain child into a considerate young woman suggest?",
+          "choices": [
+            "People are born selfish and cannot change",
+            "Growing up means pretending to be kind even if you are not",
+            "People can mature, learn from mistakes, and choose to become more thoughtful and generous",
+            "Artistic people never care about others"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is shown when the sisters argue but always come back together in times of trouble?",
+          "choices": [
+            "Family bonds can survive conflict when there is forgiveness and real love",
+            "Families should never disagree about anything",
+            "Sisters must always think the same way",
+            "Arguments always break families forever"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the March family\u2019s poverty shape the overall mood and conflicts of the novel?",
+          "choices": [
+            "It creates opportunities for selfishness, jealousy, and sacrifice, making their acts of kindness feel more meaningful because they do not have much to give",
+            "It has no effect on them at all",
+            "It makes them cruel to their neighbors",
+            "It keeps them from doing anything interesting"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Jo and Laurie\u2019s friendship function in the story beyond just two characters having fun?",
+          "choices": [
+            "It only provides comic scenes for the reader",
+            "It shows how deep friendship between a boy and girl can support both of them, even when romantic love does not work out",
+            "It proves that girls should never be friends with boys",
+            "It exists only to anger Meg"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the scene where Amy falls through the ice after following Jo and Laurie to skate so important?",
+          "choices": [
+            "It shows that Amy cannot swim",
+            "It proves that Laurie is careless",
+            "It forces Jo to face how dangerous it is to stay angry and exclude someone from the group",
+            "It is only meant to be exciting and scary"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Beth\u2019s relationship with Mr. Laurence deepen both of their characters?",
+          "choices": [
+            "It shows that they both dislike music",
+            "It shows how a shy girl and a stern older man can comfort each other, softening his loneliness and giving her confidence at the piano",
+            "It proves that Beth wants to move into his house",
+            "It simply provides a piano for Beth without meaning"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Jo\u2019s decision to cut and sell her hair a powerful moment in the story?",
+          "choices": [
+            "It shows that she does not care how she looks and is careless about everything",
+            "It shows a dramatic sacrifice of something she values in order to help her father, revealing her love and willingness to act boldly",
+            "It proves that she wants to become a boy",
+            "It is only a joke to shock her sisters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the trip to the seaside with Beth, Jo, and their parents contribute to the novel\u2019s emotional impact?",
+          "choices": [
+            "It is a cheerful vacation with no deeper purpose",
+            "It gives the family time to ignore Beth\u2019s illness completely",
+            "It creates calm, tender memories that highlight how precious Beth\u2019s limited time with them has become",
+            "It shows that Beth is fully recovered"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Jo\u2019s time in New York help move the plot forward?",
+          "choices": [
+            "She forgets her family and never writes home",
+            "She gains experience, meets Professor Bhaer, and learns that writing only sensational stories may not match her true values",
+            "She decides to give up writing forever",
+            "She tries to become a famous actress instead"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper purpose does Marmee\u2019s gentle guidance serve in the story?",
+          "choices": [
+            "It keeps the girls from making any decisions alone",
+            "It shows a loving parent helping her children grow into thoughtful, responsible women instead of forcing them with strict rules",
+            "It proves that parents must control every detail of their children\u2019s lives",
+            "It makes the girls dependent and fearful"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the \"Pilgrim\u2019s Progress\" game at the beginning of the book relate to the rest of the novel?",
+          "choices": [
+            "It is only a one-time joke",
+            "It sets up the idea that each girl is on a personal journey to improve her character, much like a traveler on a spiritual path",
+            "It shows that the girls dislike reading",
+            "It has no connection to their growth"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In what way does Laurie\u2019s disappointment over Jo\u2019s refusal help him mature?",
+          "choices": [
+            "He becomes cruel and refuses to see them again",
+            "He learns that he cannot always get what he wants and must build his own purpose in life instead of leaning completely on the March family",
+            "He decides never to speak to any woman again",
+            "He leaves to avoid every responsibility"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the changing relationship between Amy and Laurie deepen the themes of the story?",
+          "choices": [
+            "It shows that Laurie only cares about money",
+            "It suggests that friendship, respect, and shared goals can grow into a different kind of love than he had with Jo",
+            "It proves that Laurie simply wants to marry any March girl",
+            "It exists only to make Jo jealous"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is it important that not all of the sisters\u2019 dreams come true exactly as they first imagined?",
+          "choices": [
+            "It shows that dreams are not important",
+            "It suggests that life can bring different kinds of happiness than expected, and that people can adjust and still find meaning",
+            "It proves that goals are useless",
+            "It means they should not have dreamed at all"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Beth\u2019s death affect the other sisters\u2019 development?",
+          "choices": [
+            "It causes them to give up on their futures",
+            "It draws them closer, reminding them of what truly matters and pushing them to live more kindly and purposefully",
+            "It makes them angry with their parents",
+            "It has little effect on their choices"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the contrast between the warm March household and the cold formality of some wealthy homes support the novel\u2019s message?",
+          "choices": [
+            "It shows that riches always equal happiness",
+            "It suggests that love, warmth, and honesty can matter more than luxury or social status",
+            "It proves that poor families are always better people",
+            "It shows that parties are more important than family"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do you think the novel spends so much time on everyday tasks like sewing, cooking, and housework?",
+          "choices": [
+            "To show that daily life and ordinary duties can be meaningful places for growth, service, and quiet heroism",
+            "To bore the reader with details",
+            "To suggest that only chores matter in life",
+            "To avoid writing about emotions"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "What is Louisa May Alcott most likely trying to show by following the March girls from childhood into adulthood?",
+          "choices": [
+            "That childhood is the only happy time in life",
+            "That growing up involves mistakes, change, and learning, not just reaching a perfect ending",
+            "That adults never change once they are grown",
+            "That only rich children have interesting lives"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why might Alcott have chosen four very different sisters as her main characters?",
+          "choices": [
+            "To show that there is only one correct way to be a girl",
+            "To give readers a variety of personalities and struggles so they can see themselves in at least one sister\u2019s journey",
+            "To make the story confusing",
+            "To prove that sisters cannot get along"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message about women\u2019s roles is Alcott likely sending through Jo\u2019s desire to write and work?",
+          "choices": [
+            "Women should never work outside the home",
+            "Ambitious and talented women should hide their gifts",
+            "Girls can have dreams beyond marriage and can contribute to the world with their talents",
+            "Only men can become writers"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Alcott include both joyful and painful events rather than making the story entirely cheerful?",
+          "choices": [
+            "To upset readers on purpose",
+            "To show that real life contains both happiness and sorrow, and that strength comes from facing both with courage",
+            "To prove that life is only sad",
+            "To make the book feel like a tragedy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lesson about money and happiness is Alcott most likely trying to teach?",
+          "choices": [
+            "Money always brings happiness if you have enough",
+            "Lack of money ruins every relationship",
+            "Money can make life easier, but kindness, love, and character are more important for a meaningful life",
+            "People should never think about money at all"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Alcott show the girls repeatedly trying to improve their flaws?",
+          "choices": [
+            "To suggest that it is possible, with effort and support, to grow kinder and more patient instead of staying the same forever",
+            "To show that they are weak",
+            "To say that perfection is easy to achieve",
+            "To convince readers not to try changing"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What might Alcott be suggesting about love through the different marriages in the book?",
+          "choices": [
+            "Love always looks the same in every couple",
+            "Love must always be based on wealth and status",
+            "Love can grow from friendship, respect, shared values, and kindness, not just from sudden romantic feelings",
+            "Marriages should be arranged by parents"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Alcott have Jo turn down Laurie\u2019s proposal, even though readers might expect them to marry?",
+          "choices": [
+            "To disappoint readers without reason",
+            "To show that authors dislike romance",
+            "To challenge the idea that every close friendship must become romance, and to show that not all pairings are right, even if they seem likely",
+            "To prove that Jo never cared about Laurie at all"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What purpose does Marmee\u2019s calm, wise guidance serve for readers?",
+          "choices": [
+            "To suggest that parents can model calm problem-solving and teach values through everyday conversations",
+            "To show that children should never think for themselves",
+            "To make the story slower",
+            "To keep the girls from making any decisions"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might Alcott have chosen to base parts of the story on her own family experiences?",
+          "choices": [
+            "To avoid doing any work",
+            "To make the story feel real, relatable, and emotionally honest rather than purely imaginary",
+            "To hide the truth from readers",
+            "To create distance from her own life"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What idea about \"success\" is Alcott exploring through the sisters\u2019 very different adult lives?",
+          "choices": [
+            "Success only means fame and riches",
+            "Success can mean building a loving family, serving others, creating art, or running a school, not just becoming famous",
+            "Success is not important",
+            "Only one sister truly succeeds"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Alcott highlight simple pleasures like reading aloud, putting on plays, and sharing meals?",
+          "choices": [
+            "To show that joy and connection often come from everyday moments rather than grand events or expensive treats",
+            "To argue that big holidays are unimportant",
+            "To lengthen the book with unneeded scenes",
+            "To avoid including serious scenes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message about sisterhood and family is Alcott likely trying to convey?",
+          "choices": [
+            "Families are always perfect and never argue",
+            "Once sisters fight, they cannot forgive each other",
+            "Strong families can disagree, make mistakes, and still remain loving when they choose forgiveness and understanding",
+            "Family relationships are not important"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Alcott give each sister both strengths and flaws?",
+          "choices": [
+            "To show that people are complex, and even good, loving characters must struggle with pride, anger, vanity, or fear as they grow",
+            "To make them unlikeable",
+            "To prove that only perfect people are interesting",
+            "To keep readers from relating to them"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which statement best captures Alcott\u2019s overall purpose in Little Women?",
+          "choices": [
+            "To show a perfect, problem-free family that never changes",
+            "To write a simple fairy tale with no connection to real life",
+            "To portray the realistic joys and struggles of a loving family, encouraging readers to grow in kindness, courage, and character",
+            "To convince readers that girls should not read books"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

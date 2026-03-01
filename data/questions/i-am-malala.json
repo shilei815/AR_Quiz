@@ -1,0 +1,630 @@
+{
+  "title": "I Am Malala",
+  "author": "Malala Yousafzai",
+  "grade": "6th-7th Grade",
+  "lexile": "1000L",
+  "arLevel": "7.0",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "In which country was Malala Yousafzai born?",
+          "choices": [
+            "Bangladesh",
+            "Afghanistan",
+            "Pakistan",
+            "India"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of the region where Malala grew up?",
+          "choices": [
+            "Punjab",
+            "Sindh",
+            "Kashmir",
+            "Swat Valley"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What profession did Malala’s father have?",
+          "choices": [
+            "Journalist",
+            "School owner and teacher",
+            "Politician",
+            "Doctor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What group took control of Malala’s region and restricted girls’ education?",
+          "choices": [
+            "The Afghan Army",
+            "ISIS",
+            "The Taliban",
+            "Al-Qaeda"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why did Malala begin speaking out publicly?",
+          "choices": [
+            "She was forced by the government",
+            "She believed girls deserved the right to education",
+            "She wanted to become famous",
+            "She wanted to leave her country"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happened to Malala in 2012 while she was riding a school bus?",
+          "choices": [
+            "She moved to another city",
+            "She gave a public speech",
+            "She was shot by a Taliban gunman",
+            "She was arrested"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where was Malala taken for medical treatment after the attack?",
+          "choices": [
+            "United States",
+            "Turkey",
+            "Saudi Arabia",
+            "England"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What prize did Malala win in 2014?",
+          "choices": [
+            "The Olympic Medal",
+            "The Nobel Peace Prize",
+            "The Booker Prize",
+            "The Pulitzer Prize"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What cause does Malala continue to advocate for?",
+          "choices": [
+            "Environmental protection",
+            "Sports equality",
+            "Girls’ education worldwide",
+            "Medical research"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who helped Malala write I Am Malala?",
+          "choices": [
+            "Her father",
+            "A journalist from Pakistan",
+            "Her teacher",
+            "Christina Lamb"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What language did Malala primarily speak at home?",
+          "choices": [
+            "English",
+            "Pashto",
+            "Urdu",
+            "Arabic"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Malala’s father’s name?",
+          "choices": [
+            "Abdul Rashid",
+            "Imran Khan",
+            "Fazlullah",
+            "Ziauddin Yousafzai"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What organization did Malala help create?",
+          "choices": [
+            "Freedom Schools",
+            "Education Now",
+            "The Malala Fund",
+            "Girls First"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What age was Malala when she was shot?",
+          "choices": [
+            "12",
+            "10",
+            "15",
+            "17"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What major value did Malala’s family strongly support?",
+          "choices": [
+            "Military service",
+            "Political power",
+            "Wealth accumulation",
+            "Education and equality"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why is education portrayed as powerful in Malala’s story?",
+          "choices": [
+            "It gives people voice, opportunity, and independence",
+            "It guarantees wealth",
+            "It replaces family support",
+            "It prevents all conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is shown through Malala’s bravery despite threats?",
+          "choices": [
+            "Courage in standing up for justice",
+            "Personal ambition",
+            "Obedience to authority",
+            "Avoidance of conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Malala’s relationship with her father influence her actions?",
+          "choices": [
+            "He avoids public attention",
+            "He encourages confidence and speaking out",
+            "He discourages education",
+            "He forces her into activism"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Malala continue advocating after the attack?",
+          "choices": [
+            "She has no other goals",
+            "She believes fear should not silence truth",
+            "She is pressured by media",
+            "She wants revenge"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Malala’s experience suggest about the cost of speaking out?",
+          "choices": [
+            "It eliminates fear",
+            "It always leads to immediate success",
+            "It requires wealth",
+            "It can involve serious personal risk"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the Taliban’s ban affect families?",
+          "choices": [
+            "It limits opportunities and creates fear",
+            "It unites communities",
+            "It improves safety",
+            "It has little impact"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is highlighted by Malala’s survival?",
+          "choices": [
+            "Fate is unavoidable",
+            "Hope and resilience",
+            "Change is impossible",
+            "Violence always wins"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Malala’s story considered inspirational?",
+          "choices": [
+            "She follows tradition",
+            "She becomes wealthy",
+            "She avoids hardship",
+            "She shows one voice can create global impact"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What role does fear play in the narrative?",
+          "choices": [
+            "Fear is ignored",
+            "Fear is challenged through education and courage",
+            "Fear disappears quickly",
+            "Fear controls all decisions"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Malala’s activism show about youth?",
+          "choices": [
+            "Youth lack influence",
+            "Young people can lead meaningful change",
+            "Youth should stay silent",
+            "Youth must wait until adulthood"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is equality a central theme?",
+          "choices": [
+            "Because it avoids responsibility",
+            "Because it removes culture",
+            "Because it eliminates authority",
+            "Because denying education reinforces injustice"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Malala view her attackers?",
+          "choices": [
+            "With understanding and a desire for peace",
+            "With hatred only",
+            "With fear alone",
+            "With indifference"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the book suggest about silence?",
+          "choices": [
+            "Silence allows injustice to continue",
+            "Silence protects freedom",
+            "Silence ensures safety",
+            "Silence solves problems"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Malala emphasize global responsibility?",
+          "choices": [
+            "Problems are local only",
+            "Countries should act alone",
+            "Change is unnecessary",
+            "Education is a universal human right"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is a central message of the memoir?",
+          "choices": [
+            "Violence is inevitable",
+            "Standing up for education can change lives",
+            "Tradition must never change",
+            "Power belongs to the strongest"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Malala’s cultural background shape her identity?",
+          "choices": [
+            "It isolates her",
+            "It limits her voice",
+            "It prevents learning",
+            "It grounds her values while she challenges unfair traditions"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Malala’s decision to speak publicly especially risky?",
+          "choices": [
+            "The Taliban targeted outspoken critics",
+            "Her school discouraged her",
+            "Her family opposed her",
+            "The media ignored her"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Malala balance respect for culture with advocacy?",
+          "choices": [
+            "She follows rules without question",
+            "She rejects culture entirely",
+            "She honors her heritage while rejecting injustice",
+            "She avoids tradition"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What role does community play in Malala’s story?",
+          "choices": [
+            "It always protects people",
+            "It discourages education",
+            "It can both support and silence individuals",
+            "It has no influence"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Malala’s father’s leadership matter?",
+          "choices": [
+            "He controls Malala",
+            "He avoids conflict",
+            "He models courage and belief in education",
+            "He discourages activism"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the attack change Malala’s global role?",
+          "choices": [
+            "It ends her activism",
+            "It limits her education",
+            "It amplifies her voice internationally",
+            "It silences her permanently"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Malala’s recovery demonstrate?",
+          "choices": [
+            "Determination and resilience",
+            "Medical technology only",
+            "Luck alone",
+            "Dependence on others"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Malala’s story told as a memoir?",
+          "choices": [
+            "Statistics are unnecessary",
+            "Fiction is ineffective",
+            "History is irrelevant",
+            "Personal experience makes issues more powerful"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Malala respond to hatred?",
+          "choices": [
+            "With forgiveness and advocacy",
+            "With revenge",
+            "With silence",
+            "With fear"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the book reveal about the power of words?",
+          "choices": [
+            "Words can inspire action and awareness",
+            "Words cause violence",
+            "Words replace action",
+            "Words are meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Malala emphasize education for girls specifically?",
+          "choices": [
+            "Girls are often denied equal opportunities",
+            "Girls are weaker",
+            "Girls dislike learning",
+            "Girls already have equality"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Malala’s identity evolve?",
+          "choices": [
+            "She rejects leadership",
+            "She abandons education",
+            "She grows from a local student to a global advocate",
+            "She withdraws from society"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What role does media play in Malala’s activism?",
+          "choices": [
+            "It discourages support",
+            "It limits influence",
+            "It spreads awareness globally",
+            "It hides her message"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Malala’s message relevant beyond Pakistan?",
+          "choices": [
+            "Other countries have no issues",
+            "Education is optional",
+            "Education inequality exists worldwide",
+            "Her story applies only locally"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What deeper idea does Malala’s story emphasize?",
+          "choices": [
+            "Change often begins with personal courage",
+            "Change happens instantly",
+            "Change depends on power",
+            "Change requires violence"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Malala write this memoir?",
+          "choices": [
+            "To criticize her family",
+            "To gain fame",
+            "To teach history facts",
+            "To share her story and advocate for girls’ education"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the author’s purpose in describing Malala’s childhood?",
+          "choices": [
+            "To humanize her activism",
+            "To delay the main story",
+            "To avoid serious topics",
+            "To focus only on family"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the book include political context?",
+          "choices": [
+            "To glorify conflict",
+            "To explain the risks and importance of education",
+            "To replace personal narrative",
+            "To confuse readers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does the author send about courage?",
+          "choices": [
+            "Courage means speaking out even when afraid",
+            "Courage requires physical strength",
+            "Courage avoids danger",
+            "Courage belongs only to adults"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author emphasize forgiveness?",
+          "choices": [
+            "To promote peace over hatred",
+            "To ignore justice",
+            "To excuse violence",
+            "To avoid conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Malala’s survival serve in the narrative?",
+          "choices": [
+            "It shifts focus away",
+            "It ends the story",
+            "It reduces the impact",
+            "It reinforces hope and determination"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why might the author target young readers?",
+          "choices": [
+            "To simplify history",
+            "To avoid complexity",
+            "To entertain only",
+            "To inspire youth to value education"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the author suggest about education and power?",
+          "choices": [
+            "Education weakens society",
+            "Education empowers individuals and communities",
+            "Power is inherited",
+            "Power comes from weapons"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Malala’s global speeches?",
+          "choices": [
+            "To replace the memoir",
+            "To avoid personal detail",
+            "To lengthen the book",
+            "To show impact beyond her home country"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the purpose of ending on hope?",
+          "choices": [
+            "To avoid realism",
+            "To conclude quickly",
+            "To minimize struggle",
+            "To motivate readers toward action"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the author include her family’s influence?",
+          "choices": [
+            "To remove focus from Malala",
+            "To explain failure",
+            "To criticize parents",
+            "To show support systems behind activism"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the memoir suggest about youth voices?",
+          "choices": [
+            "They should be silent",
+            "They lack credibility",
+            "They are temporary",
+            "They can shape global conversations"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the author highlight education as a right?",
+          "choices": [
+            "To frame it as essential to dignity and freedom",
+            "To simplify politics",
+            "To remove responsibility",
+            "To criticize schools"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the book encourage readers to do?",
+          "choices": [
+            "Stand up for education and equality",
+            "Avoid involvement",
+            "Seek power",
+            "Accept injustice"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Overall, what is the author’s main purpose?",
+          "choices": [
+            "To document violence",
+            "To teach politics",
+            "To inspire action through Malala’s true story",
+            "To entertain without message"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

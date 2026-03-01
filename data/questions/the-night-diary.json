@@ -1,0 +1,430 @@
+{
+  "title": "The Night Diary",
+  "author": "Veera Hiranandani",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the narrator who writes nightly letters to her mother?",
+          "choices": [
+            "Sunita",
+            "Nisha",
+            "Pari",
+            "Anila"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Nisha’s twin sibling?",
+          "choices": [
+            "Ravi",
+            "Amil",
+            "Iqbal",
+            "Kavi"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Papa’s profession in the story?",
+          "choices": [
+            "Shopkeeper who sells spices",
+            "School headmaster",
+            "Doctor who treats neighbors regardless of religion",
+            "Railway clerk"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which family member lives with Nisha and helps care for the twins?",
+          "choices": [
+            "Dadi (Grandmother)",
+            "Masi (Aunt)",
+            "Chacha (Uncle)",
+            "Nani (Maternal Grandmother)"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which historical event forms the backdrop of the novel?",
+          "choices": [
+            "The American Civil War",
+            "The Partition of India in 1947",
+            "World War I",
+            "The Salt March of 1930"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Nisha address her diary entries?",
+          "choices": [
+            "Dear Future Me,",
+            "Dear Diary,",
+            "Dear Ma,",
+            "To Whom It May Concern,"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Kazi’s role in Nisha’s life?",
+          "choices": [
+            "He is the postman who delivers letters",
+            "He is the family’s cook who teaches Nisha to prepare food and offers quiet guidance",
+            "He is the head of the village council",
+            "He is a schoolteacher who tutors Amil in math"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why must Nisha’s family leave their home?",
+          "choices": [
+            "A flood destroys the town",
+            "Their region becomes part of the new Pakistan, and as Hindus they face rising danger and violence",
+            "Papa gets a new job in Bombay",
+            "They are invited to a festival in another city"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What religion was Nisha’s deceased mother?",
+          "choices": [
+            "Sikh",
+            "Hindu",
+            "Muslim",
+            "Christian"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What treasured object does Nisha often carry that symbolizes her memories and growing identity?",
+          "choices": [
+            "A sketchbook of landscapes",
+            "A necklace from her mother",
+            "Her diary of letters to Ma",
+            "A seashell from a childhood trip"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Nisha write letters to a mother who has passed away?",
+          "choices": [
+            "To practice handwriting for school competitions",
+            "To comfort herself and make sense of confusing events by confiding in the person who once offered unconditional love",
+            "To show her father what she is thinking",
+            "To audition for a writing contest"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does food and cooking most often symbolize for Nisha?",
+          "choices": [
+            "A chore she must escape",
+            "A bridge to memory, culture, and connection when words are hard to say aloud",
+            "A way to avoid studying",
+            "A currency for trading on the road"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Amil’s personality complement Nisha’s?",
+          "choices": [
+            "He is silent and withdrawn like Nisha",
+            "He is bolder and more talkative, often voicing what Nisha keeps inside",
+            "He is older and more serious about rules",
+            "He is uninterested in art or stories"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Papa avoid discussing religion at length even as Partition unfolds?",
+          "choices": [
+            "He believes labels divide people and prefers to judge by actions and compassion rather than identity markers",
+            "He is secretly a politician",
+            "He does not know the differences among faiths",
+            "He plans to return home immediately"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is highlighted when neighbors who once shared meals become suspicious or hostile?",
+          "choices": [
+            "Poverty can be solved quickly",
+            "Communities are fragile when fear and politics exploit difference",
+            "Festivals prevent conflict",
+            "Children cannot notice change"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Nisha feel torn about leaving Kazi behind?",
+          "choices": [
+            "She wants to learn a new recipe first",
+            "Kazi represents the love and safety of home; leaving him means losing a part of herself and confronting divisions she does not accept",
+            "She worries he will take her diary",
+            "She is angry at him for scolding her"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Nisha’s growing willingness to speak up suggest about her development?",
+          "choices": [
+            "She is becoming rebellious for attention",
+            "She begins to trust her own voice, realizing quiet does not mean invisible or powerless",
+            "She wants to replace Papa as leader",
+            "She intends to become a performer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the family’s journey change Amil’s view of his father?",
+          "choices": [
+            "He decides Papa is never afraid",
+            "He recognizes Papa’s fear and love together, seeing him as a person who makes painful choices to keep them safe",
+            "He thinks Papa only cares about patients",
+            "He stops speaking to Papa entirely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Nisha often notice small acts of kindness along the road?",
+          "choices": [
+            "She is collecting stories for publication",
+            "They stand out and sustain hope when the larger world feels violent and unfair",
+            "She wants to compare cities",
+            "She hopes to move back home soon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme emerges from the twins’ mixed religious heritage (Hindu father, Muslim mother)?",
+          "choices": [
+            "Mixed heritage is a temporary problem",
+            "Identity can be multiple and loving ties can cross imposed divisions, even when politics insist on either/or categories",
+            "Children must choose one parent",
+            "Communities always accept difference easily"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "What narrative effect results from the diary-letter format addressed to Ma?",
+          "choices": [
+            "It distances readers from events",
+            "It creates intimacy and immediacy, letting readers witness private fears, small joys, and a child’s processing of history",
+            "It hides key details on purpose",
+            "It limits character development"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Hiranandani portray Partition without graphic descriptions inappropriate for middle grades?",
+          "choices": [
+            "By ignoring danger entirely",
+            "By focusing on family choices, rumors, and tense encounters, allowing readers to infer violence while centering resilience and empathy",
+            "By replacing history with fantasy elements",
+            "By summarizing everything in a final note"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do maps and directions matter throughout the journey?",
+          "choices": [
+            "They are puzzles for Amil",
+            "They signal control and safety in a disordered world; knowing the route becomes a way to hold on to purpose",
+            "They are required for school credit",
+            "They let Nisha avoid writing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Nisha’s cooking for strangers deepen the novel’s central message?",
+          "choices": [
+            "It slows the plot",
+            "Sharing food turns strangers into neighbors, modeling a practical way to resist dehumanization",
+            "It causes new conflicts",
+            "It is used as payment for medical bills only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Papa’s medical bag symbolize on the road?",
+          "choices": [
+            "His desire to abandon the past",
+            "Professional pride alone",
+            "A commitment to heal across lines, even when resources are scarce",
+            "A burden that slows the group"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the landscape (dust, heat, crowded trains and roads) function in the story?",
+          "choices": [
+            "As interchangeable backdrop",
+            "As an external mirror of inner exhaustion and fear, raising the physical stakes of each decision",
+            "As tourist scenery",
+            "As proof the family is wealthy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Nisha hesitate to reveal her mixed heritage during the journey?",
+          "choices": [
+            "She forgets her background",
+            "She fears it could make them targets, showing how identity becomes dangerous when weaponized by politics",
+            "She dislikes both families",
+            "She wants to surprise Amil later"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In moments when Nisha cannot speak, what narrative tools replace dialogue to convey meaning?",
+          "choices": [
+            "Only pictures",
+            "Sensory details of food, touch, and environment; careful observation that reveals emotions without direct speech",
+            "Flashy action scenes",
+            "Footnotes explaining history"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the family’s search for a new home remain emotionally complicated even after reaching relative safety?",
+          "choices": [
+            "They immediately become wealthy",
+            "Loss, memory, and community ties do not move as quickly as bodies; safety does not erase grief or belonging to places left behind",
+            "They dislike the weather",
+            "They all want to split up"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the twins’ bond function structurally in tense scenes?",
+          "choices": [
+            "It creates comic relief only",
+            "It provides a stabilizing center—through whispers, shared looks, or small jokes—keeping readers grounded amid large-scale turmoil",
+            "It causes constant arguments",
+            "It removes any suspense"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did the author choose a quiet, observant narrator like Nisha instead of a bold, outspoken one?",
+          "choices": [
+            "To reduce the story’s tension",
+            "To show how careful noticing, letter-writing, and small acts can carry great moral weight during historic upheaval",
+            "To avoid writing dialogue",
+            "To make history feel distant"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does centering a family with mixed religious background serve in a Partition story?",
+          "choices": [
+            "To argue families should separate along strict lines",
+            "To complicate easy categories and invite readers to question imposed divisions",
+            "To minimize history’s impact",
+            "To focus only on romance"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include recurring scenes of cooking and sharing meals?",
+          "choices": [
+            "To add recipes for fun only",
+            "To give cultural texture while emphasizing care, hospitality, and humanity as forms of resistance",
+            "To slow the narrative",
+            "To avoid difficult topics"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What larger message does the novel send about borders created by political decisions?",
+          "choices": [
+            "Borders fix problems quickly",
+            "Borders can split families and identities; healing requires empathy, memory, and everyday courage",
+            "Borders are always evil in every case",
+            "Borders never affect children"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why are small acts of kindness highlighted throughout the novel?",
+          "choices": [
+            "To distract from the main plot",
+            "To demonstrate how ordinary people help one another survive and keep hope alive, even when leaders fail them",
+            "To show characters are naïve",
+            "To signal that danger is exaggerated"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the diary form support classroom discussion about perspective and voice?",
+          "choices": [
+            "It hides the narrator’s thoughts",
+            "It foregrounds first-person limitations and reliability, prompting readers to consider how point of view shapes truth-telling",
+            "It removes the need for evidence",
+            "It prevents historical connections"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the book avoid simple villains and heroes tied strictly to religion?",
+          "choices": [
+            "To claim history had no violence",
+            "To insist that choices, not labels, define character—some people harm, others help, and many are afraid",
+            "To confuse the reader about who is who",
+            "To keep the plot unpredictable only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What outcome does the author likely hope for young readers after finishing the novel?",
+          "choices": [
+            "They memorize dates only",
+            "They practice empathy, ask questions about current migrations, and see how personal stories illuminate big history",
+            "They avoid news about refugees",
+            "They conclude diaries are outdated"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why refrain from giving Nisha a perfectly happy ending with everything restored?",
+          "choices": [
+            "To punish the characters",
+            "To remain emotionally honest: safety can return, but loss and rebuilding take time, mirroring real histories of displacement",
+            "To set up a sequel cliffhanger",
+            "To meet a word-count requirement"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What overall purpose does The Night Diary serve for its target audience?",
+          "choices": [
+            "To entertain with unrelated adventures",
+            "To humanize a complex historical event through a relatable child’s voice, blending hope, grief, and moral courage",
+            "To argue that history class is unnecessary",
+            "To promote one religion over another"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

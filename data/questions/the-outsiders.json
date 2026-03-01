@@ -1,0 +1,630 @@
+{
+  "title": "The Outsiders",
+  "author": "S. E. Hinton",
+  "grade": "8th-9th Grade",
+  "lexile": "750L",
+  "arLevel": "4.7",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the novel’s first-person narrator?",
+          "choices": [
+            "Ponyboy Curtis",
+            "Johnny Cade",
+            "Dallas (Dally) Winston",
+            "Sodapop Curtis"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which two groups are in conflict throughout the book?",
+          "choices": [
+            "Greasers and Socs",
+            "Jets and Sharks",
+            "Jocks and Nerds",
+            "Farmers and Ranchers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What item does Two-Bit pride himself on carrying?",
+          "choices": [
+            "A loaded revolver",
+            "A switchblade he 'lifted'",
+            "A brass knuckle set",
+            "A chain"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who are Ponyboy’s brothers?",
+          "choices": [
+            "Darry and Steve",
+            "Darry and Sodapop",
+            "Steve and Johnny",
+            "Dally and Two-Bit"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where do Ponyboy and Johnny hide after the park incident?",
+          "choices": [
+            "In a barn outside Windrixville",
+            "At the Curtis house",
+            "In Buck Merril’s garage",
+            "At the vacant lot in Tulsa"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What book do Ponyboy and Johnny read while hiding?",
+          "choices": [
+            "The Red Badge of Courage",
+            "Great Expectations",
+            "The Catcher in the Rye",
+            "Of Mice and Men"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who dies in the church fire rescue efforts?",
+          "choices": [
+            "Johnny",
+            "Dally",
+            "Bob",
+            "No one dies in the fire"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is killed in the park before Ponyboy and Johnny run away?",
+          "choices": [
+            "Randy",
+            "Bob Sheldon",
+            "David",
+            "Tim Shepard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What physical feature does Ponyboy mention first about himself?",
+          "choices": [
+            "His greenish-gray eyes and long hair",
+            "His height",
+            "His scars",
+            "His crooked nose"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which Soc talks with Ponyboy at the Tasty Freeze about ending the fighting?",
+          "choices": [
+            "Bob",
+            "Randy Adderson",
+            "David",
+            "Tim"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who writes Ponyboy a letter that he reads in the hospital?",
+          "choices": [
+            "Darry",
+            "Cherry",
+            "Soda",
+            "Johnny"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which character is known for being 'movie-star handsome'?",
+          "choices": [
+            "Dally",
+            "Sodapop",
+            "Steve",
+            "Randy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which girl becomes a go-between, giving information to Ponyboy’s side?",
+          "choices": [
+            "Marcia",
+            "Sylvia",
+            "Cherry Valance",
+            "Sandy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What major event happens after the boys return from the hospital?",
+          "choices": [
+            "The rumble between Greasers and Socs",
+            "A school dance",
+            "A town parade",
+            "A court trial that day"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What sport earned Darry a scholarship opportunity he gave up?",
+          "choices": [
+            "Baseball",
+            "Track",
+            "Football",
+            "Basketball"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Ponyboy feel connected to 'Sunsets' even with Cherry?",
+          "choices": [
+            "He wants to date Cherry",
+            "He recognizes that beauty and sensitivity cross social lines; both can see the same sunset despite class differences",
+            "He thinks Socs are just like Greasers",
+            "He wants to move away"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Dally’s reaction to Johnny’s death reveal about him?",
+          "choices": [
+            "He is heartless",
+            "His tough shell hides profound attachment; Johnny was his 'pet,' and without him Dally feels life has no point",
+            "He is angry at Ponyboy only",
+            "He wanted to leave town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Johnny willing to turn himself in before the fire?",
+          "choices": [
+            "He wants fame",
+            "He believes self-defense will be recognized and doesn’t want Ponyboy to keep running, showing moral responsibility",
+            "He is tired of hiding only",
+            "Dally orders him to"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Darry hit Ponyboy early in the novel?",
+          "choices": [
+            "He is abusive",
+            "Overwhelmed by responsibility, he reacts out of fear and stress, not cruelty—highlighting family strain",
+            "He wants Pony to be tougher",
+            "He is angry about school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the repeated phrase 'Stay gold' suggest about Ponyboy?",
+          "choices": [
+            "He should dye his hair blond forever",
+            "He should guard his youthful sensitivity and wonder in a violent world that can dull it",
+            "He is greedy",
+            "He should win a trophy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Randy choose not to fight in the rumble?",
+          "choices": [
+            "He is sick",
+            "He realizes violence changes nothing and refuses to keep the cycle going",
+            "He is scared of Dally",
+            "His parents forbid it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Cherry refuse to visit Johnny in the hospital?",
+          "choices": [
+            "She hates hospitals",
+            "Her loyalty to Bob and her own grief make it impossible; she can’t reconcile both sides yet",
+            "She is out of town",
+            "She is afraid of the Greasers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Ponyboy’s view of Darry evolve by the end?",
+          "choices": [
+            "He decides Darry doesn’t love him",
+            "He understands Darry’s strictness comes from deep care and fear of losing family",
+            "He plans to move out",
+            "He blames Darry for Johnny"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Two-Bit’s switchblade important symbolically?",
+          "choices": [
+            "It shows he is dangerous",
+            "It symbolizes pride and the fragile security Greasers cling to in a world where power and respect are scarce",
+            "It shows he is a thief only",
+            "It proves he leads the gang"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Ponyboy insist he killed Bob after Johnny dies?",
+          "choices": [
+            "He wants attention",
+            "He is traumatized and trying to protect Johnny’s memory while denying the finality of loss",
+            "He forgot the facts",
+            "He wants jail"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Dally give the boys money, a gun, and directions?",
+          "choices": [
+            "He wants to be boss",
+            "He knows the streets and tries to keep them alive with practical survival tools",
+            "He wants them to rob a store",
+            "He wants to run away with them"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Soda run out during the brothers’ argument near the end?",
+          "choices": [
+            "He hates his family",
+            "He is torn by being the peacemaker and feels trapped between Darry and Pony, revealing pressure on the middle brother",
+            "He sides with Darry",
+            "He wants a new job"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the Socs’ Mustangs and madras shirts represent?",
+          "choices": [
+            "Sportsmanship",
+            "Wealth, status, and the power to intimidate—visual markers of a social hierarchy",
+            "Random fashion",
+            "School spirit"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Johnny admire 'Gone with the Wind' heroes?",
+          "choices": [
+            "They are rich",
+            "Their quiet gallantry mirrors the kind of courage he hopes to show despite hardship",
+            "They win every fight",
+            "Dally tells him to"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Ponyboy feel sick after the rumble victory?",
+          "choices": [
+            "He is hungry",
+            "He recognizes the emptiness of 'winning' when real losses—Johnny and Dally—follow",
+            "He lost money",
+            "He is embarrassed"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the use of a first-person adolescent narrator shape the novel’s tone and credibility?",
+          "choices": [
+            "It limits information but gives emotional honesty, inviting readers into Ponyboy’s growth and biases",
+            "It makes the book confusing",
+            "It hides the theme",
+            "It creates an unreliable fairy tale"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "In what way does setting (1960s Tulsa) reinforce the conflicts?",
+          "choices": [
+            "Randomly chosen",
+            "Economic divides, car culture, and neighborhood identities sharpen group lines and expectations",
+            "Because of the weather",
+            "To add retro slang only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Hinton complicate the Greaser/Soc binary?",
+          "choices": [
+            "By making Socs always evil",
+            "By giving humane, reflective moments to Socs (Cherry, Randy) and showing Greasers’ tenderness and intelligence",
+            "By removing Soc characters",
+            "By ending the rivalry early"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of literary allusions (Robert Frost, 'Gone with the Wind')?",
+          "choices": [
+            "They make Ponyboy seem pretentious",
+            "They deepen themes of transience, honor, and what it means to 'stay gold' amid violence",
+            "They slow the plot",
+            "They provide trivia"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does family function as a stabilizing force in the novel?",
+          "choices": [
+            "It creates rules only",
+            "Chosen and blood families give belonging that counters social stigma; the Curtis brothers model sacrifice and reconciliation",
+            "It causes all conflict",
+            "It’s irrelevant"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What narrative purpose do the juxtapositions of movies/sunsets with fights serve?",
+          "choices": [
+            "Comic relief only",
+            "They show Ponyboy’s dual identity—sensitive observer and street survivor—intensifying the cost of violence on a tender spirit",
+            "They advertise films",
+            "They hide the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do the rumble’s rules (no weapons) reflect the boys’ code?",
+          "choices": [
+            "They are silly",
+            "A flawed attempt to impose honor on brutality, revealing their desire for dignity even in conflict",
+            "They guarantee safety",
+            "They impress adults"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the structural role of the church fire episode?",
+          "choices": [
+            "Random action scene",
+            "A pivot from running to responsibility, reframing Johnny and Pony as heroes and forcing the story’s consequences forward",
+            "A conclusion",
+            "A flashback"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Hinton use foils among the Greasers (Darry/Soda/Pony; Dally/Johnny) to explore masculinity?",
+          "choices": [
+            "By showing only toughness",
+            "By contrasting toughness, gentleness, responsibility, and sensitivity to argue masculinity contains care and vulnerability",
+            "By making everyone identical",
+            "By removing emotion"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does point of view affect our reading of Dally’s final act?",
+          "choices": [
+            "It glorifies crime",
+            "Through Pony’s eyes, we perceive a 'suicide by cop' born of despair, not thrill-seeking—eliciting pity rather than simple judgment",
+            "It makes it funny",
+            "It hides the act"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the novel avoid tidy resolutions to class conflict?",
+          "choices": [
+            "To set up a sequel only",
+            "To remain honest about systemic inequality and the limits of individual change",
+            "Because the author forgot",
+            "To please teachers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the courtroom sequence function thematically?",
+          "choices": [
+            "It punishes Ponyboy",
+            "It publicly weighs truth and responsibility, while the private healing among brothers matters more",
+            "It ends the plot",
+            "It introduces new villains"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does hair symbolize throughout the novel?",
+          "choices": [
+            "Just style",
+            "Identity and pride; cutting or greasing hair marks belonging and sacrifice",
+            "Rebellion only",
+            "Class"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do minor characters like Tim Shepard contribute to realism?",
+          "choices": [
+            "They distract from the plot",
+            "They show a wider Greaser network with its own codes and rivalries, expanding the social world",
+            "They add humor only",
+            "They foreshadow nothing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What narrative effect does beginning and ending with 'When I stepped out into the bright sunlight…' achieve?",
+          "choices": [
+            "It’s a printing error",
+            "A circular structure that reveals the story itself is Pony’s English theme—writing as healing and testimony",
+            "It changes the setting",
+            "It hides the timeline"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Hinton, a teen herself, center the story on youths’ voices?",
+          "choices": [
+            "To market to teens",
+            "To authentically portray complexity of adolescence, challenging adult stereotypes about 'hoods' and 'rich kids'",
+            "To simplify language",
+            "To avoid adult characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the novel serve for young readers facing social divisions?",
+          "choices": [
+            "To teach car repair",
+            "To cultivate empathy by showing humanity on both sides of a class line",
+            "To promote fights",
+            "To discourage friendship"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include tragedy rather than a purely triumphant ending?",
+          "choices": [
+            "To depress readers",
+            "To tell the truth about consequences of violence and the fragile nature of hope",
+            "To punish characters",
+            "To end quickly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the pedagogical value of the Frost poem scene?",
+          "choices": [
+            "Memorization drill",
+            "It anchors a recurring theme—impermanence and innocence—giving students a lens to analyze character choices",
+            "Trivia",
+            "Comic relief"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why foreground brotherhood and chosen family?",
+          "choices": [
+            "To inflate cast size",
+            "To argue that loyalty and care can counter social labels and offer resilience",
+            "To avoid romance",
+            "To set up a spinoff"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the book invite discussions about media stereotypes of youth violence?",
+          "choices": [
+            "It doesn’t",
+            "By humanizing 'gang' members and showing motives, grief, and ethics beyond headlines",
+            "By praising gangs",
+            "By ignoring context"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the novel emphasize small beauties (sunsets, chocolate cake, purring cats)?",
+          "choices": [
+            "Random details",
+            "To show dignity and joy can exist alongside hardship, sustaining characters’ humanity",
+            "To lengthen chapters",
+            "To distract readers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What authorial goal is met by having Cherry act as a bridge?",
+          "choices": [
+            "Create drama only",
+            "Modeling cross-group dialogue and the cost of empathy when loyalties collide",
+            "Remove conflict",
+            "Replace main characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ponyboy assigned to write his story at the end?",
+          "choices": [
+            "To pass time",
+            "To transform trauma into narrative meaning; writing becomes advocacy and healing",
+            "Because he’s bored",
+            "To avoid finals"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel encourage readers to question 'us vs. them' thinking?",
+          "choices": [
+            "By proving one side right",
+            "By complicating characters’ motives and letting friendships cross lines",
+            "By eliminating conflict",
+            "By shaming villains"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lasting message does 'Stay gold' provide to middle and high schoolers?",
+          "choices": [
+            "Be rich",
+            "Guard empathy, curiosity, and hope as you grow; do not let cynicism erase them",
+            "Win fights fairly",
+            "Grease your hair"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What conversations can teachers build around the court and social services scenes?",
+          "choices": [
+            "None",
+            "Structures of justice, responsibility, and how poverty shapes outcomes",
+            "Car design",
+            "Sports injuries"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why present violence as both personal and systemic?",
+          "choices": [
+            "To confuse readers",
+            "To show that individual choices matter, but context (class, policing, expectations) pressures those choices",
+            "To glamorize fights",
+            "To avoid blame"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel position courage?",
+          "choices": [
+            "As reckless bravado",
+            "As quiet choices—rescuing children, telling the truth, reconciling with family—alongside physical bravery",
+            "As winning rumbles only",
+            "As breaking rules"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Overall, what is Hinton’s purpose in The Outsiders?",
+          "choices": [
+            "To preach against wealth",
+            "To humanize teens on all sides and argue for empathy, responsibility, and the preservation of 'gold' in a hard world",
+            "To promote rebellion",
+            "To entertain without message"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

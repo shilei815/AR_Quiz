@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="copyright" content="© 2025 Readsquiz. All rights reserved.">
+<meta name="author" content="Readsquiz">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta http-equiv="permissions-policy" content="interest-cohort=()">
+
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Readsquiz — AR Book Quizzes</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Readsquiz helps students in grades 3–8 test their reading comprehension with engaging quizzes for popular and required books. Perfect for parents, teachers, and kids to assess understanding and build confidence."/>
+  <meta name="keywords" content="reading comprehension quizzes, book quizzes for kids, popular school books, middle school reading, elementary reading practice, student book assessments, required reading quizzes"/>
+
+  
+  <!-- Indexing / canonical -->
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"/>
+  <link rel="canonical" href="https://www.readsquiz.com/"/>
+
+  <!-- Sitemap hint (Google primarily discovers via robots.txt / Search Console, but harmless) -->
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.readsquiz.com/sitemap.xml"/>
+
+  <!-- PWA / theming (optional; ensure the referenced files exist if you keep these) -->
+  <meta name="theme-color" content="#667eea"/>
+  <link rel="icon" href="/favicon.ico"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+
+  <!-- Hreflang (single-page app uses query param; keep in sync with your language picker) -->
+  <link rel="alternate" hreflang="x-default" href="https://www.readsquiz.com/?lang=en"/>
+  <link rel="alternate" hreflang="en" href="https://www.readsquiz.com/?lang=en"/>
+  <link rel="alternate" hreflang="zh" href="https://www.readsquiz.com/?lang=zh"/>
+  <link rel="alternate" hreflang="es" href="https://www.readsquiz.com/?lang=es"/>
+
+  <!-- Open Graph (add site_name) -->
+  <meta property="og:site_name" content="Readsquiz"/>
+
+<!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.readsquiz.com/#organization","name":"Readsquiz","url":"https://www.readsquiz.com/","logo":{"@type":"ImageObject","url":"https://www.readsquiz.com/logo.png"}},{"@type":"WebSite","@id":"https://www.readsquiz.com/#website","url":"https://www.readsquiz.com/","name":"Readsquiz","description":"AR-style reading comprehension quizzes for popular elementary & middle school books.","publisher":{"@id":"https://www.readsquiz.com/#organization"},"inLanguage":["en","zh","es"],"potentialAction":{"@type":"SearchAction","target":"https://www.readsquiz.com/?q={search_term_string}","query-input":"required name=search_term_string"}}]}
+  </script>
+
+  <link rel="icon" href="data:,"/>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Readsquiz — Reading Comprehension Quizzes for Popular Books"/>
+  <meta property="og:description" content="Engaging quizzes for popular and required elementary & middle school books. Help students test comprehension, track progress, and build reading confidence."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.readsquiz.com/"/>
+  <meta property="og:image" content="https://www.readsquiz.com/og-image.jpg"/>
+  <meta property="og:image:alt" content="Readsquiz — AR-style reading comprehension quizzes"/>
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@readsquiz"/>
+  <meta name="twitter:title" content="Readsquiz — Reading Comprehension Quizzes for Kids"/>
+  <meta name="twitter:description" content="Boost comprehension with quizzes for the most popular elementary & middle school books. Loved by students, parents, and teachers."/>
+  <meta name="twitter:image" content="https://www.readsquiz.com/og-image.jpg"/>
+
+  <style>
+    *{box-sizing:border-box}
+    :root{
+      --bg1:#667eea; --bg2:#764ba2;
+      --card:#ffffff; --border:#e5e7eb; --ink:#111827; --muted:#6b7280;
+      --grade-bg:#eaf7f0; --grade-fg:#059669;
+      --lexile-bg:#fff2e6; --lexile-fg:#d97706;
+      --ar-bg:#eeecff; --ar-fg:#6366f1;
+    }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,"Noto Sans SC","Noto Sans",sans-serif;margin:0;
+         background:linear-gradient(135deg,var(--bg1),var(--bg2)) fixed;color:var(--ink)}
+    .wrap{display:grid;grid-template-columns:300px 1fr;gap:24px;max-width:1200px;margin:24px auto;padding:0 16px}
+    .panel{background:var(--card);border-radius:18px;padding:20px;box-shadow:0 12px 28px rgba(0,0,0,.12)}
+    header.site{position:relative;background:transparent;color:#fff;text-align:center;margin:8px 0 16px}
+    header.site h1{font-size:48px;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.15)}
+    header.site h2{margin:8px 0 0;font-weight:600;opacity:.95}
+    header.site p{margin:6px auto 0;max-width:780px;opacity:.95}
+    .lang-switch{position:absolute;right:8px;top:0;display:flex;gap:8px;align-items:center}
+    .lang-switch select{border-radius:10px;border:1px solid #e5e7eb;padding:6px 10px}
+
+    /* Sidebar */
+    .sidebar{height:max-content}
+    .sidebar h2{margin:6px 0 14px}
+    .facet-h{color:#475569;font-weight:700;margin:10px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+    .facet{margin:10px 0}
+    .facet label{display:flex;align-items:center;gap:10px;margin:6px 0;cursor:pointer}
+    .count{margin-left:auto;background:#eef2ff;border:1px solid var(--border);padding:2px 8px;border-radius:999px;font-size:12px;color:#374151}
+    .clear{margin-top:12px;width:100%;padding:10px 14px;border-radius:10px;border:1px solid #e2e8f0;background:#f8fafc;cursor:pointer}
+
+    /* Search */
+    .search{position:relative;margin-top:12px}
+    .search input{width:100%;padding:16px 48px 16px 18px;border-radius:28px;border:2px solid #e2e8f0;font-size:16px}
+    .search .icon{position:absolute;right:16px;top:50%;transform:translateY(-50%);opacity:.7}
+
+    /* Books grid (3 per row on desktop) */
+    #booksGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:24px}
+    @media(max-width: 980px){ #booksGrid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width: 640px){ #booksGrid{grid-template-columns:1fr}}
+
+    /* Card (stacked + aligned) */
+    .book-card{
+      display:grid;
+      grid-template-rows: auto 56px 22px 1fr auto auto auto auto;
+      justify-items:center;
+      text-align:center;
+      background:linear-gradient(180deg,#f6f8ff,#eef2ff);
+      border:1px solid #e9ecff;border-radius:18px;padding:18px 22px;cursor:pointer;
+      box-shadow:0 10px 22px rgba(0,0,0,.10);
+      transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+    }
+    .book-card:hover{transform:translateY(-10px) scale(1.01); box-shadow:0 24px 44px rgba(0,0,0,.22); filter:saturate(1.05)}
+
+    .cover{width:72px;height:72px;border-radius:14px;object-fit:cover;background:#e5e7eb;box-shadow:0 10px 18px rgba(0,0,0,.15);margin-top:6px}
+    .fallback-icon{font-size:52px;margin-top:2px}
+    .book-title{font-weight:800;font-size:20px;color:#111827;line-height:1.3;max-width:90%;
+                display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .author{color:var(--muted);font-size:14px;line-height:22px;max-width:90%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-style:italic}
+    .stat{display:block;width:85%;max-width:240px;text-align:center;border-radius:12px;padding:8px 10px;margin:6px auto 0;font-size:12px;line-height:1.1}
+    .stat.grade{background:var(--grade-bg); color:var(--grade-fg)}
+    .stat.lexile{background:var(--lexile-bg); color:var(--lexile-fg)}
+    .stat.ar{background:var(--ar-bg); color:var(--ar-fg)}
+    .badge{margin-top:10px;display:inline-block;padding:10px 14px;border-radius:22px;background:#111827;color:#fff;font-size:13px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+
+    /* Quiz page */
+    .hero{background:#eef2ff;border-radius:16px;padding:18px;margin-bottom:16px}
+    #quizTitle{font-weight:800;font-size:36px;color:#1f2937;line-height:1.2;letter-spacing:.1px}
+    #quizSub{color:#374151;font-size:13px}
+    .quiz-section{margin-top:16px}
+    .section-heading{margin:22px 0 12px;padding:14px 18px;border-radius:12px;background:#ffffff;
+                     border:1px solid var(--border);font-size:24px;font-weight:800;color:#111827;
+                     box-shadow:0 6px 14px rgba(0,0,0,.05)}
+    .q-card{background:#f8fafc;border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px;
+            box-shadow:0 8px 18px rgba(0,0,0,.05)}
+    .q-card > div:first-child{font-size:18px;font-weight:600;color:#1f2937;line-height:1.5;}
+    .choices{margin-top:12px}
+    .choice{display:flex;gap:10px;margin:10px 0;align-items:flex-start}
+    .choice span{font-size:16px;color:#374151;line-height:1.6;}
+    .submit-wrap{text-align:center;margin:24px 0}
+    .pill{display:inline-block;padding:6px 10px;background:#eef2ff;color:#374151;border:1px solid #e5e7eb;border-radius:999px;font-size:12px}
+    .score{background:#d1fae5;border:2px solid #10b98133;border-radius:14px;padding:16px;text-align:center;font-size:32px;font-weight:800;color:#065f46;margin:12px 0}
+    .back{border:none;background:linear-gradient(135deg,#6366f1,#22c55e);color:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 10px #00000022}
+    .hidden{display:none}
+  
+@media print{
+/* --- Strong full-width print overrides --- */
+html, body{
+  width:100% !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+#app, .app, .page, .page-wrap, .container, .content, .main, main, .layout, .columns, .grid, .wrapper, .inner {
+  width:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+  padding-left:0 !important;
+  padding-right:0 !important;
+}
+/* Kill leftover sidebar offsets */
+.with-sidebar, .has-sidebar, .sidebar-layout, [class*="sidebar"]{
+  margin-left:0 !important;
+  padding-left:0 !important;
+}
+/* Force single column and prevent grid from constraining width */
+.layout, .grid, .q-grid, .cards{
+  display:block !important;
+}
+/* Make the quiz area explicitly fill width */
+#quizPage{
+  width:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+}
+#quizPage .question-card, #quizPage .card, #quizPage .question{
+  width:100% !important;
+  max-width:none !important;
+}
+
+@page { margin: 12mm; }
+
+/* Make quiz content full-width in print */
+#quizPage,
+#quizPage .container,
+#quizPage .content,
+#quizPage .inner,
+#quizPage .wrap,
+#quizPage main,
+#quizPage section {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Force single column for cards/questions and avoid splitting across pages */
+#quizPage .cards,
+#quizPage .q-grid,
+#quizPage .grid {
+  display: block !important;
+  column-count: 1 !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+#quizPage .card,
+#quizPage .question-card,
+#quizPage .q-card,
+#quizPage .question {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 0 10mm 0 !important;
+  box-shadow: none !important;
+  border: 1px solid #e5e7eb !important; /* light border for clarity */
+  break-inside: avoid;
+}
+
+/* Headings full width */
+#quizPage h1, #quizPage h2, #quizPage h3 {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* Avoid inherited center constraints */
+body, #app, .page, .page-wrap {
+  max-width: none !important;
+}
+
+  /* Hide navigation, sidebars, filters, search, and non-quiz content */
+  header, nav, footer,
+  #listPage, #resultsPage, #booksGrid,
+  #langSel, #searchBox, #filtersWrap,
+  .panel.sidebar, .facet, .facet-h, .filters,
+  #gradeFilters, #lexileFilters, #arFilters,
+  .submit-wrap button#submitBtn { display:none !important; }
+  /* Force only the quiz section to show */
+  #quizPage{ display:block !important; }
+  body{ background:#fff !important; }
+  header, nav, #listPage, #resultsPage, .submit-wrap button#submitBtn, #langSel, .filters, #booksGrid, footer{ display:none !important; }
+  #quizPage{ display:block !important; }
+  .submit-wrap{ display:block; }
+  .submit-wrap #printBtn{ display:none; } /* hide the button itself on paper */
+  body{ background:#fff !important; }
+}
+
+/* --- Anti-copy helpers (client-side, best-effort) --- */
+.noselect, #quizPage .q-body, #resultsPage, #bookDetail {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}
+input, textarea, button, select, label { user-select: auto !important; }
+
+
+@media print{
+  
+}
+
+@media print{
+  body::before{
+    content: "Readsquiz — © 2025";
+    position: fixed;
+    top: 50%; left: 50%; transform: translate(-50%,-50%) rotate(-25deg);
+    font-size: 72px; color: rgba(0,0,0,0.08);
+    letter-spacing: 2px; pointer-events: none; z-index: 9999; white-space: nowrap;
+  }
+}
+</style>
+</head>
+<body>
+
+  <noscript>
+    <div style="max-width:960px;margin:16px auto;padding:16px;background:#ffffff;border-radius:12px">
+      <h1>Readsquiz — AR-style Reading Comprehension Quizzes</h1>
+      <p>Readsquiz provides AR-style reading comprehension quizzes for popular elementary and middle school books.</p>
+      <p>Please enable JavaScript to browse the interactive quiz catalog.</p>
+      <p><a href="/sitemap.xml">View our sitemap</a> to discover quiz pages.</p>
+    </div>
+  </noscript>
+
+  <div class="wrap">
+    <!-- Sidebar -->
+    <aside class="panel sidebar" aria-label="Book filters">
+      <h2 id="t_filterBooks">Filter Books</h2>
+      <div class="facet-h" id="t_gradeLevels">Grade Levels</div><div id="gradeFilters" class="facet"></div>
+      <div class="facet-h" id="t_lexileLevels">Lexile Levels</div><div id="lexileFilters" class="facet"></div>
+      <div class="facet-h" id="t_readingLevels">Reading Levels</div><div id="arFilters" class="facet"></div>
+      <button id="clearBtn" class="clear" aria-label="Clear all filters">Clear All Filters</button>
+    </aside>
+
+    <main>
+      <!-- Branding -->
+      <header class="site" role="banner">
+        <div class="lang-switch">
+          <label for="langSel" class="pill" style="border:none;background:#ffffffaa;">🌐</label>
+          <select id="langSel" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="zh">简体中文</option>
+            <option value="es">Español</option>
+          </select>
+        </div>
+        <h1 id="t_siteTitle">Readsquiz</h1>
+        <h2 id="t_siteSubtitle">Quizzes for the Books Students Love and Teachers Recommend</h2>
+        <p id="t_tagline">Engage with stories, strengthen comprehension, and track progress across popular elementary and middle school books.</p>
+      </header>
+
+      <!-- Book list -->
+      <section id="listPage" class="panel" aria-labelledby="chooseHeading">
+        <h2 id="chooseHeading">Choose Your Book</h2>
+        <p id="t_chooseHelp">Search for books or use filters to find the perfect quiz for you</p>
+        <div class="search">
+          <input id="searchInput" type="text" placeholder="Search by book title or author..." aria-label="Search books"/>
+          <span class="icon" aria-hidden="true">🔎</span>
+        </div>
+        <div id="booksGrid">
+          <div id="loading" class="center" style="grid-column:1/-1;text-align:center;color:#444">Loading books…</div>
+        </div>
+      </section>
+
+      <!-- Quiz -->
+      <section id="quizPage" class="hidden" aria-live="polite">
+        <div class="hero">
+          <button id="backToList" class="back" aria-label="Back to book list">← <span class="icon" aria-hidden="true">📚</span><span id="t_backToBooks">Back to Books</span></button>
+          <h2 id="quizTitle" style="margin:10px 0 2px"></h2>
+          <div id="quizSub" class="pill"></div>
+        </div>
+        <div id="quizContent"></div>
+        <div class="submit-wrap">
+  <button id="printBtn" class="badge" style="background:linear-gradient(135deg,#0ea5e9,#22c55e)">🖨️ <span id="t_print">Print Questions</span></button>
+
+          <button id="submitBtn" class="badge" style="background:linear-gradient(135deg,#10b981,#059669)"><span id="t_submitBtn">Submit Quiz &amp; See Results</span></button>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section id="resultsPage" class="hidden panel">
+        <div class="hero">
+          <button id="backToList2" class="back">← <span class="icon" aria-hidden="true">📚</span><span id="t_backToBooks2">Back to Books</span></button>
+          <h2 id="resultsTitle" style="margin:10px 0 2px"></h2>
+        </div>
+        <div class="score" id="scoreBox">0/0</div>
+        <h3 id="t_answerReview">Answer Review &amp; Explanations</h3>
+        <div id="review"></div>
+      </section>
+    </main>
+  </div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* =================== URL params (SEO-friendly deep links) =================== */
+  function getUrlParams(){
+    try{
+      var u = new URL(window.location.href);
+      return {
+        lang: u.searchParams.get('lang'),
+        q: u.searchParams.get('q'),
+        book: u.searchParams.get('book')
+      };
+    }catch(e){ return {lang:null,q:null,book:null}; }
+  }
+
+  function setUrlParams(next){
+    try{
+      var u = new URL(window.location.href);
+      if(next.lang!=null) u.searchParams.set('lang', next.lang);
+      if(next.q!=null) u.searchParams.set('q', next.q);
+      if(next.book!=null) u.searchParams.set('book', next.book);
+      if(next.book===null) u.searchParams.delete('book');
+      if(next.q===null) u.searchParams.delete('q');
+      window.history.replaceState({}, '', u.toString());
+    }catch(e){}
+  }
+
+  /* =================== Meta tag helpers =================== */
+  function setMeta(name, content){
+    var el = document.querySelector('meta[name="'+name+'"]');
+    if(!el){
+      el = document.createElement('meta');
+      el.setAttribute('name', name);
+      document.head.appendChild(el);
+    }
+    el.setAttribute('content', content);
+  }
+  function setProp(property, content){
+    var el = document.querySelector('meta[property="'+property+'"]');
+    if(!el){
+      el = document.createElement('meta');
+      el.setAttribute('property', property);
+      document.head.appendChild(el);
+    }
+    el.setAttribute('content', content);
+  }
+  function setCanonical(url){
+    var link = document.querySelector('link[rel="canonical"]');
+    if(!link){
+      link = document.createElement('link');
+      link.setAttribute('rel','canonical');
+      document.head.appendChild(link);
+    }
+    link.setAttribute('href', url);
+  }
+
+  function metaForHome(){
+    var url = 'https://www.readsquiz.com/';
+    document.title = 'Readsquiz — AR-style Reading Comprehension Quizzes';
+    setMeta('description', 'Free AR-style reading comprehension quizzes for popular elementary & middle school books. Search by title/author, filter by grade, Lexile, and AR level.');
+    setCanonical(url);
+    setProp('og:url', url);
+    setProp('og:title', 'Readsquiz — AR-style Reading Comprehension Quizzes');
+    setProp('og:description', 'Free AR-style quizzes for popular and required books. Help students test comprehension and build reading confidence.');
+    setProp('og:type', 'website');
+    setMeta('twitter:title', 'Readsquiz — AR-style Reading Comprehension Quizzes');
+    setMeta('twitter:description', 'Free AR-style quizzes for popular and required books. Filter by grade, Lexile, and AR level.');
+  }
+
+  function metaForBook(b, id){
+    // Note: this is still a SPA URL; if you later create per-book static pages, point canonical there.
+    var url = 'https://www.readsquiz.com/?book=' + encodeURIComponent(id) + '&lang=' + encodeURIComponent(state.lang);
+    var title = (b && b.title ? b.title : id) + ' Quiz | Readsquiz';
+    var desc = 'AR-style reading comprehension quiz for ' + (b && b.title ? b.title : id) + (b && b.grade ? ' ('+b.grade+')' : '') + '.';
+    document.title = title;
+    setMeta('description', desc);
+    setCanonical(url);
+    setProp('og:url', url);
+    setProp('og:title', title);
+    setProp('og:description', desc);
+    setMeta('twitter:title', title);
+    setMeta('twitter:description', desc);
+    if(b && b.cover_image){
+      setProp('og:image', b.cover_image);
+      setMeta('twitter:image', b.cover_image);
+    }
+  }
+
+
+  /* =================== i18n =================== */
+  var I18N = {
+    en: {
+      siteTitle: "Readsquiz",
+      siteSubtitle: "Quizzes for the Books Students Love and Teachers Recommend",
+      tagline: "Engage with stories, strengthen comprehension, and track progress across popular elementary and middle school books.",
+      filterBooks: "Filter Books",
+      gradeLevels: "Grade Levels",
+      lexileLevels: "Lexile Levels",
+      readingLevels: "Reading Levels",
+      clearAll: "Clear All Filters",
+      chooseYourBook: "Choose Your Book",
+      chooseHelp: "Search for books or use filters to find the perfect quiz for you",
+      searchPH: "Search by book title or author...",
+      backToBooks: "Back to Books",
+      submitBtn: "Submit Quiz & See Results",
+      answerReview: "Answer Review & Explanations",
+      loading: "Loading books…",
+      noBooks: "No books found."
+    },
+    zh: {
+      siteTitle: "Readsquiz 读测",
+      siteSubtitle: "热门与推荐读物的理解测验",
+      tagline: "与故事互动，提升阅读理解，跟踪美国小学与初中常见读物的学习进度。",
+      filterBooks: "筛选图书",
+      gradeLevels: "年级",
+      lexileLevels: "蓝思分级",
+      readingLevels: "阅读等级",
+      clearAll: "清除所有筛选",
+      chooseYourBook: "选择你的图书",
+      chooseHelp: "通过搜索或筛选找到最适合你的测验",
+      searchPH: "按书名或作者搜索…",
+      backToBooks: "返回图书列表",
+      submitBtn: "提交测验并查看结果",
+      answerReview: "答案回顾与解析",
+      loading: "正在载入图书…",
+      noBooks: "未找到相关图书。"
+    },
+    es: {
+      siteTitle: "Readsquiz",
+      siteSubtitle: "Cuestionarios de los libros que los estudiantes aman y los docentes recomiendan",
+      tagline: "Conéctate con las historias, mejora la comprensión y haz seguimiento del progreso en libros populares de primaria y secundaria.",
+      filterBooks: "Filtrar Libros",
+      gradeLevels: "Grados",
+      lexileLevels: "Niveles Lexile",
+      readingLevels: "Niveles de Lectura",
+      clearAll: "Borrar todos los filtros",
+      chooseYourBook: "Elige Tu Libro",
+      chooseHelp: "Busca por título o usa filtros para encontrar el cuestionario perfecto",
+      searchPH: "Buscar por título del libro o autor...",
+      backToBooks: "Volver a Libros",
+      submitBtn: "Enviar cuestionario y ver resultados",
+      answerReview: "Revisión de Respuestas y Explicaciones",
+      loading: "Cargando libros…",
+      noBooks: "No se encontraron libros."
+    }
+  };
+
+  var state = { search: '', lang: localStorage.getItem('br_lang') || 'en' };
+
+  function applyI18n(){
+    var t = I18N[state.lang] || I18N.en;
+    document.documentElement.lang = state.lang;
+    document.getElementById('t_siteTitle').textContent = t.siteTitle;
+    document.getElementById('t_siteSubtitle').textContent = t.siteSubtitle;
+    document.getElementById('t_tagline').textContent = t.tagline;
+    document.getElementById('t_filterBooks').textContent = t.filterBooks;
+    document.getElementById('t_gradeLevels').textContent = t.gradeLevels;
+    document.getElementById('t_lexileLevels').textContent = t.lexileLevels;
+    document.getElementById('t_readingLevels').textContent = t.readingLevels;
+    document.getElementById('clearBtn').textContent = t.clearAll;
+    document.getElementById('chooseHeading').textContent = t.chooseYourBook;
+    document.getElementById('t_chooseHelp').textContent = t.chooseHelp;
+    document.getElementById('searchInput').placeholder = t.searchPH;
+    document.getElementById('t_backToBooks').textContent = t.backToBooks;
+    document.getElementById('t_backToBooks2').textContent = t.backToBooks;
+    document.getElementById('t_submitBtn').textContent = t.submitBtn;
+    document.getElementById('t_answerReview').textContent = t.answerReview;
+    var loading = document.getElementById('loading'); if(loading) loading.textContent = t.loading;
+  }
+
+  function setLanguage(lang){
+     state.lang = lang; localStorage.setItem('br_lang', lang); 
+     applyI18n();
+     // initialize from URL (?lang=, ?q=, ?book=) for shareable links
+     var params = getUrlParams();
+     if(params.lang){ state.lang = params.lang; localStorage.setItem('br_lang', state.lang); }
+     if(params.q){ state.search = params.q; }
+
+     setUrlParams({lang: state.lang, q: (state.search||null), book: (currentBookId||null)});
+   }
+
+  /* =============== existing app code =============== */
+  var books = {}; var currentBookId = null; var currentQuiz = null;
+  var answers = {}; 
+  var filters = { grades: new Set(), lexile: new Set(), ar: new Set() };
+
+  function $(s){return document.querySelector(s)}
+  function el(t,c){var n=document.createElement(t); if(c) n.className=c; return n;}
+  function show(n){n&&n.classList.remove('hidden')} function hide(n){n&&n.classList.add('hidden')}
+  function fetchJSON(p){return fetch(p,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' while loading '+p);return r.json();})}
+  function loadBooks(){return fetchJSON('data/books.json').then(function(j){books=j;})}
+  function loadQuestionsFor(id){var m=books[id]; if(!m||!m.dataFile) throw new Error('Missing dataFile for '+id); return fetchJSON(m.dataFile).then(function(d){currentQuiz=d; return d;})}
+
+  function parseLexile(s){var m=/([0-9]+)/.exec(s||''); return m?parseInt(m[1],10):null}
+  function lexileBucket(n){if(n==null) return 'Unknown'; if(n<600) return '≤600L'; if(n<700) return '600-700L'; if(n<800) return '700-800L'; if(n<900) return '800-900L'; if(n<1000) return '900-1000L'; return '1000L+'}
+  function parseAR(s){var n=parseFloat(String(s||'').replace(/[^0-9.]/g,'')); return isNaN(n)?null:n}
+  function arBucket(n){
+  if(n==null) return 'Unknown';
+  if(n<4.0) return '<4.0';
+  if(n<4.5) return '4.0–4.4';
+  if(n<5.0) return '4.5–4.9';
+  if(n<5.5) return '5.0–5.4';
+  if(n<6.0) return '5.5–5.9';
+  return '6.0+';
+}
+
+  function buildFacetCounts(){
+    var c={grades:{},lexile:{},ar:{}};
+    Object.keys(books).forEach(function(id){
+      var b=books[id]; var g=b.grade||'Unknown'; c.grades[g]=(c.grades[g]||0)+1;
+      var lb=lexileBucket(parseLexile(b.lexile)); c.lexile[lb]=(c.lexile[lb]||0)+1;
+      var arValSrc = (b.arScore!=null?b.arScore:(b.arLevel!=null?b.arLevel:b.readingLevel));
+      var ab = arBucket(parseAR(arValSrc));
+      c.ar[ab]=(c.ar[ab]||0)+1;
+    }); return c;
+  }
+  function renderFacet(containerId, items, filterSet){
+    var root=$(containerId); root.innerHTML='';
+    Object.keys(items).sort(function(a,b){return a.localeCompare(b,undefined,{numeric:true});}).forEach(function(label){
+      var row=document.createElement('label'); row.innerHTML='<input type="checkbox"> <span>'+label+'</span> <span class="count">'+items[label]+'</span>';
+      var cb=row.querySelector('input');
+      cb.addEventListener('change',function(){ if(cb.checked) filterSet.add(label); else filterSet.delete(label); renderList(); });
+      root.appendChild(row);
+    });
+  }
+  function setupFacets(){
+    var c=buildFacetCounts();
+    renderFacet('#gradeFilters',c.grades,filters.grades);
+    renderFacet('#lexileFilters',c.lexile,filters.lexile);
+    renderFacet('#arFilters',c.ar,filters.ar);
+    $('#clearBtn').addEventListener('click',function(){
+      filters.grades.clear(); filters.lexile.clear(); filters.ar.clear();
+      Array.prototype.forEach.call(document.querySelectorAll('.sidebar input[type="checkbox"]'),function(x){x.checked=false;});
+      state.search=''; $('#searchInput').value=''; renderList();
+    });
+  }
+
+  function matchesFilters(b){
+    var g=b.grade||'Unknown'; if(filters.grades.size && !filters.grades.has(g)) return false;
+    var lb=lexileBucket(parseLexile(b.lexile)); if(filters.lexile.size && !filters.lexile.has(lb)) return false;
+    var arVal = parseAR(b.arScore!=null?b.arScore:(b.arLevel!=null?b.arLevel:b.readingLevel));
+    var ab=arBucket(arVal); if(filters.ar.size && !filters.ar.has(ab)) return false;
+    return true;
+  }
+  function matchSearch(b,t){if(!t) return true; var q=(t||'').toLowerCase(); return String(b.title||'').toLowerCase().indexOf(q)!==-1 || String(b.author||'').toLowerCase().indexOf(q)!==-1;}
+
+  function renderList(){
+    var t = I18N[state.lang] || I18N.en;
+    var grid=$('#booksGrid'); grid.innerHTML='';
+    var ids=Object.keys(books);
+    var list=ids.filter(function(id){var b=books[id]; return matchSearch(b,state.search)&&matchesFilters(b);});
+    if(!list.length){var empty=el('div'); empty.style.gridColumn='1/-1'; empty.style.textAlign='center'; empty.textContent=t.noBooks; grid.appendChild(empty); return;}
+    list.forEach(function(id){
+      var b=books[id]; var card=el('div','book-card');
+
+      if(b.cover_image){
+        var img=el('img','cover'); img.src=b.cover_image; img.alt=(b.title||id)+' book cover'; img.loading='lazy';
+        img.onerror=function(){ if(img.parentNode){img.parentNode.removeChild(img); var f=el('div','fallback-icon'); f.textContent='📘'; card.appendChild(f);} };
+        card.appendChild(img);
+      }else{
+        var f=el('div','fallback-icon'); f.textContent=b.icon||'📘'; card.appendChild(f);
+      }
+
+      var ttitle=el('div','book-title'); ttitle.textContent=b.title||id; card.appendChild(ttitle);
+      var a=el('div','author'); a.textContent=b.author||''; card.appendChild(a);
+
+      var gradeText = (b.grade||'-');
+      var lexileText = 'Lexile: ' + (b.lexile||'-');
+      var arSrc = (b.arScore!=null?b.arScore:(b.arLevel!=null?b.arLevel:b.readingLevel));
+      var arText = 'AR Level: ' + (arSrc||'-');
+      var g=el('span','stat grade'); g.textContent=gradeText; card.appendChild(g);
+      var lx=el('span','stat lexile'); lx.textContent=lexileText; card.appendChild(lx);
+      var ar=el('span','stat ar'); ar.textContent=arText; card.appendChild(ar);
+
+      var q=el('div','badge'); q.textContent=(b.totalQuestions!=null?b.totalQuestions:'-')+' Questions'; card.appendChild(q);
+
+      card.addEventListener('click',function(){
+        currentBookId=id; $('#quizTitle').textContent=b.title||id; $('#quizSub').textContent=b.author||'';
+         setUrlParams({lang: state.lang, q: (state.search||null), book: currentBookId});
+         metaForBook(b, id);
+        clearAnswers();
+        loadQuestionsFor(id).then(function(){ renderQuiz(); hide($('#listPage')); hide($('#resultsPage')); show($('#quizPage')); window.scrollTo({top:0,behavior:'smooth'}); })
+          .catch(function(e){ alert('Failed to load questions: '+e.message); console.error(e); });
+      });
+
+      grid.appendChild(card);
+    });
+  }
+
+  function clearAnswers(){ Object.keys(answers).forEach(function(k){delete answers[k];}) }
+  function keyFor(si,qi){return 's'+si+'q'+qi}
+
+  function renderQuiz(){
+    var c=$('#quizContent'); c.innerHTML='';
+    if(!currentQuiz || !Array.isArray(currentQuiz.sections)){c.textContent='Invalid quiz format.'; return;}
+    currentQuiz.sections.forEach(function(section,si){
+      var sec=el('section','quiz-section');
+      var heading=el('div','section-heading'); heading.textContent=section.title||('Section '+(si+1)); sec.appendChild(heading);
+      (section.questions||[]).forEach(function(q,qi){
+        var card=el('div','q-card');
+        var prompt=el('div'); prompt.style.fontWeight='600'; prompt.textContent=(qi+1)+'. '+(q.text||''); card.appendChild(prompt);
+        var choices=el('div','choices');
+        (q.choices||[]).forEach(function(copt,ci){
+          var row=el('label','choice'); var input=el('input'); input.type='radio'; input.name=keyFor(si,qi); input.value=ci;
+          input.addEventListener('change',function(){answers[keyFor(si,qi)]=ci;}); var txt=el('span'); txt.textContent=' '+String.fromCharCode(65+ci)+') '+copt;
+          row.appendChild(input); row.appendChild(txt); choices.appendChild(row);
+        }); card.appendChild(choices); sec.appendChild(card);
+      }); c.appendChild(sec);
+    });
+  }
+
+  function renderResults(){
+    var meta=books[currentBookId]||{}; var t = I18N[state.lang] || I18N.en;
+    $('#resultsTitle').textContent=(meta.title||currentBookId)+' - '+t.answerReview;
+    var correct=0,total=0; var review=$('#review'); review.innerHTML='';
+    (currentQuiz.sections||[]).forEach(function(section,si){
+      (section.questions||[]).forEach(function(q,qi){
+        total+=1; var k=keyFor(si,qi); var picked=answers[k]; if(typeof q.correct==='number' && picked===q.correct) correct+=1;
+        var box=el('div','q-card'); var title=el('div'); title.style.fontWeight='700'; title.textContent='Question '+total+': '+(q.text||''); box.appendChild(title);
+        var your=el('div'); your.style.marginTop='6px'; your.innerHTML='<strong>Your Answer:</strong> '+(picked!=null?(q.choices&&q.choices[picked]):'No answer')+(picked===q.correct?' ✅':' ❌'); box.appendChild(your);
+        var corr=el('div'); corr.style.marginTop='4px'; corr.innerHTML='<strong>Correct Answer:</strong> '+(q.choices&&q.choices[q.correct]?q.choices[q.correct]:'-'); box.appendChild(corr);
+        if(q.explanation){var exp=el('div'); exp.style.marginTop='8px'; exp.style.background='#eef2ff'; exp.style.padding='10px'; exp.style.borderRadius='10px'; exp.innerHTML='<em>Explanation:</em> '+q.explanation; box.appendChild(exp);}
+        review.appendChild(box);
+      });
+    }); $('#scoreBox').textContent=correct+'/'+total;
+  }
+
+  function wire(){
+    $('#langSel').value = state.lang;
+    $('#langSel').addEventListener('change', function(e){ setLanguage(e.target.value); });
+
+    $('#searchInput').addEventListener('input',function(e){state.search=e.target.value||''; setUrlParams({lang: state.lang, q: (state.search||null), book: (currentBookId||null)}); renderList();});
+    $('#backToList').addEventListener('click',function(){hide($('#quizPage'));show($('#listPage')); currentBookId=null; setUrlParams({lang: state.lang, q: (state.search||null), book: null}); metaForHome();});
+    $('#backToList2').addEventListener('click',function(){hide($('#resultsPage'));show($('#listPage')); currentBookId=null; setUrlParams({lang: state.lang, q: (state.search||null), book: null}); metaForHome();});
+    $('#submitBtn').addEventListener('click',function(){renderResults();hide($('#quizPage'));show($('#resultsPage'));window.scrollTo({top:0,behavior:'smooth'});});
+  }
+
+  (function boot(){
+    applyI18n();
+    loadBooks().then(function(){
+      // apply initial meta for home
+      metaForHome();
+      setupFacets();
+      // set initial search box value from URL
+      if(state.search){ $('#searchInput').value = state.search; }
+      renderList();
+      wire();
+      // deep-link to a specific book if provided
+      var params2 = getUrlParams();
+      if(params2.book && books[params2.book]){
+        var id = params2.book; var b = books[id];
+        currentBookId = id;
+        $('#quizTitle').textContent = b.title||id; $('#quizSub').textContent = b.author||'';
+        clearAnswers();
+        setUrlParams({lang: state.lang, q: (state.search||null), book: currentBookId});
+        metaForBook(b, id);
+        loadQuestionsFor(id).then(function(){ renderQuiz(); hide($('#listPage')); hide($('#resultsPage')); show($('#quizPage')); window.scrollTo({top:0,behavior:'smooth'}); })
+          .catch(function(e){ console.error(e); });
+      }
+    })
+               .catch(function(e){console.error(e);$('#booksGrid').innerHTML='<div style="grid-column:1/-1;text-align:center">Failed to load books: '+e.message+'</div>';});
+  })();
+})();</script>
+<script>
+(function(){
+  const btn = document.getElementById('printBtn');
+  if(btn){
+    btn.addEventListener('click', function(){
+      // Ensure the quiz page is visible for printing
+      const quizPage = document.getElementById('quizPage');
+      if(quizPage){ quizPage.classList.remove('hidden'); }
+      window.print();
+    });
+  }
+})();
+</script>
+
+
+<script>
+(function(){
+  const kill = e => { e.preventDefault(); e.stopPropagation(); return false; };
+  window.addEventListener('contextmenu', kill, true);
+  window.addEventListener('dragstart', kill, true);
+  ['copy','cut','paste'].forEach(evt => window.addEventListener(evt, kill, true));
+  ['bookDetail','quizPage','resultsPage'].forEach(id => { const el = document.getElementById(id); if(el){ el.classList.add('noselect'); } });
+  window.addEventListener('keydown', function(e){
+    const k = (e.key||'').toLowerCase();
+    const ctrl = e.ctrlKey || e.metaKey;
+    const blocked = ((ctrl && (k==='c'||k==='s'||k==='u'||k==='p'||k==='i')) || e.key==='F12' || e.keyCode===123 || (ctrl && e.shiftKey && (k==='i'||k==='c'||k==='j')));
+    if(blocked){ e.preventDefault(); e.stopPropagation(); return false; }
+  }, true);
+  document.addEventListener('selectionchange', function(){
+    const sel = window.getSelection && window.getSelection();
+    if(sel && sel.toString().length>0){ try{ sel.removeAllRanges(); }catch(_){} }
+  });
+})();
+</script>
+
+</body>
+</html>

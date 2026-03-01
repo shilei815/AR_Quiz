@@ -1,0 +1,430 @@
+{
+  "title": "Sarah, Plain and Tall",
+  "author": "Patricia MacLachlan",
+  "grade": "4th-5th Grade",
+  "lexile": "560L",
+  "arLevel": "3.4",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who writes the letter that brings Sarah to the Witting family?",
+          "choices": [
+            "Caleb",
+            "Anna",
+            "Papa (Jacob)",
+            "Aunt Mattie"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where is Sarah from before she visits the prairie?",
+          "choices": [
+            "Maine by the sea",
+            "Ohio River valley",
+            "Dakota Territory",
+            "Texas hill country"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Sarah bring as a gift when she arrives?",
+          "choices": [
+            "A seashell collection and her cat",
+            "A quilt she sewed",
+            "A jar of blueberry jam",
+            "A pair of binoculars"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Sarah’s cat?",
+          "choices": [
+            "Lottie",
+            "Seal",
+            "Puck",
+            "Dory"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What chore does Sarah learn that shows she is willing to adapt to prairie life?",
+          "choices": [
+            "Milking the cow and driving the wagon",
+            "Planting orange trees",
+            "Sailing a small boat on the river",
+            "Weaving fishing nets"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which children live with Papa on the prairie?",
+          "choices": [
+            "Anna and Caleb",
+            "Maggie and Matthew",
+            "Rose and Peter",
+            "Sarah and William"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happened to Anna and Caleb’s mother?",
+          "choices": [
+            "She moved back east",
+            "She died after Caleb’s birth",
+            "She works in town",
+            "She is visiting relatives"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What weather event tests Sarah soon after she arrives?",
+          "choices": [
+            "A tornado",
+            "A dust storm",
+            "A long, fierce winter snow",
+            "A hailstorm that flattens the fields"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who are the neighbor couple that befriend Sarah and the Wittings?",
+          "choices": [
+            "Maggie and Matthew",
+            "Lucy and Tom",
+            "Hannah and Eli",
+            "Nell and John"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What color is Sarah’s favorite bonnet, which becomes a small symbol in the story?",
+          "choices": [
+            "Blue, like the sea and sky she loves",
+            "Green, matching the prairie grass",
+            "Red, like Caleb’s kite tail",
+            "Yellow, like sunflowers"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Papa place an ad for a mail‑order bride?",
+          "choices": [
+            "He wants to show off his farm to visitors",
+            "He hopes to find companionship and a caring partner to help raise Anna and Caleb after loss",
+            "He plans to sell the farm and travel",
+            "He wants a housekeeper only for a short time"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Sarah’s habit of comparing the prairie to the sea suggest about her feelings?",
+          "choices": [
+            "She dislikes nature entirely",
+            "She is trying to hold on to home while learning to love a new landscape, blending memory with the present",
+            "She wants to move to the mountains instead",
+            "She is writing a geography report"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Caleb worry that Sarah might leave?",
+          "choices": [
+            "She says the ocean is better than everything on the prairie",
+            "He fears more loss after his mother’s death and watches for signs that people won’t stay",
+            "He doesn’t like cats and wants Seal gone",
+            "He prefers their neighbor Maggie instead"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is highlighted when Sarah insists on learning to drive the wagon and help with chores?",
+          "choices": [
+            "Independence and choice—she wants to belong through action, not just words",
+            "Competition—she wants to do more than Papa",
+            "Revenge—she wants to prove the neighbors wrong",
+            "Secrecy—she hides her skills from the children"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can readers infer from Sarah painting the old rooms and bringing flowers inside?",
+          "choices": [
+            "She hopes to sell the house quickly",
+            "She wants to brighten life and create a home that blends her identity with the family’s needs",
+            "She plans to open a shop in the parlor",
+            "She is practicing for an art contest"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the hailstorm scene develop the story’s message about family?",
+          "choices": [
+            "It shows that danger separates people who are not related",
+            "It reveals how working together in crisis builds trust and belonging",
+            "It proves that chores are more important than safety",
+            "It shows that Sarah prefers city life"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Sarah’s letter writing to her brother William important?",
+          "choices": [
+            "It demonstrates she is indecisive about everything",
+            "It shows she seeks counsel and reassures family back home while she makes a brave, thoughtful choice",
+            "It is required by the town’s rules",
+            "It is part of a secret business plan"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Caleb’s constant questioning (“Will you stay? Do you miss the sea?”) reveal?",
+          "choices": [
+            "He likes to annoy Sarah",
+            "He worries about repeating loss and needs clear promises to feel safe",
+            "He is testing Sarah to make her fail",
+            "He prefers silence to conversation"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is supported when Sarah teaches Papa and the children to see the prairie’s colors the way she sees the sea’s?",
+          "choices": [
+            "Nature is uninteresting",
+            "Perspective and love can transform how a place feels and help people heal",
+            "Only experts can appreciate beauty",
+            "The prairie has no beauty compared to the ocean"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Sarah venture out alone to drive the wagon to town?",
+          "choices": [
+            "She wants to leave without saying goodbye",
+            "She wants to prove to herself and the family that she can choose to stay from strength, not because she is trapped or helpless",
+            "She has lost the cat and must search all day",
+            "She wants to buy a boat"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Sarah’s connection to the sea function as a motif throughout the story?",
+          "choices": [
+            "It is only a travel advertisement for Maine",
+            "It threads memory and identity into her new life, helping her translate love of one place into love for another",
+            "It prevents her from learning new skills",
+            "It signals that she cannot adapt to change"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author include scenes of simple tasks like cutting ice, making meals, and mending?",
+          "choices": [
+            "To slow the plot without purpose",
+            "To show daily labor as the ground where trust, teaching, and belonging are built",
+            "To confuse readers with too many details",
+            "To hide the main conflict"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of Sarah teaching the children to swim in the cow pond?",
+          "choices": [
+            "It is a joke about cows",
+            "It symbolizes bringing a piece of the sea’s freedom to the prairie and building confidence together",
+            "It proves the prairie is the same as Maine",
+            "It shows Sarah ignores safety"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the point of view (Anna’s narration) shape the reader’s understanding of Sarah?",
+          "choices": [
+            "We see Sarah only as a rival for attention, with no warmth",
+            "We see Sarah through a child’s cautious hope, noticing small gestures that reveal character",
+            "We learn nothing about Sarah’s actions",
+            "We only read letters, not scenes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Maggie’s arrival and friendship with Sarah important?",
+          "choices": [
+            "It creates jealousy that breaks the family apart",
+            "It offers Sarah a model of thriving prairie womanhood and a support network, easing her decision to stay",
+            "It provides comic relief only",
+            "It introduces a new setting for a sequel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Papa’s careful, few words suggest about his character and grief?",
+          "choices": [
+            "He is uninterested in his children",
+            "He is harsh and careless",
+            "He feels deeply but speaks sparingly; responsibility and love show more in actions than speeches",
+            "He plans to move away alone"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Sarah’s willingness to try new tools and tasks contribute to the novel’s resolution?",
+          "choices": [
+            "It proves she will leave soon for a better job",
+            "It demonstrates commitment and partnership, turning visitors into family through shared work",
+            "It causes conflict with neighbors that remains unresolved",
+            "It delays the decision to marry indefinitely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by Sarah sketching and painting scenes of the prairie?",
+          "choices": [
+            "She is planning to sell the farm’s artwork",
+            "She is imposing her old life onto the family",
+            "She is making meaning of change, seeing beauty clearly so she can belong with honesty",
+            "She is bored with farm life"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the children’s fear during Sarah’s trip to town a turning point?",
+          "choices": [
+            "They realize they actually want Sarah to go back to Maine",
+            "They recognize that love involves risk, and that trust means allowing Sarah to choose freely",
+            "They decide to stop helping on the farm",
+            "They lose Seal and give up hope"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the ending reinforce the central conflict’s resolution?",
+          "choices": [
+            "Sarah decides to visit only in the summers",
+            "Sarah promises to stay, and the family, now stronger and more open, begins a future shaped by shared love and work",
+            "Papa sells the farm and moves east",
+            "The neighbors move away and the family is isolated"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why likely did MacLachlan set the story on the prairie rather than by the sea?",
+          "choices": [
+            "To remove interesting scenery",
+            "To contrast two powerful landscapes so themes of loss, belonging, and resilience can be seen in relief",
+            "To make chores the only focus",
+            "To avoid writing about boats"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the gentle, spare writing style support the book’s message?",
+          "choices": [
+            "It hides emotions completely",
+            "It mirrors the plainness of prairie life while letting small acts of love and choice shine clearly",
+            "It makes the book difficult to read",
+            "It turns the story into a mystery"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose is served by the mail‑order bride premise presented through letters?",
+          "choices": [
+            "It creates distance that prevents any connection",
+            "It allows characters to weigh hopes and fears honestly, showing commitment as a thoughtful, mutual choice",
+            "It is only a joke about the mail",
+            "It avoids building any suspense"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include moments of humor (like Seal’s reactions) in a story about grief and change?",
+          "choices": [
+            "To trivialize the family’s loss",
+            "To keep younger readers engaged and to balance sorrow with warmth and hope",
+            "To mock the characters",
+            "To lengthen the book unnecessarily"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What effect does showing Sarah actively choosing to stay have on the story’s theme?",
+          "choices": [
+            "It suggests belonging can be commanded",
+            "It emphasizes that family forms through chosen love and shared work, not just need",
+            "It argues that promises are unimportant",
+            "It means the prairie will never feel like home"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why are sensory details (colors of grass, wind sounds, feel of hail) used throughout?",
+          "choices": [
+            "To distract from the plot",
+            "To immerse readers so the emotional journey is anchored in a vivid, tangible world",
+            "To teach science facts",
+            "To make the chapters longer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Anna’s narration help fulfill the author’s purpose?",
+          "choices": [
+            "It limits understanding to sarcastic comments",
+            "It offers a child’s honest lens on trust, fear, and hope, helping readers feel the stakes of Sarah’s choice",
+            "It hides important events",
+            "It replaces all dialogue with summaries"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author avoid a dramatic villain and focus on everyday trials?",
+          "choices": [
+            "To show that real courage often appears in ordinary faithfulness, patience, and kindness",
+            "To remove conflict from the story",
+            "To criticize prairie families",
+            "To make the book a comedy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose do Maggie and Matthew serve in the narrative?",
+          "choices": [
+            "They add unnecessary characters",
+            "They provide a contrast and community model, showing how friendship supports new beginnings",
+            "They represent city life",
+            "They block Sarah from making decisions"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end with images of work and everyday routines rather than a grand ceremony?",
+          "choices": [
+            "To argue that lasting love is lived in daily acts, where home is continually made together",
+            "To avoid writing an ending",
+            "To set up a sequel cliffhanger",
+            "To keep the plot unresolved"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

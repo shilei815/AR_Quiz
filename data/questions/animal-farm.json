@@ -1,0 +1,630 @@
+{
+  "title": "Animal Farm",
+  "author": "George Orwell",
+  "grade": "8th-9th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the old pig who gives the first speech that inspires the rebellion?",
+          "choices": [
+            "Old Major",
+            "Napoleon",
+            "Snowball",
+            "Squealer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the original name of the farm at the beginning of the story?",
+          "choices": [
+            "Manor Farm",
+            "Animal Farm",
+            "Liberty Farm",
+            "Freedom Farm"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is the farmer who owns the farm at the start of the novel?",
+          "choices": [
+            "Mr. Frederick",
+            "Mr. Pilkington",
+            "Mr. Jones",
+            "Mr. Whymper"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What song does Old Major teach the animals as a vision of a better future?",
+          "choices": [
+            "Anthem of the Animals",
+            "Beasts of England",
+            "Song of the Rebellion",
+            "Voices of the Farm"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What name do the animals give the farm after they drive out Mr. Jones?",
+          "choices": [
+            "Liberty Farm",
+            "Equality Farm",
+            "Animal Farm",
+            "Revolution Farm"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which two pigs initially compete for leadership after the rebellion?",
+          "choices": [
+            "Napoleon and Squealer",
+            "Snowball and Squealer",
+            "Napoleon and Moses",
+            "Napoleon and Snowball"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which animal is a huge, hard-working cart-horse known for the motto, 'I will work harder'?",
+          "choices": [
+            "Boxer",
+            "Clover",
+            "Benjamin",
+            "Mollie"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which animal is a cynical donkey who rarely gets enthusiastic about the revolution?",
+          "choices": [
+            "Moses",
+            "Benjamin",
+            "Muriel",
+            "Boxer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which animal acts as Napoleon\u2019s main spokesman and persuades the animals with clever speeches?",
+          "choices": [
+            "Boxer",
+            "Snowball",
+            "Squealer",
+            "Clover"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What project does Snowball propose that he claims will make life easier for all the animals?",
+          "choices": [
+            "A larger barn",
+            "A windmill",
+            "A new fence",
+            "A canal"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who secretly raises the puppies to become his private guard dogs?",
+          "choices": [
+            "Snowball",
+            "Napoleon",
+            "Mr. Jones",
+            "Squealer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Snowball after Napoleon unleashes the dogs at a meeting?",
+          "choices": [
+            "He is elected leader",
+            "He is arrested",
+            "He is chased off the farm",
+            "He is given windmill control"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which animal loves sugar and ribbons and eventually leaves the farm to be with humans?",
+          "choices": [
+            "Clover",
+            "Mollie",
+            "Muriel",
+            "Moses"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What kind of animal is Moses, who talks about Sugarcandy Mountain?",
+          "choices": [
+            "A raven",
+            "A donkey",
+            "A pig",
+            "A sheep"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What ultimately happens to Boxer when he grows weak and collapses?",
+          "choices": [
+            "He retires",
+            "He is sold to the knacker though pigs claim hospital",
+            "He escapes",
+            "He becomes a guard dog"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why do the pigs claim that they must take the milk and apples for themselves?",
+          "choices": [
+            "They need it to think clearly",
+            "Others dislike them",
+            "It will spoil otherwise",
+            "Animals voted for it"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Boxer\u2019s motto 'I will work harder' reveal?",
+          "choices": [
+            "He is lazy",
+            "He trusts the pigs fully and believes work solves problems",
+            "He plans rebellion",
+            "He doesn't care"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the changing of the Seven Commandments suggest?",
+          "choices": [
+            "Pigs forget easily",
+            "They listen to others",
+            "They rewrite laws to excuse behavior",
+            "They simplify rules"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do animals accept Squealer\u2019s altered versions of events?",
+          "choices": [
+            "They love speeches",
+            "They are tired and afraid",
+            "They keep written journals",
+            "They want to be pigs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is suggested by pigs gaining comfort while others work harder?",
+          "choices": [
+            "Equality grows",
+            "Classes fade",
+            "Unequal power can develop even in equality movements",
+            "Animals are lazy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Napoleon use Snowball as a scapegoat?",
+          "choices": [
+            "Snowball truly returns",
+            "To avoid blame and unite animals against a fake enemy",
+            "Animals ask him to",
+            "Humans demand it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do Napoleon\u2019s dogs symbolize?",
+          "choices": [
+            "Pets",
+            "Secret police force",
+            "Confused workers",
+            "Future leaders"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is shown by the sheep chanting slogans?",
+          "choices": [
+            "Deep thinking grows",
+            "Slogans can replace thinking and control crowds",
+            "Sheep are geniuses",
+            "Chanting has no effect"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Benjamin\u2019s attitude suggest?",
+          "choices": [
+            "He is hopeful",
+            "He thinks nothing changes",
+            "He wants leadership",
+            "He sees no changes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by pigs moving into the farmhouse?",
+          "choices": [
+            "Protection duty",
+            "Becoming like humans",
+            "Creating museum",
+            "Comforting others"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why can't animals remember original commandments well?",
+          "choices": [
+            "Never written",
+            "Memory is unreliable when leaders rewrite history",
+            "Animals pretend to forget",
+            "Too short"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do pigs control reading and writing?",
+          "choices": [
+            "Fun hobby",
+            "Others uninterested",
+            "Literacy gives power to rewrite truth",
+            "Humans ordered it"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is suggested by 'some animals are more equal than others'?",
+          "choices": [
+            "Equality is easy",
+            "Rules always followed",
+            "Language can justify unfair power",
+            "Equality unimportant"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Boxer\u2019s motto 'Napoleon is always right' show?",
+          "choices": [
+            "Never question leaders",
+            "Blind loyalty allows abuse",
+            "Leaders know best",
+            "Advice unnecessary"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can be inferred from animals\u2019 lives under pigs vs. Mr. Jones?",
+          "choices": [
+            "Better in all ways",
+            "Same hunger and fear under new rulers",
+            "Total freedom",
+            "They can leave"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the rebellion function in the story?",
+          "choices": [
+            "Final event",
+            "Comic relief",
+            "A hopeful beginning later betrayed",
+            "No impact"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does treatment of the hens reveal?",
+          "choices": [
+            "Napoleon compromises",
+            "Hens powerful",
+            "Napoleon uses starvation to crush resistance",
+            "Voting solves all"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why are the public executions important?",
+          "choices": [
+            "Forgiveness time",
+            "Show Napoleon uses terror",
+            "Reveal all are traitors",
+            "Snowball returned"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the windmill symbolize?",
+          "choices": [
+            "Storage",
+            "Animals\u2019 hopes exploited",
+            "Pig artwork",
+            "Jones\u2019 promise"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of Squealer\u2019s statistics?",
+          "choices": [
+            "Animals convinced things improved despite misery",
+            "Animals argue math",
+            "Pigs lose power",
+            "Animals ignore him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Animal Farm trading with humans reveal?",
+          "choices": [
+            "No trade",
+            "Pigs cooperate for gain",
+            "Humans copy animals",
+            "Enemies remain unchanged"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is animal illiteracy important?",
+          "choices": [
+            "Simplifies story",
+            "Shows rewriting history possible",
+            "Reading useless",
+            "Animals prefer ignorance"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Moses\u2019 Sugarcandy Mountain affect animals?",
+          "choices": [
+            "Motivates hard work",
+            "Distracts them with hope",
+            "Causes rebellion",
+            "Proves Napoleon perfect"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the card-playing scene important?",
+          "choices": [
+            "No humans allowed",
+            "Pigs indistinguishable from humans",
+            "Pigs lose power",
+            "New commandments"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Boxer\u2019s fate criticize system?",
+          "choices": [
+            "Retirement praised",
+            "Hard workers discarded by corrupt leadership",
+            "No one works",
+            "Retirement homes safe"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do living conditions contrast?",
+          "choices": [
+            "All equal",
+            "Pigs comfortable while others starve",
+            "Pigs starve",
+            "No farmhouse usage"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do changing commandments show?",
+          "choices": [
+            "Propaganda useless",
+            "Repeated lies rewrite reality",
+            "Laws unchanged",
+            "Animals always notice"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why use fable instead of direct history?",
+          "choices": [
+            "Hide message",
+            "Remove meaning",
+            "Make political ideas accessible and symbolic",
+            "Avoid seriousness"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why build windmill repeatedly?",
+          "choices": [
+            "Lazy animals",
+            "Dedication exploited by pigs",
+            "Windmills easy",
+            "Construction preferred"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Napoleon\u2019s rise show danger?",
+          "choices": [
+            "Strong leaders best",
+            "Voting useless",
+            "Unchecked power becomes dictatorship",
+            "Kings needed"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why use animals instead of humans?",
+          "choices": [
+            "Teach animal care",
+            "Avoid humans",
+            "Make criticism symbolic and accessible",
+            "No real-world link"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why show pigs becoming like humans?",
+          "choices": [
+            "Animals evolve",
+            "Revolutionary leaders can become corrupt",
+            "Humans identical to pigs",
+            "Change impossible"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why emphasize manipulation of language?",
+          "choices": [
+            "Teach vocabulary",
+            "Show how language controls belief",
+            "Animals love poetry",
+            "Laws rhyme"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What warning about power?",
+          "choices": [
+            "Gov\u2019t always fair",
+            "Citizens must watch leaders or lose freedom",
+            "Never protest",
+            "Animals should rule humans"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Boxer\u2019s blind loyalty?",
+          "choices": [
+            "Praise obedience",
+            "Criticize laziness",
+            "Show loyalty can unintentionally support injustice",
+            "Show intelligence unimportant"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why include harsh violence?",
+          "choices": [
+            "Violence fun",
+            "Shock readers and show fear as control",
+            "Revolutions peaceful",
+            "Animals enjoy punishment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end with pigs indistinguishable from humans?",
+          "choices": [
+            "Vision problem",
+            "Joke",
+            "Show pigs fully became oppressors",
+            "Suggest evolution"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What message about education?",
+          "choices": [
+            "Dangerous",
+            "Only pigs deserve learning",
+            "Control of knowledge enables deception",
+            "Reading causes rebellion"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why include Squealer?",
+          "choices": [
+            "Comic relief",
+            "Propaganda figure justifying anything",
+            "Honest reporter",
+            "Silence pigs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message about revolutions?",
+          "choices": [
+            "Always succeed",
+            "Useless",
+            "Can be betrayed by power-hungry leaders",
+            "No effect on people"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why show worsening conditions despite hard work?",
+          "choices": [
+            "Work harmful",
+            "Promises can exploit workers while leaders benefit",
+            "Animals farm poorly",
+            "Weather only issue"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Sugarcandy Mountain?",
+          "choices": [
+            "Vacation ad",
+            "Mock religion fully",
+            "Show how hope pacifies suffering",
+            "Encourage exploration"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why use simple style?",
+          "choices": [
+            "Make boring",
+            "Make message widely understandable",
+            "Hide meaning",
+            "Focus on weather"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lesson about power?",
+          "choices": [
+            "Power always kind",
+            "Only animals hold power",
+            "Unchecked power corrupts even noble causes",
+            "Politics irrelevant"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Orwell\u2019s overall purpose?",
+          "choices": [
+            "Light fun story",
+            "Farm instruction",
+            "Political warning about corruption and lost equality",
+            "Stop chanting"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "title": "Ender's Game",
+  "author": "Orson Scott Card",
+  "grade": "6th-7th Grade",
+  "lexile": "780L",
+  "arLevel": "5.5",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Ender Wiggin’s real first name?",
+          "choices": [
+            "Alan",
+            "Andrew",
+            "Arthur",
+            "Aaron"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the government monitor Ender as a child?",
+          "choices": [
+            "He is physically stronger than other children",
+            "He committed a crime at school",
+            "He shows unusual intelligence and leadership potential",
+            "He is the son of a famous general"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What device is removed from Ender at the beginning of the novel?",
+          "choices": [
+            "The battle suit",
+            "The mind shield",
+            "The monitor",
+            "The translator chip"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is Ender’s older brother?",
+          "choices": [
+            "Valentine",
+            "Peter",
+            "Bean",
+            "Alai"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Ender’s older sister?",
+          "choices": [
+            "Rose",
+            "Petra",
+            "Valentine",
+            "Shen"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where is Ender sent to be trained?",
+          "choices": [
+            "Battle School",
+            "Earth Academy",
+            "Strategic Corps",
+            "Command School"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the main purpose of Battle School?",
+          "choices": [
+            "To protect children from alien attacks",
+            "To study child psychology",
+            "To train children to become military commanders",
+            "To teach advanced science and engineering"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of the zero-gravity training room?",
+          "choices": [
+            "The Battle Room",
+            "The Freefall Chamber",
+            "The Launch Bay",
+            "The Arena"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which commander becomes Ender’s close friend and ally?",
+          "choices": [
+            "Bonzo",
+            "Dink",
+            "Bernard",
+            "Alai"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who becomes one of Ender’s most trusted friends and teammates later in the story?",
+          "choices": [
+            "Bean",
+            "Graff",
+            "Peter",
+            "Mazer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Ender’s primary teacher and commander overseeing his training?",
+          "choices": [
+            "Mazer Rackham",
+            "Admiral Chamrajnagar",
+            "Major Anderson",
+            "Colonel Graff"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What happens to Bonzo Madrid after his final confrontation with Ender?",
+          "choices": [
+            "He transfers schools",
+            "He is expelled",
+            "He is killed",
+            "He apologizes and leaves"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where does Ender receive his final training?",
+          "choices": [
+            "Earth Military Academy",
+            "The Fleet Base",
+            "Battle School",
+            "Command School"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What enemy species is humanity preparing to fight?",
+          "choices": [
+            "The Draycons",
+            "The Martians",
+            "The Formics",
+            "The Xenids"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What shocking truth does Ender learn at the end of the novel?",
+          "choices": [
+            "The Formics were still attacking Earth",
+            "His brother betrayed him",
+            "He was unknowingly fighting real battles",
+            "The war was already over"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Ender often feel isolated despite his success?",
+          "choices": [
+            "He dislikes teamwork",
+            "His empathy and intelligence set him apart from others",
+            "He refuses to follow rules",
+            "He is physically weak"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is developed through Ender’s constant testing and pressure?",
+          "choices": [
+            "The danger of technology",
+            "The value of competition alone",
+            "The cost of leadership and responsibility",
+            "The importance of physical strength"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Ender hate fighting even though he is good at it?",
+          "choices": [
+            "He fears punishment",
+            "He prefers academic challenges",
+            "He wants to impress adults",
+            "He understands the harm and loss it causes"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the novel suggest about empathy as a strength?",
+          "choices": [
+            "Empathy prevents success",
+            "Empathy weakens military effectiveness",
+            "Understanding others can make someone a better leader",
+            "Empathy is unnecessary in war"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Ender’s relationship with Valentine influence him?",
+          "choices": [
+            "She manipulates him politically",
+            "She pressures him to win at all costs",
+            "She isolates him from others",
+            "She provides emotional support and moral grounding"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What idea is reinforced by Ender being pushed beyond normal limits?",
+          "choices": [
+            "Training eliminates emotion",
+            "Children are naturally resilient",
+            "Rules should never be questioned",
+            "Exceptional talent often comes with personal sacrifice"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Peter contrasted with Ender throughout the novel?",
+          "choices": [
+            "To explore different uses of power and control",
+            "To emphasize physical differences",
+            "To explain political systems",
+            "To show that siblings are always rivals"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the Formic war symbolize beyond a physical conflict?",
+          "choices": [
+            "An inevitable cycle of violence",
+            "A misunderstanding caused by technology",
+            "Fear of the unknown and moral consequences of survival",
+            "A competition for resources"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Ender value winning decisively?",
+          "choices": [
+            "To prevent future conflicts and suffering",
+            "To gain popularity",
+            "To impress commanders",
+            "To avoid punishment"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is highlighted by the adults manipulating Ender?",
+          "choices": [
+            "The ethical cost of using children for war",
+            "The value of obedience",
+            "The power of hierarchy",
+            "The necessity of secrecy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Ender feel responsible for his enemies?",
+          "choices": [
+            "He fears retaliation",
+            "He wants recognition",
+            "He is ordered to",
+            "He empathizes deeply, even with those he defeats"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the isolation of Command School emphasize?",
+          "choices": [
+            "The excitement of space travel",
+            "The comfort of discipline",
+            "The loneliness of ultimate leadership",
+            "The joy of independence"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the novel portray victory?",
+          "choices": [
+            "As meaningless",
+            "As purely heroic",
+            "As accidental",
+            "As morally complex and emotionally costly"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Ender’s nickname ‘Third’ represent thematically?",
+          "choices": [
+            "A random label",
+            "A secret identity",
+            "The burden of expectations placed on him",
+            "A mark of honor"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What lesson does Ender learn about understanding the enemy?",
+          "choices": [
+            "Force is the only solution",
+            "Communication is impossible",
+            "To defeat them, one must truly understand them",
+            "Enemies are always evil"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the structure of Battle School training affect Ender’s development?",
+          "choices": [
+            "It removes all emotional growth",
+            "It limits his independence",
+            "It forces him to adapt quickly and think creatively under pressure",
+            "It encourages strict obedience only"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Ender defeat opponents completely rather than partially?",
+          "choices": [
+            "He is following written rules",
+            "He fears losing points",
+            "He enjoys violence",
+            "He wants to end conflict permanently"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What role does the Battle Room play in revealing Ender’s leadership?",
+          "choices": [
+            "It rewards aggression alone",
+            "It tests physical endurance only",
+            "It removes strategic thinking",
+            "It shows his ability to innovate and inspire teamwork"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Graff believe Ender must be isolated?",
+          "choices": [
+            "Ender prefers being alone",
+            "Rules require separation",
+            "Other children dislike Ender",
+            "Isolation forces him to rely on himself and grow stronger"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Bean complement Ender as a character?",
+          "choices": [
+            "He mirrors Peter’s cruelty",
+            "He challenges Ender’s authority constantly",
+            "He provides analytical insight and loyal support",
+            "He represents political ambition"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the significance of the computer game Ender plays?",
+          "choices": [
+            "It reflects his psychological struggles and moral dilemmas",
+            "It is used to spy on him only",
+            "It predicts future battles exactly",
+            "It trains reflexes exclusively"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel blur the line between game and reality?",
+          "choices": [
+            "By revealing simulations are real battles",
+            "By focusing on entertainment",
+            "By hiding all information from readers",
+            "By avoiding emotional impact"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Mazer Rackham important to Ender’s final training?",
+          "choices": [
+            "He replaces Graff as a villain",
+            "He discourages Ender from fighting",
+            "He removes Ender from command",
+            "He prepares Ender to face the true reality of command"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Ender’s reaction to victory reveal?",
+          "choices": [
+            "He feels guilt rather than pride",
+            "He celebrates loudly",
+            "He feels indifferent",
+            "He demands recognition"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel treat the idea of obedience?",
+          "choices": [
+            "Rules must never be broken",
+            "Obedience guarantees success",
+            "Questioning authority is sometimes necessary",
+            "Disobedience is always punished"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Ender chosen over other candidates?",
+          "choices": [
+            "His balance of empathy and strategic brilliance",
+            "His willingness to obey",
+            "His family’s status",
+            "His physical strength"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel portray adults in positions of power?",
+          "choices": [
+            "As absent",
+            "As purely evil",
+            "As always correct",
+            "As morally conflicted and manipulative"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Ender’s leadership style emphasize?",
+          "choices": [
+            "Rigid hierarchy",
+            "Trust, creativity, and shared responsibility",
+            "Individual achievement only",
+            "Strict control and fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ender’s final isolation especially impactful?",
+          "choices": [
+            "He bears the weight of humanity’s survival alone",
+            "He seeks escape",
+            "He enjoys solitude",
+            "He is unaware of its importance"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What deeper message is conveyed through Ender’s empathy for the Formics?",
+          "choices": [
+            "War solves all problems",
+            "Enemies cannot change",
+            "Empathy is dangerous",
+            "Understanding others may prevent future destruction"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might the author focus on children rather than adults as military leaders?",
+          "choices": [
+            "To appeal only to young readers",
+            "To simplify the story",
+            "To explore the moral cost of forcing innocence into war",
+            "To avoid complex strategy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What purpose does the twist ending serve?",
+          "choices": [
+            "It explains military tactics",
+            "It forces readers to reconsider morality and responsibility",
+            "It provides shock value only",
+            "It resolves all conflicts happily"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author include political plots involving Peter and Valentine?",
+          "choices": [
+            "To show how power can be exercised in different ways",
+            "To explain Earth history",
+            "To distract from the main story",
+            "To replace the war narrative"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely reason the author portrays war through simulations?",
+          "choices": [
+            "To make battles less serious",
+            "To question the ethics of detached violence",
+            "To avoid describing conflict",
+            "To glorify technology"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ender’s empathy central to the author’s message?",
+          "choices": [
+            "It suggests true leadership includes moral awareness",
+            "It contradicts military goals",
+            "It weakens the plot",
+            "It confuses readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Graff’s moral struggle serve?",
+          "choices": [
+            "It shows that even authority figures face ethical dilemmas",
+            "It removes responsibility",
+            "It simplifies leadership",
+            "It excuses all actions"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the author emphasize Ender’s internal thoughts?",
+          "choices": [
+            "To avoid action scenes",
+            "To show the psychological cost of leadership",
+            "To confuse readers",
+            "To slow the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the author suggest about victory without understanding?",
+          "choices": [
+            "It can lead to regret and unintended harm",
+            "It is always desirable",
+            "It has no consequences",
+            "It ensures peace"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the theme of manipulation important?",
+          "choices": [
+            "It explains technology",
+            "It raises questions about free will and responsibility",
+            "It is irrelevant to leadership",
+            "It provides humor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does the novel convey about preparation for war?",
+          "choices": [
+            "Preparation must include ethical consideration",
+            "Only strategy matters",
+            "Training is always harmful",
+            "Emotion should be eliminated"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author end with Ender seeking redemption?",
+          "choices": [
+            "To emphasize healing and responsibility after conflict",
+            "To punish Ender",
+            "To erase past events",
+            "To set up another battle"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the purpose of showing Ender as both hero and victim?",
+          "choices": [
+            "To glorify violence",
+            "To create confusion",
+            "To complicate the idea of heroism",
+            "To criticize children"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the author include multiple perspectives?",
+          "choices": [
+            "To distract readers",
+            "To remove focus from Ender",
+            "To show how different viewpoints shape power and morality",
+            "To lengthen the book"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the novel ultimately suggest about leadership?",
+          "choices": [
+            "True leadership balances strength with compassion",
+            "Leadership is accidental",
+            "Leaders must be feared",
+            "Leadership requires cruelty"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Overall, what is the author’s main purpose in Ender’s Game?",
+          "choices": [
+            "To explore the moral complexity of war, leadership, and empathy",
+            "To teach military tactics",
+            "To entertain without deeper meaning",
+            "To predict future wars"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

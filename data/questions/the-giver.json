@@ -1,0 +1,620 @@
+{
+  "title": "The Giver",
+  "author": "Lois Lowry",
+  "grade": "6th-7th Grade",
+  "lexile": "760L",
+  "arLevel": "5.7",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Jonas’s assigned role at the Ceremony of Twelve?",
+          "choices": [
+            "Caretaker of the Old",
+            "Receiver of Memory",
+            "Assistant Director of Recreation",
+            "Birthmother’s Attendant"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the current Receiver before Jonas begins his training?",
+          "choices": [
+            "Asher",
+            "The Chief Elder",
+            "The Giver",
+            "Fiona"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What object does Jonas first notice “change” when he begins to see beyond?",
+          "choices": [
+            "A bicycle",
+            "An apple",
+            "A book cover",
+            "Gabriel’s comfort object"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which rule requires citizens to share their dreams each morning?",
+          "choices": [
+            "Dream-telling",
+            "Precision of language",
+            "Stirrings disclosure",
+            "Evening rituals"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What are the pills for the Stirrings meant to do?",
+          "choices": [
+            "Improve sleep cycles for teens",
+            "Prevent romantic feelings and suppress attraction",
+            "Increase focus during school hours",
+            "Treat seasonal illness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Gabriel’s status when he first stays with Jonas’s family unit?",
+          "choices": [
+            "He is a Nine",
+            "He is a newchild who is failing to thrive and granted extra nurturing",
+            "He is a visitor from another community",
+            "He is scheduled to be a Birthfather"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does “release” actually mean in the community?",
+          "choices": [
+            "A transfer to a neighboring town",
+            "A promotion to independent living",
+            "A ritual celebratory retirement",
+            "A lethal injection that ends a person’s life"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which friend of Jonas is assigned Assistant Director of Recreation?",
+          "choices": [
+            "Lily",
+            "Asher",
+            "Fiona",
+            "Pierre"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What color does Jonas learn to name first?",
+          "choices": [
+            "Blue",
+            "Green",
+            "Red",
+            "Yellow"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where does Jonas receive his training with The Giver?",
+          "choices": [
+            "At the House of the Old",
+            "In the Annex room adjoining the House of the Old",
+            "In the Auditorium",
+            "At the Nurturing Center"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Fiona’s job assignment at the Ceremony of Twelve?",
+          "choices": [
+            "Caretaker of the Old",
+            "Laborer",
+            "Birthmother",
+            "Fish Hatchery Attendant"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which baby is scheduled for release that triggers Jonas’s final decision to leave?",
+          "choices": [
+            "Caleb",
+            "Gabriel",
+            "Jonas’s new sibling",
+            "An unnamed child"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What memory does Jonas receive that includes snow and speed?",
+          "choices": [
+            "Skating on a lake",
+            "Sledding down a hill",
+            "Skiing in a forest",
+            "Running through a blizzard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Rosemary?",
+          "choices": [
+            "Jonas’s younger sister",
+            "A former Receiver-in-training who requested release",
+            "A caregiver in the Nurturing Center",
+            "The Chief Elder’s daughter"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does the community prioritize Sameness?",
+          "choices": [
+            "To stop weather changes",
+            "To ensure equality in clothing",
+            "To reduce conflict and suppress choice",
+            "To preserve traditions"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Jonas’s ability to see color first suggests what change?",
+          "choices": [
+            "Illness",
+            "Losing focus",
+            "Awakening to suppressed perceptions",
+            "Photographic memory"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What do painful memories teach Jonas?",
+          "choices": [
+            "Community is stronger",
+            "People survive anything",
+            "Erasing suffering erases empathy",
+            "Memories are useless"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Gabriel’s presence important?",
+          "choices": [
+            "Comic relief",
+            "Compare elders with infants",
+            "Creates a bond that drives Jonas's compassion",
+            "Shows Lily’s jealousy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is precision of language important in the community?",
+          "choices": [
+            "Efficient grammar",
+            "Prevents emotional misunderstanding and limits dangerous ambiguity",
+            "Boosts test scores",
+            "Teaches foreign languages"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Rosemary’s release reveal about the role of Receiver?",
+          "choices": [
+            "It is ceremonial only",
+            "It requires marriage",
+            "The pain can crush isolated Receivers without support",
+            "Receivers must live abroad"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does The Giver show the release video to Jonas?",
+          "choices": [
+            "To teach medical skills",
+            "To prove releases are harmless",
+            "To reveal the moral stakes beneath euphemisms",
+            "To force Jonas to accept his Assignment"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Jonas’s reaction to Fiona’s routine view of release suggest?",
+          "choices": [
+            "He dislikes Fiona now",
+            "People accept violence when it is masked as kindness and procedure",
+            "He wants her to change jobs",
+            "She tries to impress Asher"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do family unit rules support control?",
+          "choices": [
+            "They provide extra vacations",
+            "Parental love letters are required",
+            "Constructed families regulate attachment and reduce deep loyalties outside the system",
+            "They add more siblings"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the memory of love teach Jonas?",
+          "choices": [
+            "It is outdated",
+            "It is dangerous",
+            "Love adds meaning beyond civility and efficiency",
+            "It is the same as comfort"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Jonas flee early with Gabriel?",
+          "choices": [
+            "To explore geography",
+            "To save Gabriel and force the community to face feelings when memories return",
+            "He is tired of training",
+            "He wants to become Chief Elder"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Asher’s lifelong language trouble symbolize?",
+          "choices": [
+            "Need for grammar teachers",
+            "Suppressed individuality in a system that punishes spontaneity",
+            "Bad speaking habits only",
+            "Comic relief with no purpose"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does The Giver’s pain show about memory?",
+          "choices": [
+            "It is a finite object",
+            "It is a shared burden that can heal and hurt",
+            "It causes illness only",
+            "It is always sad"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is climate control significant to the novel’s themes?",
+          "choices": [
+            "Better recreation planning",
+            "Energy savings",
+            "Eliminating variety also removes beauty and unpredictability",
+            "More fish in rivers"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the effect of the Elders relying on The Giver?",
+          "choices": [
+            "They make informed decisions without feeling pain themselves",
+            "They plan to replace him",
+            "They abolish the role soon",
+            "Citizens vote on all choices"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the sled motif function across Jonas’s training?",
+          "choices": [
+            "It is just a sports symbol",
+            "It represents sensation, freedom, and risk as Jonas moves from numbness to feeling",
+            "It is a homework reminder",
+            "It represents Asher’s friendship"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by eliminating color from daily life?",
+          "choices": [
+            "A genetic mistake",
+            "Eye strain from grayness",
+            "Removing color removes preference, passion, and the spark of choice",
+            "Color returns only at night"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How do release rituals demonstrate the power of euphemism?",
+          "choices": [
+            "They add humor to ceremonies",
+            "Language hides violence and discourages ethical questioning",
+            "Governments always lie",
+            "Elders want to be doctors"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Rosemary’s failure crucial to understanding risk?",
+          "choices": [
+            "She was randomly chosen",
+            "She had too little training time",
+            "It shows the danger of memory overload for a single, isolated person",
+            "The Giver was careless with her"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the meaning of Jonas soothing Gabriel with transmitted memories?",
+          "choices": [
+            "He avoids chores at night",
+            "Shared memories nurture empathy and create real attachment",
+            "He violates rules to show off",
+            "He practices a skill for tests"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does The Giver decide to stay when Jonas escapes?",
+          "choices": [
+            "To avoid punishment",
+            "He hates winter",
+            "To guide the community through grief when memories flood back",
+            "He doubts Jonas will succeed"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the Ceremony of Twelve reveal about identity?",
+          "choices": [
+            "Choice is celebrated",
+            "Kids choose jobs freely",
+            "Identity is assigned by the institution, prioritizing function over individuality",
+            "Jobs change annually"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does The Giver pair sunshine and sunburn memories early on?",
+          "choices": [
+            "Weather confusion",
+            "To teach that pleasure and pain coexist and deepen understanding",
+            "Training inconsistency",
+            "A sunscreen safety lesson"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the war memory change Jonas’s behavior?",
+          "choices": [
+            "He gets better at games",
+            "He laughs more often",
+            "He rejects playing war games because he understands the real suffering behind them",
+            "Asher decides to be a doctor"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the significance of comfort objects in the community?",
+          "choices": [
+            "They are status symbols",
+            "They are training tools for early nurturing that are later cut off to align with emotional control",
+            "They carry secret messages",
+            "They indicate future jobs"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Lowry use metaphor and sensory imagery in memory scenes?",
+          "choices": [
+            "It is easier to memorize facts",
+            "Figurative and sensory language conveys suppressed emotions more powerfully than plain speech",
+            "Jonas dislikes direct speech",
+            "Annex rules forbid precision"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the near absence of animals in the community suggest?",
+          "choices": [
+            "High food costs",
+            "A sterile, engineered world where unpredictability in nature is reduced or removed",
+            "Safety from bites",
+            "Animals are irrelevant to the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the ambiguous ending serve?",
+          "choices": [
+            "It confirms the characters’ deaths",
+            "It promises Jonas will return",
+            "It invites hope or despair, emphasizing choice, memory, and the reader’s interpretation",
+            "It reveals the entire story was a dream"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the word “love” considered inappropriate in Jonas’s world?",
+          "choices": [
+            "It is hard to spell",
+            "It is imprecise and subjective, threatening the community’s demand for exactness",
+            "It is used only in ceremonies",
+            "It breaks climate control"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Asher’s “snack/smack” childhood mistake illustrate about discipline?",
+          "choices": [
+            "Snacks are strictly regulated",
+            "Punishment of language errors trains obedience and suppresses spontaneity from an early age",
+            "Asher wants to be a comedian",
+            "Jonas is a better student"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why center the story on a child discovering emotions in a controlled society?",
+          "choices": [
+            "It was a reading list requirement",
+            "An awakening to empathy challenges a numb, orderly society and invites young readers to question rules",
+            "It makes it more futuristic",
+            "It reduces the number of adult characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the purpose of the euphemism “release”?",
+          "choices": [
+            "To hide a twist without meaning",
+            "To show how language sanitizes cruelty and prevents moral clarity",
+            "To add comic relief",
+            "To honor traditions respectfully"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why withhold the truth about release until Jonas watches the video?",
+          "choices": [
+            "For suspense that aligns the reader’s discovery with Jonas’s realization",
+            "Because the author forgot details",
+            "To make the book longer",
+            "To distract from the Ceremony"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include both joyful and painful memories in Jonas’s training?",
+          "choices": [
+            "Pain must outweigh joy",
+            "Without pain, joy is shallow; both are needed to understand life fully",
+            "It fulfills a chapter requirement",
+            "To make Jonas dislike training"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why are the Elders portrayed as well-intentioned rather than purely evil?",
+          "choices": [
+            "They are more likable that way",
+            "To show how harm can arise from systems built on fear and control rather than individual malice",
+            "To avoid scaring readers",
+            "To set up a political sequel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why keep the setting deliberately vague and timeless?",
+          "choices": [
+            "To avoid research",
+            "To create a universal fable that can apply to many societies and eras",
+            "To keep the book short",
+            "Because it is another planet"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What effect does controlled vocabulary have on the novel’s tone?",
+          "choices": [
+            "Flat dialogue by accident",
+            "It mirrors social constraints and makes rich, sensory memory scenes stand out in contrast",
+            "It simplifies translation only",
+            "It saves printing costs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why make Rosemary The Giver’s daughter?",
+          "choices": [
+            "For gossip value",
+            "To humanize The Giver and raise emotional stakes of failure and grief",
+            "To impose stricter rules on Jonas",
+            "To create a love triangle"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Lowry’s purpose in showing children casually playing war?",
+          "choices": [
+            "Future recess trends",
+            "To reveal how violence is trivialized without empathy, prompting Jonas (and readers) to reconsider",
+            "To foreshadow Asher’s career",
+            "To show Jonas is serious"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why emphasize strict ceremonies across childhood?",
+          "choices": [
+            "They are fun festivals",
+            "They organize chapters",
+            "They show how structure can comfort while also restricting choice and individuality",
+            "They allow teachers to grade easier"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Jonas break rules to save Gabriel?",
+          "choices": [
+            "To promote lawlessness",
+            "To model ethical civil disobedience when rules violate deeper human values",
+            "Because he dislikes authority for its own sake",
+            "To plan a political future"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why saturate the memory scenes with sensory detail?",
+          "choices": [
+            "For a film adaptation",
+            "To highlight sensations missing from daily life and to reawaken readers’ senses alongside Jonas",
+            "To distract from dialogue",
+            "To meet length requirements"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why depict Birthmothers as undervalued in the community?",
+          "choices": [
+            "To criticize laziness",
+            "To show a utilitarian system that reduces people to functions and erases family bonds",
+            "To explain population growth",
+            "To encourage more applicants"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why pair Jonas’s innocence with The Giver’s weariness?",
+          "choices": [
+            "For comic duo contrast",
+            "For sports-role symbolism",
+            "To show generational exchange: fresh courage meets the heavy toll of truth over time",
+            "To reduce the cast"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why end the book without confirming whether Jonas and Gabriel survive?",
+          "choices": [
+            "To frustrate readers",
+            "To compel readers to wrestle with themes of choice, memory, and hope, extending the story’s questions beyond the page",
+            "To set up an action sequel only",
+            "Because the author forgot to finish"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

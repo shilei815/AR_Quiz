@@ -1,0 +1,630 @@
+{
+  "title": "The Odyssey",
+  "author": "Homer",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main hero of The Odyssey?",
+          "choices": [
+            "Agamemnon",
+            "Odysseus",
+            "Achilles",
+            "Hector"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Odysseus’s wife who waits for him at home?",
+          "choices": [
+            "Clytemnestra",
+            "Penelope",
+            "Andromache",
+            "Helen"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Odysseus’s son?",
+          "choices": [
+            "Patroclus",
+            "Telemachus",
+            "Laertes",
+            "Menelaus"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Odysseus’s home island kingdom?",
+          "choices": [
+            "Sparta",
+            "Troy",
+            "Ithaca",
+            "Crete"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which god is most determined to keep Odysseus from returning home?",
+          "choices": [
+            "Ares",
+            "Poseidon",
+            "Hermes",
+            "Apollo"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which goddess often helps Odysseus and Telemachus with advice and protection?",
+          "choices": [
+            "Aphrodite",
+            "Demeter",
+            "Hera",
+            "Athena"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who keeps Odysseus on her island for years before he is allowed to leave?",
+          "choices": [
+            "Calypso",
+            "Nausicaa",
+            "Circe",
+            "Eurycleia"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of the one-eyed Cyclops that Odysseus faces?",
+          "choices": [
+            "Proteus",
+            "Polyphemus",
+            "Argus",
+            "Minotaur"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Odysseus trick Polyphemus when the Cyclops asks his name?",
+          "choices": [
+            "He gives a false name: “Agamemnon.”",
+            "He refuses to speak at all.",
+            "He says his name is “Nobody.”",
+            "He pretends to be a god."
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What do Odysseus and his men use to escape from Polyphemus’s cave?",
+          "choices": [
+            "They disguise themselves as Cyclopes",
+            "They cling to the undersides of sheep as they leave",
+            "They swim under the cave gate",
+            "They dig a tunnel through the rock"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What warning does Circe give Odysseus about the Sirens?",
+          "choices": [
+            "They can turn people into stone",
+            "Their song lures sailors to destruction",
+            "They live in a city guarded by soldiers",
+            "They will steal his ship at night"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Odysseus do so he can hear the Sirens safely?",
+          "choices": [
+            "He sails only at night past their island",
+            "He attacks the Sirens with arrows",
+            "He covers his ears and closes his eyes",
+            "He has his men plug their ears with wax and ties himself to the mast"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which two sea dangers must Odysseus sail between after the Sirens?",
+          "choices": [
+            "Scylla and Charybdis",
+            "Hydra and Kraken",
+            "Sirens and Harpies",
+            "Furies and Gorgons"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What sacred animals do Odysseus’s men kill on Thrinacia, bringing disaster?",
+          "choices": [
+            "The cattle of the sun god Helios",
+            "Zeus’s eagles",
+            "Poseidon’s dolphins",
+            "Athena’s owls"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What test does Penelope use that only the true Odysseus can complete?",
+          "choices": [
+            "Stringing Odysseus’s bow and shooting through the axe heads",
+            "Solving a riddle about the Trojan Horse",
+            "Wrestling Telemachus in the hall",
+            "Naming every island Odysseus visited in order"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Odysseus’s long journey home most strongly symbolize?",
+          "choices": [
+            "A plan to avoid his family permanently",
+            "A simple trading mission across the sea",
+            "The struggle to return to one’s identity and responsibilities after hardship",
+            "A vacation meant to entertain his crew"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do the suitors’ actions in Odysseus’s hall create such a serious problem?",
+          "choices": [
+            "They are trying to help Penelope find Odysseus",
+            "They are building defenses to protect Ithaca",
+            "They are invited guests who follow every rule perfectly",
+            "They abuse hospitality, waste resources, and threaten Odysseus’s family and kingdom"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is highlighted when Odysseus must rely on cleverness more than strength?",
+          "choices": [
+            "Intelligence and strategy can be as powerful as physical force",
+            "Luck matters more than skill",
+            "Honesty is always the best tactic",
+            "Only the strongest warriors succeed"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the epic emphasize hospitality (how hosts treat guests and guests behave)?",
+          "choices": [
+            "It suggests travel is always unsafe and should be banned",
+            "It shows that social order depends on mutual respect, and breaking it leads to chaos",
+            "It shows that kings should never accept visitors",
+            "It proves rich homes are always happier"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Telemachus’s growth throughout the story suggest about coming of age?",
+          "choices": [
+            "A person matures only through physical strength",
+            "Maturity comes from avoiding conflict",
+            "Becoming mature often requires courage, guidance, and taking responsibility",
+            "Growing up happens automatically with no choices"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Odysseus’s encounter with the Cyclops a lesson about pride?",
+          "choices": [
+            "Pride always earns respect from enemies",
+            "Boasting can invite revenge and worsen danger even after escaping",
+            "Pride protects sailors from storms",
+            "Boasting convinces gods to provide gifts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is one reason the poem includes many temptations (lotus-eaters, Circe, Calypso)?",
+          "choices": [
+            "To show how desire can distract people from duty and home",
+            "To explain how ships are built in Greece",
+            "To prove Odysseus dislikes adventure",
+            "To teach readers how to cook magical food"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Penelope’s patience and clever delaying of the suitors reveal?",
+          "choices": [
+            "She wants the suitors to fight each other",
+            "Loyalty can require intelligence and endurance, not just waiting",
+            "She is powerless and makes no decisions",
+            "She forgets Odysseus and moves on quickly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Odysseus often hide his identity when he finally returns to Ithaca?",
+          "choices": [
+            "He believes Penelope will reject him immediately",
+            "He wants to trick Telemachus forever",
+            "He is ashamed of being king",
+            "He needs information and control to restore order safely"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is emphasized by the repeated consequences of the crew’s disobedience?",
+          "choices": [
+            "The gods punish only kings, not sailors",
+            "Rules exist only to be broken for fun",
+            "Obedience is unnecessary on a voyage",
+            "Poor choices and lack of self-control can destroy a group’s chance of survival"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Odysseus’s reunion with his dog Argos suggest about loyalty?",
+          "choices": [
+            "Loyalty is impossible for animals",
+            "Loyalty depends on wealth and rewards",
+            "Only young characters can be loyal",
+            "True loyalty can last even when circumstances change and time passes"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the role of the gods affect the theme of fate versus choice?",
+          "choices": [
+            "Fate controls everything and choices are meaningless",
+            "The story suggests both forces matter: gods influence events, but human decisions still carry consequences",
+            "Luck replaces both fate and choice",
+            "People control everything and gods are irrelevant"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the final punishment of the suitors reinforce a theme about justice?",
+          "choices": [
+            "Forgiveness is never possible in any story",
+            "Actions that violate moral and social laws eventually face consequences",
+            "Violence is always the first and best solution",
+            "Justice is random and unfair in every situation"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Odysseus’s leadership reveal about responsibility?",
+          "choices": [
+            "Responsibility belongs only to the gods",
+            "A leader’s job is only to give speeches",
+            "Leaders are accountable for planning, protecting others, and facing the results of decisions",
+            "Leaders should avoid making any decisions"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which statement best captures a central theme of The Odyssey?",
+          "choices": [
+            "War is always glorious and uncomplicated",
+            "Adventure is valuable only for treasure",
+            "Families are obstacles to freedom",
+            "Perseverance, loyalty, and wisdom help people endure trials on the road back to home and identity"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does the epic begin with Telemachus’s situation rather than immediately with Odysseus on his journey?",
+          "choices": [
+            "It proves Telemachus is the only true hero",
+            "It is meant to confuse the reader about the main character",
+            "It shows the cost of Odysseus’s absence and builds stakes for what “home” means",
+            "It avoids mentioning Odysseus until the last page"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Odysseus’s storytelling to the Phaeacians shape the narrative?",
+          "choices": [
+            "It lets him control how his identity is revealed and frames the adventures as remembered lessons",
+            "It shows that the Phaeacians are the villains",
+            "It replaces all action with courtroom arguments",
+            "It prevents the reader from learning about his travels"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the effect of presenting Odysseus as both heroic and flawed?",
+          "choices": [
+            "It suggests he is the true villain of the epic",
+            "It removes all tension because he is perfect",
+            "It makes him more human, showing that courage can coexist with pride and mistakes",
+            "It proves heroes never make errors"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the Lotus-Eaters episode important even though it is brief?",
+          "choices": [
+            "It introduces the danger of forgetting purpose and losing the desire to return home",
+            "It shows Zeus punishing Odysseus immediately",
+            "It provides the main battle of the epic",
+            "It explains how Odysseus learned to farm"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the Cyclops episode illustrate the idea of civilization versus savagery?",
+          "choices": [
+            "Odysseus values rules of hospitality and community, while the Cyclops lives outside those norms",
+            "Both groups follow identical social rules",
+            "The episode is only about physical strength",
+            "The Cyclops is more civilized than Odysseus"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Circe’s transformation of men into animals contribute to the story’s meaning?",
+          "choices": [
+            "It proves magic always improves a person’s character",
+            "It symbolizes how losing self-control can make people act less human and more driven by appetite",
+            "It exists only to add a romance subplot",
+            "It suggests animals are wiser than people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the Underworld journey (visiting the dead) a turning point for Odysseus?",
+          "choices": [
+            "It removes all fear from him forever",
+            "It forces him to confront mortality, hear warnings, and understand what is at stake",
+            "It gives him a new ship built by spirits",
+            "It convinces him to abandon Ithaca"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the Sirens scene build suspense and develop character?",
+          "choices": [
+            "It proves Odysseus does not care about danger",
+            "It explains the history of the Trojan War in detail",
+            "It shows the crew ignores every order",
+            "It shows Odysseus’s curiosity and desire for knowledge, but also his planning to survive temptation"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Odysseus choose Scylla over Charybdis when forced to decide?",
+          "choices": [
+            "He believes Scylla is harmless",
+            "He wants to prove he is fearless",
+            "He hopes Charybdis will offer treasure",
+            "He chooses the option that sacrifices a few rather than risking total destruction"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the significance of Eurycleia recognizing Odysseus by his scar?",
+          "choices": [
+            "It connects identity to memory and lived experience, not just appearances or words",
+            "It proves Odysseus has magical powers",
+            "It suggests scars should always be hidden",
+            "It shows Eurycleia wants to betray him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Penelope’s weaving trick (unweaving at night) contribute to characterization?",
+          "choices": [
+            "It shows she enjoys humiliating the suitors for fun",
+            "It demonstrates she wants to remarry quickly",
+            "It reveals her intelligence and determination to resist pressure without open confrontation",
+            "It proves she is careless and forgetful"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the bow contest an effective plot device for the climax?",
+          "choices": [
+            "It is random luck that any suitor could win",
+            "It is a skill only Odysseus possesses, creating a credible test that exposes impostors and turns the tide",
+            "It allows the gods to end the story without human action",
+            "It exists mainly to entertain the suitors"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the repeated role of Athena suggest about the epic’s values?",
+          "choices": [
+            "Women have no influence in the story world",
+            "Wisdom, planning, and just guidance are honored alongside bravery",
+            "Only violence and rage matter in leadership",
+            "The gods act without any moral direction"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Odysseus’s reunion with Penelope delayed and tested?",
+          "choices": [
+            "Penelope has no doubts at all",
+            "Odysseus forgets who she is",
+            "Trust must be earned, and shared intelligence becomes part of their bond",
+            "The author needed extra chapters with no purpose"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the effect of ending with a restoration of order in Ithaca?",
+          "choices": [
+            "It completes the hero’s journey by showing that returning home includes rebuilding justice and peace",
+            "It proves travel is more important than home",
+            "It shows Odysseus immediately leaves again forever",
+            "It suggests the story has no real resolution"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might the author include so many different monsters and challenges on Odysseus’s journey?",
+          "choices": [
+            "To dramatize internal struggles like temptation, pride, and fear through external adventures",
+            "To provide a travel guide for sailing routes",
+            "To show that gods are always evil for entertainment",
+            "To prove monsters exist on every island"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of the epic’s focus on hospitality rules?",
+          "choices": [
+            "To teach cultural values about respect and order, showing how violating them leads to disaster",
+            "To explain how to cook for large groups",
+            "To encourage travelers to avoid meeting anyone",
+            "To argue that kings should never host guests"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the poet contrast Odysseus’s home life with his adventures?",
+          "choices": [
+            "To avoid describing the sea",
+            "To show what he is fighting to return to and to make the cost of wandering clear",
+            "To make the story only about Penelope",
+            "To prove home is boring and pointless"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does Athena serve as a guiding presence?",
+          "choices": [
+            "She represents wisdom and strategy, reinforcing that clever planning is heroic",
+            "She exists only for comic relief",
+            "She replaces Odysseus as the main hero",
+            "She prevents Odysseus from making any choices"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the poet portray Odysseus as a skilled storyteller?",
+          "choices": [
+            "To keep readers from understanding the plot",
+            "To prove that battles do not matter",
+            "To suggest stories are always lies",
+            "To show that identity and leadership include persuasion, memory, and narrative control"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is a likely reason the epic includes Telemachus’s journey to seek news of his father?",
+          "choices": [
+            "To mirror the theme of growth and to show the next generation learning courage and responsibility",
+            "To replace Odysseus with a new hero entirely",
+            "To add chapters unrelated to the main story",
+            "To show Telemachus dislikes his mother"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the epic emphasize the consequences of the crew eating Helios’s cattle?",
+          "choices": [
+            "To show that gods never punish anyone",
+            "To reinforce the idea that ignoring warnings and moral limits has severe costs",
+            "To suggest stealing food is always justified",
+            "To prove the crew is stronger than the gods"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose is served by the disguise and recognition scenes in Ithaca?",
+          "choices": [
+            "They show that Odysseus is afraid of everyone",
+            "They prove Penelope cannot think clearly",
+            "They build suspense and highlight themes of identity, loyalty, and deception",
+            "They exist only because costumes are entertaining"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might the author frame Odysseus’s victory over the suitors as a form of justice?",
+          "choices": [
+            "To show that kings should punish any disagreement",
+            "To show restoration of moral and social order after serious violations of hospitality and loyalty",
+            "To encourage violence as a hobby",
+            "To prove mercy is never valuable"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is a likely purpose of using repeated epithets (like “rosy-fingered dawn”)?",
+          "choices": [
+            "They hide the characters’ identities permanently",
+            "They help oral storytelling with rhythm and memory while adding vivid imagery",
+            "They exist only to slow the plot",
+            "They are mistakes left in the text"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the epic mix divine intervention with human choice?",
+          "choices": [
+            "To suggest the gods never care about humans",
+            "To explore how people navigate a world where forces beyond them exist, yet choices still matter",
+            "To claim that humans have no responsibility",
+            "To teach astronomy through the gods"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the epic encourage audiences to value in a leader?",
+          "choices": [
+            "Only physical strength and anger",
+            "Wealth above all else",
+            "Courage, self-control, intelligence, and care for community",
+            "Silence and secrecy in every situation"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might the poet include moments of tenderness, like Argos recognizing Odysseus?",
+          "choices": [
+            "To deepen emotional stakes and show loyalty as a powerful, universal bond",
+            "To distract from the main action scenes",
+            "To prove animals are the true heroes",
+            "To suggest Odysseus does not deserve loyalty"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of portraying Penelope as clever and cautious?",
+          "choices": [
+            "To highlight intelligence as heroic and to show loyalty requires active choices",
+            "To imply she wants the suitors to win",
+            "To suggest she is weak and passive",
+            "To make Odysseus look smarter by comparison only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Overall, what is the author’s main purpose in The Odyssey?",
+          "choices": [
+            "To describe monsters only for entertainment without meaning",
+            "To tell an epic about the struggle to return home and the values of loyalty, wisdom, and endurance",
+            "To provide a factual history of Troy with no themes",
+            "To teach sailing math step-by-step"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

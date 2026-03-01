@@ -1,0 +1,430 @@
+{
+  "title": "Esperanza Rising",
+  "author": "Pam Muñoz Ryan",
+  "grade": "4th-5th Grade",
+  "lexile": "750L",
+  "arLevel": "5.3",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Where does Esperanza live at the beginning of the story?",
+          "choices": [
+            "A ranch in Mexico",
+            "A small town in California",
+            "A farm in Texas",
+            "A city in Arizona"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Esperanza’s family ranch?",
+          "choices": [
+            "El Rancho de las Rosas",
+            "La Casa Blanca",
+            "Rancho Grande",
+            "La Esperanza"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What tragic event happens to Esperanza’s father early in the story?",
+          "choices": [
+            "He dies in a fire",
+            "He is killed by bandits",
+            "He falls from a horse",
+            "He disappears while traveling"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who tries to marry Esperanza’s mother after her father’s death?",
+          "choices": [
+            "Alfonso",
+            "Miguel",
+            "Tío Luis",
+            "Señor Rodriguez"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do Esperanza and her mother leave Mexico?",
+          "choices": [
+            "To escape Tío Luis’s pressure and threats",
+            "To visit relatives in California",
+            "To find better schools",
+            "To escape drought"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where do Esperanza and her mother travel to start a new life?",
+          "choices": [
+            "Texas",
+            "California",
+            "Arizona",
+            "New Mexico"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What kind of work do Esperanza and her family do in California?",
+          "choices": [
+            "Mining",
+            "Fruit and vegetable picking in migrant camps",
+            "Teaching",
+            "Construction"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who teaches Esperanza practical skills like cooking and cleaning?",
+          "choices": [
+            "Isabel",
+            "Abuelita",
+            "Marta",
+            "Miguel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What illness does Esperanza’s mother contract in California?",
+          "choices": [
+            "Tuberculosis",
+            "Valley Fever",
+            "Pneumonia",
+            "Influenza"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who stays behind in Mexico while Esperanza and her mother move to the United States?",
+          "choices": [
+            "Abuelita",
+            "Alfonso",
+            "Isabel",
+            "Miguel"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is reflected in Esperanza’s journey from wealth to poverty?",
+          "choices": [
+            "The importance of perseverance and adapting to change",
+            "The power of money",
+            "The cruelty of family",
+            "The joy of traveling"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Esperanza initially resistant to doing chores and fieldwork?",
+          "choices": [
+            "Because she is too young",
+            "Because she grew up wealthy and never had to do manual labor",
+            "Because she dislikes the other workers",
+            "Because she is lazy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Esperanza’s relationship with Isabel represent?",
+          "choices": [
+            "The bond between cousins",
+            "The passing of traditions",
+            "The value of learning humility and resilience",
+            "The rivalry between girls"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Miguel feel frustrated living in California?",
+          "choices": [
+            "Because he cannot attend school",
+            "Because his dreams are limited by prejudice and inequality",
+            "Because he misses Mexico",
+            "Because he dislikes Esperanza"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does Marta spread among the farm workers?",
+          "choices": [
+            "The importance of unity and striking for better conditions",
+            "The need to leave California",
+            "The need to work harder",
+            "The importance of obeying bosses"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Esperanza learn when she helps care for babies in the camp?",
+          "choices": [
+            "That children are difficult to raise",
+            "That she has grown more responsible and empathetic",
+            "That babies are not important",
+            "That she dislikes work"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Esperanza embarrassed when she first arrives at the camp?",
+          "choices": [
+            "Because she has no nice clothes or furniture",
+            "Because she does not know how to do simple chores like sweeping and cooking",
+            "Because she cannot read",
+            "Because she misses her father"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Miguel’s theft of Esperanza’s money actually lead to?",
+          "choices": [
+            "He runs away forever",
+            "He uses it to reunite Esperanza with Abuelita",
+            "He gives it to Marta",
+            "He spends it on himself"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Esperanza’s view of wealth and privilege change by the end of the story?",
+          "choices": [
+            "She realizes true wealth comes from family, love, and resilience",
+            "She learns money is the only thing that matters",
+            "She decides to return to Mexico",
+            "She feels wealth is not important at all"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is highlighted by Abuelita’s role in the story?",
+          "choices": [
+            "Wisdom, tradition, and hope that guides Esperanza",
+            "Wealth and power",
+            "The importance of silence",
+            "The struggle of the poor"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Esperanza’s attitude toward the poor change from the beginning to the end of the story?",
+          "choices": [
+            "She grows to understand their struggles and value their strength",
+            "She becomes bitter toward them",
+            "She continues to feel superior",
+            "She ignores them"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the river scene early in the story symbolic?",
+          "choices": [
+            "It foreshadows the division between Esperanza’s wealthy life and the struggles she will face",
+            "It shows Esperanza’s love for swimming",
+            "It describes Mexico’s beauty",
+            "It highlights Esperanza’s friendship with Miguel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the blanket that Esperanza crochets symbolize?",
+          "choices": [
+            "Her connection to Abuelita, her culture, and hope for the future",
+            "Her dislike of work",
+            "Her wealth",
+            "Her desire to return to Mexico"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Esperanza’s experience reflect the struggles of migrant workers during the Great Depression?",
+          "choices": [
+            "It shows poverty, discrimination, and the fight for fair working conditions",
+            "It shows how wealthy families traveled",
+            "It highlights school life",
+            "It focuses on farming successes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Esperanza feel proud when she learns to sweep and cook?",
+          "choices": [
+            "Because it shows she can adapt, grow, and take responsibility",
+            "Because it makes her wealthy again",
+            "Because she wants to impress Miguel",
+            "Because she wants to leave camp"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do Esperanza’s challenges in California mirror her inner growth?",
+          "choices": [
+            "Her struggles reflect her resilience, empathy, and ability to adapt to hardship",
+            "Her struggles make her bitter",
+            "Her struggles weaken her",
+            "Her struggles push her to give up"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Abuelita’s arrival at the end of the novel important?",
+          "choices": [
+            "Because it reunites the family and fulfills Esperanza’s hope and patience",
+            "Because she brings money",
+            "Because she stops the strike",
+            "Because she replaces Esperanza’s mother"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does Miguel play in Esperanza’s transformation?",
+          "choices": [
+            "He helps her see the dignity in hard work and the unfairness of inequality",
+            "He makes her dislike California",
+            "He forces her to leave Mexico",
+            "He teaches her to read"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Esperanza learn about hope from her experiences?",
+          "choices": [
+            "That hope is like the rising of a new day, giving strength to face hardship",
+            "That hope is meaningless",
+            "That hope is only for the wealthy",
+            "That hope is unnecessary"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Esperanza finally feel connected to the other workers by the end?",
+          "choices": [
+            "Because she has shared their struggles and grown to respect their strength and resilience",
+            "Because she becomes wealthy again",
+            "Because she pities them",
+            "Because she feels superior"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Pam Muñoz Ryan likely write Esperanza Rising?",
+          "choices": [
+            "To share a story of resilience, migration, and hope during the Great Depression",
+            "To teach about farming",
+            "To describe Mexico’s geography",
+            "To discourage moving to California"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson about resilience does the novel convey?",
+          "choices": [
+            "That resilience and hope help people overcome hardship and adapt to new lives",
+            "That resilience is only for the wealthy",
+            "That resilience does not matter",
+            "That resilience cannot be learned"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author use Spanish words throughout the text?",
+          "choices": [
+            "To show Esperanza’s cultural heritage and give authenticity to the story",
+            "To confuse readers",
+            "To make the book longer",
+            "To replace English"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why did the author include the strike and labor movement in the story?",
+          "choices": [
+            "To highlight the historical struggles of migrant workers for fair treatment",
+            "To create drama",
+            "To distract from Esperanza",
+            "To make the story longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the story begin with Esperanza’s privileged life?",
+          "choices": [
+            "To contrast her wealth with the hardships she later faces and show her growth",
+            "To confuse readers",
+            "To focus on her father only",
+            "To make the story longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Abuelita serve in the novel?",
+          "choices": [
+            "She symbolizes wisdom, cultural roots, and faith in hope and patience",
+            "She brings wealth to Esperanza",
+            "She replaces Miguel",
+            "She represents California"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the novel titled Esperanza Rising?",
+          "choices": [
+            "Because it symbolizes Esperanza’s growth, resilience, and hope rising from hardship",
+            "Because Esperanza likes mornings",
+            "Because Esperanza moves to higher ground",
+            "Because Esperanza grows taller"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson about family does the novel teach?",
+          "choices": [
+            "That family bonds, love, and support provide strength in times of hardship",
+            "That family is unimportant",
+            "That family should be ignored",
+            "That family only causes problems"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author emphasize the symbolism of the rose bushes?",
+          "choices": [
+            "They represent Esperanza’s connection to her father, her heritage, and her growth through struggle",
+            "They are just decoration",
+            "They show California’s plants",
+            "They symbolize wealth only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall purpose does the novel achieve for readers?",
+          "choices": [
+            "It inspires empathy and resilience while teaching about history and culture",
+            "It only entertains",
+            "It discourages hope",
+            "It avoids history"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

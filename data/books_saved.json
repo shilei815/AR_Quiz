@@ -1,0 +1,23 @@
+{
+  "the-boy-at-the-back-of-the-class": {
+    "title": "The Boy at the Back of the Class",
+    "author": "Onjali Q. Raúf", 
+    "cover_image": "covers/the-boy-at-the-back-of-the-class.jpg",
+    "grade": "5th Grade",
+    "lexile": "940L",
+    "arLevel": "5.4",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-boy-at-the-back-of-the-class.json"
+  },
+
+  "the-Night-Diary": {
+    "title": "The Night Diary",
+    "author": "Onjali Q. Raúf", 
+    "cover_image": "covers/the-night-diary.jpg",
+    "grade": "5th Grade",
+    "lexile": "940L",
+    "arLevel": "5.4",
+    "totalQuestions": 60,
+    "dataFile": "data/questions/the-night-diary.json"
+  }
+}

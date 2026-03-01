@@ -1,0 +1,630 @@
+{
+  "title": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "In what city does most of the play take place?",
+          "choices": [
+            "Rome",
+            "Verona",
+            "Venice",
+            "Florence"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which two families are in a long-standing feud?",
+          "choices": [
+            "Athenians and Thebans",
+            "Montagues and Capulets",
+            "Lancasters and Yorks",
+            "Medici and Borgias"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Romeo’s closest friend who tries to cheer him up early in the play?",
+          "choices": [
+            "Tybalt",
+            "Benvolio",
+            "Paris",
+            "Friar John"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "At the beginning, whom is Romeo infatuated with?",
+          "choices": [
+            "Nurse",
+            "Lady Capulet",
+            "Rosaline",
+            "Juliet"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where do Romeo and Juliet first meet?",
+          "choices": [
+            "In the town square market",
+            "At a Capulet party",
+            "At the Capulet tomb",
+            "At the church"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Juliet’s cousin who hates Romeo?",
+          "choices": [
+            "Sampson",
+            "Gregory",
+            "Mercutio",
+            "Tybalt"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who secretly marries Romeo and Juliet?",
+          "choices": [
+            "Friar Laurence",
+            "Friar John",
+            "The Prince",
+            "Lord Capulet"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What event forces Romeo to fight Tybalt?",
+          "choices": [
+            "The Nurse attacks Romeo",
+            "Mercutio is fatally wounded",
+            "Benvolio betrays Romeo",
+            "Juliet’s father challenges Romeo"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What punishment does the Prince give Romeo for killing Tybalt?",
+          "choices": [
+            "Imprisonment for life",
+            "A fine paid to the Capulets",
+            "Banishment from Verona",
+            "Execution at dawn"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the young nobleman Juliet’s parents want her to marry?",
+          "choices": [
+            "Tybalt",
+            "Paris",
+            "Mercutio",
+            "Benvolio"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What plan does Friar Laurence give Juliet to avoid marrying Paris?",
+          "choices": [
+            "Hide in the Capulet kitchen for a week",
+            "Drink a potion that makes her appear dead for a time",
+            "Confess the marriage publicly",
+            "Run away to Mantua alone at night"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where is Romeo living when he hears news of Juliet’s “death”?",
+          "choices": [
+            "Milan",
+            "Padua",
+            "Verona",
+            "Mantua"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who fails to deliver the important message explaining Juliet’s plan to Romeo?",
+          "choices": [
+            "Friar John",
+            "The Nurse",
+            "Benvolio",
+            "Balthasar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Romeo buy before returning to Verona near the end?",
+          "choices": [
+            "A deadly poison",
+            "A letter of pardon",
+            "A suit of armor",
+            "A bouquet of roses"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where are Romeo and Juliet found after their deaths?",
+          "choices": [
+            "In the Capulet tomb",
+            "In Friar Laurence’s cell",
+            "In the town square",
+            "In the Montague garden"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the feud between the families mainly show about conflict?",
+          "choices": [
+            "Fighting is necessary to protect honor in every case",
+            "Feuds are easily solved by money",
+            "Old hatred can destroy innocent people and create senseless tragedy",
+            "Conflict always makes families stronger"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Romeo’s love shift quickly from Rosaline to Juliet?",
+          "choices": [
+            "He does not believe in love at all",
+            "He is required by his family to marry Juliet",
+            "He is pretending to be in love to trick friends",
+            "He is impulsive and driven by intense emotion rather than careful judgment"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is emphasized by Romeo and Juliet’s secret marriage?",
+          "choices": [
+            "Love can challenge social rules, but secrecy can also increase danger",
+            "Adults always understand young people’s choices",
+            "Secrets never have consequences",
+            "Marriage always solves family conflict immediately"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Juliet’s decision to take the potion considered courageous?",
+          "choices": [
+            "She wants attention from the whole city",
+            "She risks her life to control her future and remain loyal to her choices",
+            "She is trying to punish the Nurse",
+            "She believes the potion cannot possibly fail"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Mercutio’s “A plague o’ both your houses” suggest thematically?",
+          "choices": [
+            "Love is more dangerous than hate",
+            "Only the Montagues are to blame",
+            "The feud harms everyone, including people who did not start it",
+            "Only the Capulets are to blame"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the play suggest about impulsive decisions?",
+          "choices": [
+            "Quick decisions always show strength",
+            "Acting too quickly can turn problems into disasters",
+            "Impulsiveness is necessary for true love",
+            "Thinking carefully always leads to fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Friar Laurence agree to marry Romeo and Juliet?",
+          "choices": [
+            "He hopes the union might end the feud and bring peace",
+            "He believes Paris is a villain",
+            "He is afraid Romeo will harm him",
+            "He wants to embarrass the Capulets"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Juliet’s conflict with her parents reveal about power in families?",
+          "choices": [
+            "Children should never make decisions",
+            "Parents can use authority to control choices, creating pressure and rebellion",
+            "Parents always know what is best and should not be questioned",
+            "Family power never affects personal happiness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Shakespeare portray love in the play?",
+          "choices": [
+            "As something only adults experience",
+            "As purely logical and planned",
+            "As weak and unimportant",
+            "As powerful and beautiful, but also capable of leading to rash actions"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is highlighted by the repeated references to fate and stars?",
+          "choices": [
+            "Stars literally control the weather in Verona",
+            "Destiny replaces all human choices",
+            "Fate guarantees happy endings",
+            "People may feel trapped by forces they cannot control, especially when events spiral"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why do Romeo and Juliet rely on trusted adults like the Nurse and Friar Laurence?",
+          "choices": [
+            "They want to hurt their parents",
+            "They are trying to gain political power",
+            "They are too young to think at all",
+            "They need help because open communication with families is blocked by the feud and strict rules"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the speed of the relationship (meeting to marriage) emphasize?",
+          "choices": [
+            "That marriage should always be immediate",
+            "The intensity of youthful passion and the risks of acting without time to reflect",
+            "That secrecy is unnecessary",
+            "That families approve quickly in Verona"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Romeo’s choice to return to Verona after hearing Juliet is dead suggest?",
+          "choices": [
+            "He expects the Prince to reward him",
+            "His emotions overpower reason, and he cannot imagine life without her",
+            "He believes Juliet is pretending to test him",
+            "He wants to start a new feud"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Paris’s presence at the tomb important to the themes?",
+          "choices": [
+            "It makes the ending less serious",
+            "It explains why the feud began",
+            "It shows how social expectations and arranged plans clash with personal love",
+            "It proves Paris is secretly Romeo’s friend"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which statement best captures a central theme of the play?",
+          "choices": [
+            "Violence is the only way to gain respect",
+            "Only fate matters; choices do not",
+            "Love always fixes political problems",
+            "Unchecked hatred and rushed choices can destroy even the strongest love"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the opening street fight shape the audience’s expectations?",
+          "choices": [
+            "It suggests the story will be a comedy only",
+            "It proves Romeo is a skilled fighter",
+            "It immediately establishes a violent world where small insults can become deadly",
+            "It shows the families are already at peace"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Shakespeare include comedic scenes with servants and the Nurse?",
+          "choices": [
+            "They provide contrast and relief, making the later tragedy feel sharper",
+            "They remove all serious themes from the play",
+            "They make the feud seem unimportant",
+            "They are included only to fill time"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the dramatic effect of Romeo and Juliet’s balcony scene?",
+          "choices": [
+            "It introduces Tybalt as a peacemaker",
+            "It resolves the feud completely",
+            "It develops their bond privately while reminding the audience of the danger around them",
+            "It reveals the Prince’s plans"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Tybalt function in the structure of the tragedy?",
+          "choices": [
+            "He accelerates the conflict, turning romance into deadly consequences",
+            "He replaces Mercutio as comic relief",
+            "He helps Romeo and Juliet escape safely",
+            "He persuades the Prince to forgive Romeo"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Mercutio’s character important beyond humor?",
+          "choices": [
+            "His death marks a tonal shift, showing the feud’s lethal seriousness",
+            "He secretly marries the couple",
+            "He represents the church’s authority",
+            "He is the person who writes letters to Mantua"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Friar Laurence’s warning about “violent delights” foreshadow?",
+          "choices": [
+            "That the families will become friends immediately",
+            "That intense passion can lead to destruction and an abrupt end",
+            "That Mercutio will win a duel",
+            "That Juliet will marry Paris happily"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the failure of communication contribute to the ending?",
+          "choices": [
+            "The Prince blocks all letters from Mantua",
+            "A missing message causes misunderstanding, leading to irreversible choices",
+            "Everyone communicates clearly, but chooses tragedy anyway",
+            "Romeo refuses to read any messages"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Juliet’s shift from obedience to defiance reveal about her character arc?",
+          "choices": [
+            "She becomes less intelligent over time",
+            "She becomes more fearful and passive",
+            "She stops caring about love",
+            "She grows into independence and agency, even under extreme pressure"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the motif of light and darkness function in the lovers’ scenes?",
+          "choices": [
+            "It proves the play is set only at night",
+            "It is used mainly to describe weather",
+            "It shows Romeo hates daylight",
+            "It emphasizes beauty and secrecy—love shines, but must hide in a hostile world"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the duel scene matter structurally in the tragedy?",
+          "choices": [
+            "It is the turning point where consequences become unavoidable and the tone darkens",
+            "It is a minor event that changes nothing",
+            "It exists only to show sword techniques",
+            "It occurs after the resolution of the feud"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Lord Capulet’s reaction to Juliet’s refusal show about societal expectations?",
+          "choices": [
+            "Young women have full freedom in all matters",
+            "The feud has no influence on family decisions",
+            "Marriage is treated as a business and obedience is demanded, not negotiated",
+            "Parents in Verona always respect children’s choices"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Shakespeare build tension when Juliet prepares to take the potion?",
+          "choices": [
+            "He makes the scene purely humorous",
+            "He layers fears of failure, isolation, and death, showing her bravery under terror",
+            "He reveals the plan will fail in the first line",
+            "He removes all risk by adding guards"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the tomb scene staged with multiple arrivals (Paris, Romeo, Friar Laurence)?",
+          "choices": [
+            "It allows the feud to restart in a new location",
+            "It creates escalating misunderstandings and collisions that propel the final catastrophe",
+            "It gives the audience a break from the main plot",
+            "It is used to introduce new characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of the Prince’s final speech?",
+          "choices": [
+            "It excuses the families and blames fate only",
+            "It celebrates the violence as heroic",
+            "It frames the tragedy as a lesson about hate, loss, and accountability for the community",
+            "It demands Romeo be honored as a ruler"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the play’s pacing contribute to its impact?",
+          "choices": [
+            "The rapid timeline intensifies urgency and shows how quickly small choices can become fatal",
+            "Long gaps in time reduce tension",
+            "The story covers many years with little change",
+            "Slow pacing makes the ending unexpected"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might Shakespeare open with a prologue that reveals the ending?",
+          "choices": [
+            "To focus attention on how and why tragedy unfolds rather than on surprise",
+            "To remove tension from the story",
+            "To advertise a future sequel",
+            "To make the audience dislike the characters immediately"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of setting the story in Verona rather than England?",
+          "choices": [
+            "An exotic setting adds distance and drama while exploring universal themes of love and conflict",
+            "England had no theaters at the time",
+            "Verona is the only city where feuds exist",
+            "Shakespeare wanted to write a travel guide"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Shakespeare use poetry and imagery in Romeo and Juliet’s first conversation?",
+          "choices": [
+            "To turn the scene into a political debate",
+            "To show their connection and romantic intensity through shared language",
+            "To make their love seem fake and sarcastic",
+            "To confuse the audience about who is speaking"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the character of the Nurse serve?",
+          "choices": [
+            "She provides comic relief and shows a caring, complicated adult influence on Juliet",
+            "She is the main villain controlling the feud",
+            "She is used only to deliver one message",
+            "She represents the Prince’s law enforcement"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include Friar Laurence as an authority figure who still makes mistakes?",
+          "choices": [
+            "To suggest adults never influence events",
+            "To provide sword-fighting scenes",
+            "To prove the church always causes harm intentionally",
+            "To show that even well-meaning adults can misjudge situations and worsen outcomes"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is a likely reason Shakespeare portrays youthful love as intense and idealized?",
+          "choices": [
+            "To highlight both its beauty and its vulnerability to rash decisions and external conflict",
+            "To argue that young people should never love",
+            "To show romance is always shallow",
+            "To make the feud seem harmless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Shakespeare give Mercutio long, imaginative speeches (like the Queen Mab speech)?",
+          "choices": [
+            "To provide scientific explanations of dreams",
+            "To explore themes of fantasy vs. reality and to reveal character viewpoints",
+            "To explain the families’ history in detail",
+            "To show Mercutio is secretly in charge of Verona"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the public feud serve in the play’s design?",
+          "choices": [
+            "It provides a reason for comedy only",
+            "It replaces the love story completely",
+            "It externalizes conflict, making private love collide with social violence",
+            "It is included only for action scenes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might Shakespeare choose a tragedy rather than a comedy for this story?",
+          "choices": [
+            "To avoid including any joyful scenes",
+            "To warn about the destructive consequences of hate and haste, making the lesson unforgettable",
+            "Because tragedies are always easier to write",
+            "To prove that love is never real"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author’s purpose in showing adults repeatedly failing to protect the young?",
+          "choices": [
+            "To suggest children should never trust anyone",
+            "To critique social systems that prioritize pride and control over compassion",
+            "To argue families should separate permanently",
+            "To show that adults are always villains"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Shakespeare include contrasts between day (public) and night (private)?",
+          "choices": [
+            "To focus on astronomy lessons",
+            "To underscore the split between social rules and personal desire, and the secrecy required by the feud",
+            "To show that the play was performed only at night",
+            "To explain seasonal farming routines"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the play encourage audiences to think about regarding revenge?",
+          "choices": [
+            "Revenge restores peace quickly",
+            "Revenge is always justified",
+            "Revenge escalates conflict and spreads suffering beyond the original wrong",
+            "Revenge affects only the people directly involved"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the ending structured to reconcile the families after the deaths?",
+          "choices": [
+            "To show that peace comes too late and at a terrible cost, reinforcing the tragedy’s moral",
+            "To create a happy ending overall",
+            "To suggest death is not serious",
+            "To imply the feud was never real"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of using dramatic irony (audience knows more than characters)?",
+          "choices": [
+            "It heightens tension and sadness as viewers watch characters walk toward preventable disaster",
+            "It prevents audiences from caring about outcomes",
+            "It makes the plot impossible to follow",
+            "It removes emotional impact from scenes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Overall, what is Shakespeare’s main purpose in Romeo and Juliet?",
+          "choices": [
+            "To prove that arranged marriage is always best",
+            "To explore love, fate, and conflict while warning how hatred and impulsiveness can destroy lives",
+            "To teach Italian history facts only",
+            "To provide a simple adventure story with no themes"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

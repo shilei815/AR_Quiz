@@ -1,0 +1,430 @@
+{
+  "title": "Number the Stars",
+  "author": "Lois Lowry",
+  "grade": "4th-5th Grade",
+  "lexile": "670L",
+  "arLevel": "4.5",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character of Number the Stars?",
+          "choices": [
+            "Annemarie Johansen",
+            "Ellen Rosen",
+            "Kirsti Johansen",
+            "Peter Neilsen"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "In which country is the story primarily set?",
+          "choices": [
+            "Norway",
+            "Denmark",
+            "Sweden",
+            "Germany"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the relationship between Annemarie and Ellen?",
+          "choices": [
+            "Cousins",
+            "Sisters",
+            "Close friends and neighbors",
+            "Classmates who barely know each other"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do the Rosens need to go into hiding?",
+          "choices": [
+            "They are wanted for a crime",
+            "They are Jewish and being targeted by the Nazis",
+            "They want to move to America",
+            "They are sick and need a hospital"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What item does Ellen wear that could reveal her identity to the soldiers?",
+          "choices": [
+            "A Star of David necklace",
+            "A bracelet with her name",
+            "A red scarf",
+            "A school badge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where do the Johansens take Ellen to keep her safe?",
+          "choices": [
+            "To a church basement",
+            "To Uncle Henrik’s house by the sea in Gilleleje",
+            "To the school attic",
+            "To a hidden tunnel under their apartment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Uncle Henrik’s job?",
+          "choices": [
+            "Fisherman",
+            "Baker",
+            "Teacher",
+            "Farmer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What do the resistance members hide inside the casket at the funeral gathering?",
+          "choices": [
+            "Food rations for neighbors",
+            "Jewish refugees’ clothing and supplies",
+            "Illegal newspapers",
+            "Weapons for an attack"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is part of the Danish Resistance and helps the Rosens?",
+          "choices": [
+            "Kirsti",
+            "Lise",
+            "Peter Neilsen",
+            "The shopkeeper Mrs. Hirsch"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What do the fishermen ultimately do for the Rosens?",
+          "choices": [
+            "Hide them in a barn",
+            "Ferry them across the water to Sweden",
+            "Give them forged papers",
+            "Provide them with a new house"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Annemarie pretend Ellen is her sister when soldiers come to the apartment?",
+          "choices": [
+            "She thinks the soldiers won’t notice",
+            "She wants to confuse Kirsti",
+            "She understands that small acts of bravery can protect a friend’s life",
+            "She was told to by a teacher"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is shown when neighbors risk their safety to help the Rosens?",
+          "choices": [
+            "The importance of wealth",
+            "The power of community and moral courage during oppression",
+            "The value of silence",
+            "The danger of curiosity"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Uncle Henrik tell Annemarie that bravery is not the same as not feeling afraid?",
+          "choices": [
+            "To make her feel guilty",
+            "To explain that true courage means acting despite fear",
+            "To stop her from asking questions",
+            "To discourage her from helping"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can be inferred from Mama’s carefully staged ‘funeral’ for Great‑Aunt Birte?",
+          "choices": [
+            "There was truly a death in the family",
+            "It was a clever ruse to gather people and supplies in secret",
+            "It was meant to trick Uncle Henrik",
+            "It was a way to avoid soldiers forever"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Annemarie decide to take the packet to Uncle Henrik when Mama is injured?",
+          "choices": [
+            "She wants to prove she can run fast",
+            "She knows the mission matters and that delaying could cost lives",
+            "She wants to impress Ellen",
+            "She is angry at the soldiers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by the soldiers’ reaction to the basket of food and the handkerchief?",
+          "choices": [
+            "They enjoy the sandwiches",
+            "They are easily fooled by sweets",
+            "They are suspicious but uninterested in fishermen",
+            "They don’t realize the handkerchief is essential to the rescue plan"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is reinforced by Annemarie’s memory of fairy tales during her run through the woods?",
+          "choices": [
+            "Stories can offer courage and a way to face danger by reframing fear",
+            "Fairy tales are not helpful in real life",
+            "Books distract from duty",
+            "Superstitions are always true"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Ellen remove her Star of David necklace at the Johansens’ apartment?",
+          "choices": [
+            "It is heavy",
+            "It could reveal her identity to soldiers who are searching homes",
+            "It belongs to Annemarie",
+            "It is broken"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the adults’ half‑answers and secrecy imply about wartime resistance?",
+          "choices": [
+            "Children should know everything",
+            "Secrecy protects everyone; fewer details mean fewer risks if caught",
+            "The adults don’t trust each other",
+            "There is no real plan"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message is conveyed when ordinary people like fishers, shopkeepers, and parents take risks?",
+          "choices": [
+            "Only powerful leaders create change",
+            "Everyday bravery can save lives and shape history",
+            "Risk‑taking is reckless",
+            "Obedience is always best"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the setting of occupied Copenhagen heighten the story’s conflict?",
+          "choices": [
+            "It makes travel easy and safe",
+            "It creates constant tension, scarcity, and danger that test characters’ choices",
+            "It provides many parties and celebrations",
+            "It removes any urgency from decisions"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the story of Lise important to Annemarie’s understanding of bravery?",
+          "choices": [
+            "It tells her how to hide food",
+            "Lise’s death and involvement with the resistance show that sacrifice is real, deepening Annemarie’s resolve",
+            "It makes Kirsti cry",
+            "It explains why Uncle Henrik moved"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the deeper significance of Annemarie’s race training at the book’s start?",
+          "choices": [
+            "It foreshadows her running the packet through the woods when it counts most",
+            "It is just a way to show she is athletic",
+            "It helps her win a prize",
+            "It impresses the soldiers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Lowry include moments of normal childhood (games, school, sugar dreams) amid danger?",
+          "choices": [
+            "To slow the plot",
+            "To highlight contrast: ordinary life persists even under occupation, making courage relatable",
+            "To avoid serious themes",
+            "To show war is easy for children"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the handkerchief function within the plot’s climax?",
+          "choices": [
+            "It is a lucky charm",
+            "It contains a chemical that temporarily numbs dogs’ sense of smell, protecting hidden refugees",
+            "It distracts the soldiers with its color",
+            "It contains a coded map"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Annemarie’s conversation with Uncle Henrik about ‘being brave when you don’t know everything’ pivotal?",
+          "choices": [
+            "It convinces her to stop helping",
+            "It shows that trusting wise adults and acting with courage can coexist with uncertainty",
+            "It reveals the final plan",
+            "It makes Ellen angry"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Mama’s staged stumble in the woods reveal about her character?",
+          "choices": [
+            "She is careless",
+            "She is willing to risk herself to move the plan forward and protect the children",
+            "She wants to go to the doctor",
+            "She dislikes Uncle Henrik’s plan"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel use symbolism with the Star of David?",
+          "choices": [
+            "It symbolizes hidden treasure",
+            "It represents Ellen’s faith and identity, as well as the danger she faces under Nazi rule",
+            "It stands for Denmark’s flag",
+            "It is a fashion accessory"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the family tell Kirsti stories about buttons and shoes?",
+          "choices": [
+            "To keep her quiet",
+            "To comfort a young child and explain shortages without terrifying her",
+            "To teach her math",
+            "To trick her into sleeping"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the ending, revealing the return of the Rosens and the liberation of Denmark, resolve the novel’s central tension?",
+          "choices": [
+            "It shows the plan failed",
+            "It confirms that courage and solidarity helped save lives, restoring hope after fear",
+            "It shows the Johansens move away",
+            "It leaves all questions unanswered"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Lois Lowry likely write Number the Stars for young readers?",
+          "choices": [
+            "To sensationalize war",
+            "To honor real acts of Danish resistance and teach about courage during the Holocaust in a way children can grasp",
+            "To focus on military tactics",
+            "To persuade readers to become fishers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose is served by centering the story on a child’s perspective?",
+          "choices": [
+            "It avoids tough topics",
+            "It allows readers to experience fear, moral choices, and growth through a relatable lens",
+            "It minimizes history",
+            "It makes the book shorter"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include small details like missing sugar and paper shortages?",
+          "choices": [
+            "To pad the book",
+            "To create historical authenticity and show daily costs of occupation",
+            "To distract from the plot",
+            "To make characters complain"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does the novel send about ‘ordinary heroism’?",
+          "choices": [
+            "Only trained soldiers can be heroes",
+            "Small, risky choices made by everyday people can save lives",
+            "Heroism requires fame",
+            "Heroism is unnecessary"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Lowry use suspenseful scenes with soldiers and dogs?",
+          "choices": [
+            "To frighten needlessly",
+            "To realistically portray danger so the stakes of moral choices feel urgent",
+            "To add random action",
+            "To delay the ending"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the author balance hope and realism in the narrative?",
+          "choices": [
+            "By ignoring difficult topics",
+            "By showing danger honestly while highlighting solidarity, love, and bravery",
+            "By focusing only on happy moments",
+            "By avoiding historical facts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ellen’s necklace returned to her at the end significant?",
+          "choices": [
+            "It is expensive",
+            "It symbolizes the survival of identity and faith despite oppression",
+            "It proves Annemarie is rich",
+            "It is needed for a ceremony"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What overall understanding does the author want readers to take away about resistance?",
+          "choices": [
+            "That resistance is always easy",
+            "That resistance can be quiet, careful, and built on trust and courage",
+            "That resistance requires violence",
+            "That resistance is pointless"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the sea crossing to Sweden a key element of the plot?",
+          "choices": [
+            "It provides scenery",
+            "It demonstrates how geography and brave civilians worked together to save lives",
+            "It is a random event",
+            "It allows a parade scene"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the novel’s overarching purpose for young readers?",
+          "choices": [
+            "To entertain with fictional battles",
+            "To nurture empathy and moral courage by showing how ordinary people stood up to injustice",
+            "To argue that history is boring",
+            "To discourage asking questions about the past"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

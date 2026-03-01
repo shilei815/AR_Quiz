@@ -1,0 +1,430 @@
+{
+  "title": "The City of Ember",
+  "author": "Jeanne DuPrau",
+  "grade": "4th-5th Grade",
+  "lexile": "680L",
+  "arLevel": "5.0",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who are the two main characters in The City of Ember?",
+          "choices": [
+            "Lina and Doon",
+            "Clary and Captain Fleery",
+            "Lizzie and Poppy",
+            "Looper and Mayor Cole"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What job does Lina trade for with Doon?",
+          "choices": [
+            "Pipeworks laborer",
+            "Messenger",
+            "Electrician’s helper",
+            "Store clerk"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What job does Doon want instead of messenger?",
+          "choices": [
+            "Electrician’s helper",
+            "Timekeeper’s assistant",
+            "Pipeworks laborer",
+            "Food distributor"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of Lina’s younger sister?",
+          "choices": [
+            "Clary",
+            "Poppy",
+            "Lizzie",
+            "Martha"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Poppy do that almost ruins the Instructions?",
+          "choices": [
+            "Chews and damages the paper",
+            "Burns it in a fire",
+            "Throws it in the river",
+            "Gives it away to Looper"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is the corrupt leader of Ember?",
+          "choices": [
+            "Captain Fleery",
+            "Mayor Cole",
+            "Looper",
+            "Mr. Harrow"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What resource is running dangerously low in Ember?",
+          "choices": [
+            "Water",
+            "Electric power",
+            "Food",
+            "All of the above"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What secret does Doon want to discover in the Pipeworks?",
+          "choices": [
+            "The source of the river and power",
+            "The mayor’s hiding place",
+            "A way to grow food underground",
+            "The lost library"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who helps Lina and Doon by giving them advice in the greenhouse?",
+          "choices": [
+            "Clary",
+            "Lizzie",
+            "Looper",
+            "Captain Fleery"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is Looper’s role in the corruption of Ember?",
+          "choices": [
+            "He supplies the mayor with stolen goods",
+            "He spreads false rumors",
+            "He controls the food rations fairly",
+            "He builds a secret tunnel"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is reflected in Lina’s job as a messenger?",
+          "choices": [
+            "The importance of communication and connection in a community",
+            "The dangers of hard labor",
+            "The need for wealth",
+            "The struggles of leadership"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the mayor hoarding food and supplies?",
+          "choices": [
+            "He is selfish and corrupt, caring more about himself than the city’s people",
+            "He wants to save them for emergencies",
+            "He wants to give them to Clary",
+            "He is testing the citizens’ loyalty"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Doon’s curiosity about the underground river symbolize?",
+          "choices": [
+            "A desire for wealth",
+            "A search for truth and solutions beyond the obvious",
+            "A rebellion against Lina",
+            "A dream of becoming mayor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Lina feel responsible for protecting Poppy?",
+          "choices": [
+            "Because she is her little sister and represents innocence and hope",
+            "Because her parents told her to",
+            "Because Doon asked her to",
+            "Because Captain Fleery said so"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is reflected when Lina and Doon work together to solve the puzzle?",
+          "choices": [
+            "The power of teamwork and shared determination",
+            "The importance of wealth",
+            "The value of punishment",
+            "The role of luck"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why do the citizens of Ember trust the mayor despite shortages?",
+          "choices": [
+            "They fear authority and believe they have no alternatives",
+            "They admire his honesty",
+            "They don’t know about the shortages",
+            "They think Clary supports him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Lina learn by following the Instructions?",
+          "choices": [
+            "That persistence and courage can uncover hidden truths",
+            "That adults always know best",
+            "That Ember cannot be saved",
+            "That Doon was wrong to investigate"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Lina hesitate to trust the Instructions at first?",
+          "choices": [
+            "They are damaged and unclear, making her doubt their meaning",
+            "She wants to keep them a secret",
+            "She thinks Poppy made them up",
+            "She doesn’t like Doon’s ideas"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is suggested by the crumbling infrastructure of Ember?",
+          "choices": [
+            "The consequences of relying too heavily on limited resources",
+            "The importance of trusting leaders",
+            "The benefits of secrecy",
+            "The dangers of friendship"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Doon determined to share the truth with the people?",
+          "choices": [
+            "Because he wants to save everyone, not just himself",
+            "Because he wants to be mayor",
+            "Because Lina told him to",
+            "Because Captain Fleery asked him"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "What does the crumbling of Ember symbolize?",
+          "choices": [
+            "The collapse of a society that ignores sustainability and truth",
+            "The end of friendship",
+            "The rise of new leadership",
+            "The need for stronger punishments"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Lina dream about a city with light?",
+          "choices": [
+            "It represents her hope and imagination for a better future beyond Ember",
+            "It shows she is afraid of the dark",
+            "It shows she dislikes Ember",
+            "It shows she wants to be mayor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do Lina and Doon’s actions contrast with the mayor’s behavior?",
+          "choices": [
+            "They act with selflessness and courage, while he acts with greed and cowardice",
+            "They both hoard supplies",
+            "They both ignore Ember’s people",
+            "They both seek personal gain"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that the Instructions are nearly destroyed?",
+          "choices": [
+            "It shows how fragile hope and survival can be when neglected",
+            "It proves Poppy cannot be trusted",
+            "It shows Lina is careless",
+            "It shows Doon was wrong"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the discovery of the way out of Ember represent?",
+          "choices": [
+            "The triumph of knowledge, courage, and persistence over despair",
+            "The destruction of Ember",
+            "The loss of friendship",
+            "The mayor’s punishment"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include Lizzie’s scenes about stolen food?",
+          "choices": [
+            "To show how corruption and selfishness spread among citizens",
+            "To highlight Lina’s mistakes",
+            "To make Doon angry",
+            "To reveal Clary’s secrets"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it significant that children, not adults, solve the puzzle?",
+          "choices": [
+            "It emphasizes the power of curiosity, courage, and imagination of young people",
+            "It shows adults cannot be trusted",
+            "It shows children are stronger physically",
+            "It highlights luck"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson is reinforced when Lina risks everything to follow the river?",
+          "choices": [
+            "That bravery and sacrifice are needed to find hope",
+            "That disobedience is always good",
+            "That Ember cannot be saved",
+            "That Doon was wrong"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why do Lina and Doon leave a message for the people of Ember?",
+          "choices": [
+            "They want to give others hope and a chance to survive",
+            "They want to punish the mayor",
+            "They want to trick Looper",
+            "They want to leave Clary behind"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Ember’s reliance on electricity highlight?",
+          "choices": [
+            "The dangers of depending on a single, finite source of survival",
+            "The joy of technology",
+            "The need for wealth",
+            "The struggles of leadership"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Jeanne DuPrau likely write The City of Ember?",
+          "choices": [
+            "To explore themes of hope, survival, and courage in a decaying society",
+            "To describe war battles",
+            "To discourage teamwork",
+            "To explain how electricity works"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the author give about leadership through Mayor Cole?",
+          "choices": [
+            "That corruption and greed in leadership can doom an entire society",
+            "That leaders are always honest",
+            "That authority should not be questioned",
+            "That leaders never make mistakes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author focus on children as heroes of the story?",
+          "choices": [
+            "To show that courage, imagination, and persistence of youth can bring hope",
+            "To criticize adults",
+            "To make the story shorter",
+            "To add humor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include the near-destruction of the Instructions?",
+          "choices": [
+            "To show that survival depends on fragile hope, persistence, and chance",
+            "To criticize Poppy",
+            "To lengthen the story",
+            "To surprise readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the author want readers to learn from Lina and Doon’s teamwork?",
+          "choices": [
+            "That collaboration and trust can overcome even the greatest obstacles",
+            "That friendship is unnecessary",
+            "That luck is more important than effort",
+            "That leaders must be obeyed"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author describe Ember in such detail?",
+          "choices": [
+            "To highlight the fragility of societies built on limited resources",
+            "To make the book longer",
+            "To confuse readers",
+            "To make Lina dislike her city"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the novel end with Lina and Doon finding a new world of light?",
+          "choices": [
+            "To symbolize hope, renewal, and the possibility of a better future",
+            "To show that Ember should be destroyed",
+            "To make the story sad",
+            "To punish the mayor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the author reinforce through Lina’s imagination of light-filled places?",
+          "choices": [
+            "That dreams and hope can inspire people to seek better futures",
+            "That dreams are meaningless",
+            "That only wealth matters",
+            "That imagination is dangerous"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author make the Instructions so hard to interpret?",
+          "choices": [
+            "To emphasize how fragile hope and survival can be when knowledge is lost",
+            "To make Lina angry",
+            "To lengthen the book",
+            "To surprise Doon"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall message does The City of Ember give readers?",
+          "choices": [
+            "That courage, curiosity, and teamwork can bring light even in the darkest times",
+            "That life never improves",
+            "That hope is meaningless",
+            "That authority should never be questioned"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

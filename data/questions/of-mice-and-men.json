@@ -1,0 +1,630 @@
+{
+  "title": "Of Mice and Men",
+  "author": "John Steinbeck",
+  "grade": "6th-7th Grade",
+  "lexile": "630L",
+  "arLevel": "4.7",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Where are George and Lennie traveling to at the beginning of the story?",
+          "choices": [
+            "A farm in Texas",
+            "A logging camp in Oregon",
+            "A factory in San Francisco",
+            "A ranch near Soledad, California"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is Lennie’s last name?",
+          "choices": [
+            "Small",
+            "Sparks",
+            "Nolan",
+            "Milton"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Lennie like to pet because it feels soft?",
+          "choices": [
+            "Soft animals like mice and puppies",
+            "Rough stones from the riverbed",
+            "Leather gloves and belts",
+            "Tree bark from the ranch"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why did George and Lennie have to leave the town of Weed?",
+          "choices": [
+            "Lennie broke a horse’s leg on purpose",
+            "They were accused of starting a fire",
+            "Lennie grabbed a girl’s dress because he liked the fabric and she screamed",
+            "George stole money from a store"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What work are George and Lennie hired to do at the ranch?",
+          "choices": [
+            "Repair machines in a workshop",
+            "Care for a herd of sheep",
+            "Cook meals for the bunkhouse",
+            "Buck barley and do ranch labor"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the name of the ranch boss’s son?",
+          "choices": [
+            "Candy",
+            "Carlson",
+            "Curley",
+            "Slim"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is unusual about Curley’s appearance that suggests he is proud of being a boxer?",
+          "choices": [
+            "He wears spurs even indoors",
+            "He always carries a silver whistle",
+            "He wears a glove full of Vaseline on one hand",
+            "He has a cowboy hat with a feather"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the skilled mule driver and respected worker that others look up to?",
+          "choices": [
+            "Slim",
+            "Curley",
+            "Whit",
+            "Crooks"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is the old ranch worker who lost his hand and worries about being useless?",
+          "choices": [
+            "Crooks",
+            "Candy",
+            "Whit",
+            "The boss"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What animal does Candy have that is very old?",
+          "choices": [
+            "A cat",
+            "A rabbit",
+            "A dog",
+            "A horse"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Lennie accidentally do to Curley during their fight?",
+          "choices": [
+            "He tears Curley’s shirt apart",
+            "He crushes Curley’s hand",
+            "He breaks Curley’s nose",
+            "He knocks Curley unconscious for an hour"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the stable hand who is isolated because he is Black and has a crooked back?",
+          "choices": [
+            "Whit",
+            "Slim",
+            "Crooks",
+            "Carlson"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What dream do George and Lennie talk about again and again?",
+          "choices": [
+            "Owning a small farm where they can live off the land",
+            "Buying a big house in Los Angeles",
+            "Moving to New York City to get rich",
+            "Becoming famous boxers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Lennie do to the puppy Slim gave him?",
+          "choices": [
+            "He gives it to Curley’s wife",
+            "He loses it in the river",
+            "He sells it to another ranch worker",
+            "He accidentally kills it by handling it too roughly"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What happens to Curley’s wife near the end of the story?",
+          "choices": [
+            "She leaves Curley and returns to her family",
+            "She is fired from the ranch",
+            "She runs away to Hollywood",
+            "Lennie accidentally kills her in the barn"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the repeated dream of owning land most strongly represent for George and Lennie?",
+          "choices": [
+            "Hope for independence and safety in a harsh world",
+            "A plan to become famous",
+            "A way to impress Curley",
+            "A desire to travel constantly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does George keep staying with Lennie despite the trouble it causes?",
+          "choices": [
+            "He feels responsible and cares about Lennie like family",
+            "He wants Lennie’s money",
+            "He is afraid to be alone at night",
+            "He is forced by the boss"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is emphasized by the loneliness of characters like Crooks and Candy?",
+          "choices": [
+            "Loneliness makes people stronger automatically",
+            "Work always solves emotional problems",
+            "Friendship is unnecessary for survival",
+            "Isolation is common and painful, especially for the powerless"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Curley so aggressive toward George and Lennie?",
+          "choices": [
+            "He dislikes all new workers equally",
+            "He is jealous of Slim’s mule skills",
+            "He is insecure and tries to prove power through intimidation",
+            "He wants to help them succeed"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Lennie’s strength combined with his childlike mind suggest about power?",
+          "choices": [
+            "Being strong means being cruel",
+            "Power without understanding can cause tragedy",
+            "Strength always leads to success",
+            "Power is only political"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the title’s reference to “mice” suggest about the characters’ plans?",
+          "choices": [
+            "Plans always work if people try hard enough",
+            "Small animals are the key to ranch life",
+            "Even careful dreams can be crushed by forces beyond control",
+            "The story is mainly about pets"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Candy become so interested in joining George and Lennie’s plan?",
+          "choices": [
+            "He fears being discarded and wants security and belonging",
+            "He wants to become Curley’s assistant",
+            "He hopes to leave the country",
+            "He wants to punish Carlson"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is one reason Crooks initially mocks the dream of owning a farm?",
+          "choices": [
+            "He has seen many men talk about dreams that never come true",
+            "He dislikes animals and farms",
+            "He wants to trick Lennie",
+            "He believes money is easy to get"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Steinbeck portray the American Dream in the novel?",
+          "choices": [
+            "As deeply desired but often unreachable for working people",
+            "As guaranteed for anyone who works hard",
+            "As something only the rich worry about",
+            "As unimportant compared to romance"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Curley’s wife never given a personal name in the story?",
+          "choices": [
+            "It makes her seem like a superhero",
+            "It highlights how she is treated as an object or role rather than an individual",
+            "The author forgot to name her",
+            "It proves she is unimportant to the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Slim’s leadership style show about respect?",
+          "choices": [
+            "Respect is earned only by wealth",
+            "Respect can come from calm competence rather than threats",
+            "Respect must be demanded through violence",
+            "Respect is based only on age"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is developed by the way ranch workers move from job to job?",
+          "choices": [
+            "Work is always safe and reliable",
+            "Travel always makes people happy",
+            "Moving often leads to instant success",
+            "Life is unstable and relationships are hard to build"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Lennie ask George to repeat the farm story?",
+          "choices": [
+            "He wants to forget about rabbits",
+            "It comforts him and helps him feel safe and hopeful",
+            "He wants to annoy George",
+            "He is trying to impress Slim"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the killing of Candy’s dog symbolize?",
+          "choices": [
+            "How the weak can be discarded when they are no longer useful",
+            "That animals are always a burden",
+            "That Candy does not care about the dog",
+            "That old age is always peaceful"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which idea best captures a central theme of the novel?",
+          "choices": [
+            "Human beings need companionship, but harsh conditions can destroy dreams and relationships",
+            "People should never trust friends",
+            "Violence is the best solution to conflict",
+            "Success depends only on strength"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the setting of the ranch during the Great Depression shape the characters’ behavior?",
+          "choices": [
+            "It provides endless opportunities so no one worries",
+            "Scarcity and insecurity make people defensive, lonely, and desperate for stability",
+            "It guarantees fair treatment for all workers",
+            "It removes conflict because everyone has work"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does George tell Lennie to stay quiet when they first meet the boss?",
+          "choices": [
+            "George worries Lennie’s behavior will reveal his disability and cost them the job",
+            "Lennie is too tired to talk",
+            "George wants Lennie to seem mysterious",
+            "The boss refuses to speak to anyone"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does the bunkhouse environment play in the story?",
+          "choices": [
+            "It keeps secrets safe from everyone",
+            "It represents luxury and comfort",
+            "It is a place where families gather and celebrate",
+            "It shows a temporary, impersonal life where men share space but not deep connection"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Slim insist Curley claim his hand was caught in a machine?",
+          "choices": [
+            "To force Curley to quit boxing",
+            "To embarrass Curley in front of the boss",
+            "To protect Lennie and avoid bigger conflict on the ranch",
+            "To get George promoted"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the episode in Crooks’s room deepen the novel’s themes?",
+          "choices": [
+            "It proves Crooks wants to leave the ranch immediately",
+            "It shows Crooks is wealthy and powerful",
+            "It reveals how racism and isolation shape Crooks’s bitterness and desire for company",
+            "It shows the men never feel lonely"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Curley’s wife seek conversation with the men despite being warned away?",
+          "choices": [
+            "She is trying to help Lennie find rabbits",
+            "She is lonely and trapped, and attention is her only form of connection",
+            "She wants to become a ranch manager",
+            "She wants to steal money from the bunkhouse"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Lennie’s interaction with the puppy reveal about him?",
+          "choices": [
+            "He cannot control his strength and panics when things go wrong",
+            "He is trying to impress Curley’s wife",
+            "He is pretending to be gentle to fool others",
+            "He hates animals and enjoys hurting them"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Steinbeck build suspense before the final tragedy in the barn?",
+          "choices": [
+            "By removing Lennie from the story for several chapters",
+            "By showing a chain of accidents and rising fear, making the dream feel fragile",
+            "By making everyone laugh and celebrate",
+            "By introducing a new villain at the ranch gate"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does George’s tone change when the dream seems possible after Candy offers money?",
+          "choices": [
+            "He decides he wants to leave Lennie behind",
+            "He becomes angry because he hates plans",
+            "He worries about Curley’s glove",
+            "He begins to believe it could really happen, revealing how badly he wants it too"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Carlson’s attitude throughout the novel suggest about empathy?",
+          "choices": [
+            "He is the most caring character on the ranch",
+            "He secretly supports Crooks’s dream",
+            "He avoids conflict at all costs",
+            "He often lacks empathy, treating problems as practical rather than emotional"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is the riverbank important as a repeated setting?",
+          "choices": [
+            "It shows that nature solves every problem",
+            "It symbolizes the city life they want",
+            "It frames the story and represents both temporary peace and inevitable return to hardship",
+            "It is where the ranch is located"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does George’s decision at the end reflect moral complexity?",
+          "choices": [
+            "He chooses an act he believes is merciful, even though it is devastating and wrong in another sense",
+            "He chooses revenge without thinking",
+            "He abandons Lennie and escapes alone",
+            "He follows Curley’s orders happily"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Curley’s wife’s dream of Hollywood contribute to the story?",
+          "choices": [
+            "It shows the ranch is near movie studios",
+            "It causes George to quit working",
+            "It parallels the others’ dreams, showing how many people cling to hopes that reality crushes",
+            "It proves she is lying about everything"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Slim’s reaction to the ending significant?",
+          "choices": [
+            "He celebrates because the ranch is safer now",
+            "He understands the situation’s tragedy and offers quiet compassion to George",
+            "He blames George loudly in front of everyone",
+            "He ignores George completely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of ending with other men not fully understanding what happened?",
+          "choices": [
+            "It shows everyone agrees with George immediately",
+            "It emphasizes isolation and how personal tragedies can remain invisible to outsiders",
+            "It suggests the dream will still come true",
+            "It proves the story is a mystery novel"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might Steinbeck choose migrant ranch workers as his main characters?",
+          "choices": [
+            "To focus on wealthy landowners",
+            "To show that farm work is always joyful",
+            "To highlight economic hardship and the loneliness of itinerant labor during the Great Depression",
+            "To argue that city life is the only problem"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is a likely purpose of the novella’s short, scene-based structure?",
+          "choices": [
+            "To hide the setting from the reader",
+            "To include as many side plots as possible",
+            "To create a tight, dramatic arc that feels like a play and builds toward an inevitable outcome",
+            "To avoid developing any themes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Steinbeck include parallel dreams (farm, Hollywood, respect) among different characters?",
+          "choices": [
+            "To make the plot confusing",
+            "To show that many people long for a better life, even when society blocks them",
+            "To prove dreams are always silly",
+            "To argue that only one dream matters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author’s purpose in portraying Curley as insecure and violent?",
+          "choices": [
+            "To teach boxing techniques",
+            "To critique how fragile pride can turn into cruelty and abuse of power",
+            "To prove ranches need strict leaders",
+            "To show Curley is a hero"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the character of Crooks important to Steinbeck’s social message?",
+          "choices": [
+            "He provides comic relief only",
+            "He proves the ranch is fair to everyone",
+            "He represents the wealthy class",
+            "He exposes racism and how isolation damages the human spirit"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What purpose does the symbol of the rabbits serve in Lennie’s imagination?",
+          "choices": [
+            "It is a clue to a hidden treasure",
+            "It proves Lennie hates farm animals",
+            "It is meant to predict the weather",
+            "It represents a simple, comforting reward that keeps the dream vivid and childlike"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why might Steinbeck depict violence as sudden and irreversible?",
+          "choices": [
+            "To show that violence always solves problems",
+            "To entertain readers with action scenes",
+            "To suggest violence is heroic",
+            "To emphasize how quickly lives can be destroyed by fear, power, and accident"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is a likely reason Steinbeck chose not to name Curley’s wife?",
+          "choices": [
+            "To illustrate her lack of status and identity in the male-dominated ranch world",
+            "Because her name was not important to her character",
+            "To keep readers from sympathizing with her",
+            "To make the story feel like science fiction"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Steinbeck present Candy’s dog scene as emotionally uncomfortable?",
+          "choices": [
+            "To provide a happy, comic moment",
+            "To foreshadow how the vulnerable are treated and to force readers to confront cruelty as “practical”",
+            "To show the dog was dangerous",
+            "To prove Candy does not care about the dog"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Steinbeck accomplish by contrasting George and Lennie’s friendship with the other men’s isolation?",
+          "choices": [
+            "He shows George is the loneliest man",
+            "He makes companionship stand out as rare and valuable, intensifying the tragedy when it breaks",
+            "He proves friendship is impossible",
+            "He suggests the ranch is a perfect community"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why might the author include Slim as a calm, respected figure?",
+          "choices": [
+            "To make Curley look brave",
+            "To offer a model of quiet authority and to show that respect can exist without cruelty",
+            "To demonstrate how to train mules",
+            "To replace George as the main character"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author likely suggesting about the American Dream through the ending?",
+          "choices": [
+            "That systemic forces and human weakness can crush dreams, even when people want them desperately",
+            "That dreams always come true eventually",
+            "That only villains have dreams",
+            "That money never matters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Steinbeck write in a straightforward, realistic style rather than a romantic one?",
+          "choices": [
+            "To make the ranch seem magical",
+            "To make the hardship feel immediate and believable, emphasizing social realism",
+            "To hide the themes from readers",
+            "To focus only on comedy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does Steinbeck convey about mercy and morality?",
+          "choices": [
+            "Only laws define right and wrong",
+            "Mercy is always easy and clear",
+            "Morality does not matter in hard times",
+            "Even “merciful” choices can be heartbreaking and ethically complicated"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Overall, what is the author’s main purpose in Of Mice and Men?",
+          "choices": [
+            "To teach ranching skills step-by-step",
+            "To predict future wars",
+            "To write a simple adventure story with no themes",
+            "To explore loneliness, friendship, and shattered dreams within economic hardship and social injustice"
+          ],
+          "correct": 3
+        }
+      ]
+    }
+  ]
+}

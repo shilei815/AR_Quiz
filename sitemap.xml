@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage -->
+  <url>
+    <loc>https://www.readsquiz.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Book list page -->
+  <url>
+    <loc>https://www.readsquiz.com/AR_quiz/index.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Data folders (where book JSON lives) -->
+  <url>
+    <loc>https://www.readsquiz.com/data/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.readsquiz.com/data/questions/</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Covers -->
+  <url>
+    <loc>https://www.readsquiz.com/cover/</loc>
+    <priority>0.5</priority>
+  </url>
+</urlset>

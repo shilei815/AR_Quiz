@@ -1,0 +1,430 @@
+{
+  "title": "How to Eat Fried Worms",
+  "author": "Thomas Rockwell",
+  "grade": "4th-5th Grade",
+  "lexile": "560L",
+  "arLevel": "3.5",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who makes the bet to eat worms in the story?",
+          "choices": [
+            "Alan",
+            "Joe",
+            "Billy",
+            "Tom"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How many worms must Billy eat to win the bet?",
+          "choices": [
+            "5 worms",
+            "10 worms",
+            "15 worms",
+            "15 worms in 15 days"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the prize if Billy succeeds in eating all the worms?",
+          "choices": [
+            "A new bicycle",
+            "Fifty dollars",
+            "A dog",
+            "A baseball glove"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who are Billy’s two friends who support him in the bet?",
+          "choices": [
+            "Alan and Joe",
+            "Tom and Joe",
+            "Alan and Tom",
+            "Joe and Frank"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Billy’s rival who doesn’t want him to win?",
+          "choices": [
+            "Joe",
+            "Tom",
+            "Alan",
+            "Frank"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What kinds of condiments does Billy use to eat the worms?",
+          "choices": [
+            "Ketchup, mustard, and horseradish",
+            "Soy sauce and honey",
+            "Barbecue sauce and salt",
+            "Butter and sugar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What strategy do Alan and Joe try to use to stop Billy?",
+          "choices": [
+            "They hide the worms",
+            "They try to make him sick by tricking him",
+            "They tell his parents",
+            "They bribe him to quit"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who makes the rules of the bet official in writing?",
+          "choices": [
+            "Tom",
+            "Billy",
+            "Alan",
+            "Joe"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Billy’s mother react when she finds out about the bet?",
+          "choices": [
+            "She punishes Billy",
+            "She laughs and supports him",
+            "She is upset and calls the doctor",
+            "She makes the boys stop immediately"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Billy drink to help wash down the worms?",
+          "choices": [
+            "Milk",
+            "Soda",
+            "Water",
+            "Lemonade"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is revealed through Billy’s determination to eat the worms?",
+          "choices": [
+            "The importance of friendship",
+            "The value of persistence and determination",
+            "The dangers of gambling",
+            "The importance of honesty"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Alan want Billy to lose the bet?",
+          "choices": [
+            "Because Alan wants the money for himself",
+            "Because Alan dislikes worms",
+            "Because Alan wants to prove Billy wrong and embarrass him",
+            "Because Alan secretly likes Billy’s bicycle"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What role does humor play in the story?",
+          "choices": [
+            "It makes the serious bet more lighthearted and fun to read",
+            "It shows that worms are actually delicious",
+            "It teaches readers not to gamble",
+            "It explains Billy’s poor choices"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Billy’s success in eating the worms suggest about him?",
+          "choices": [
+            "He is easily influenced",
+            "He is brave, determined, and willing to do unpleasant things to achieve his goals",
+            "He is reckless",
+            "He is a poor decision-maker"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is shown by the boys’ constant attempts to trick each other?",
+          "choices": [
+            "That friendship can withstand rivalry and competition",
+            "That dishonesty always pays off",
+            "That children should avoid bets",
+            "That boys never trust one another"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Billy start to gain confidence after eating the first few worms?",
+          "choices": [
+            "Because he realizes they taste good",
+            "Because he learns the boys’ tricks will not stop him",
+            "Because he wants to become famous",
+            "Because his parents praise him"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can readers infer about Tom’s character from his support of Billy?",
+          "choices": [
+            "He is loyal and creative in helping his friend succeed",
+            "He wants to win money too",
+            "He dislikes Alan",
+            "He is afraid of worms"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Billy’s persistence important to the theme of the story?",
+          "choices": [
+            "It shows that success often comes from determination even when challenges are unpleasant",
+            "It shows that eating worms is healthy",
+            "It proves that bets are bad",
+            "It suggests that persistence is always fun"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message is conveyed when Alan and Joe keep trying to trick Billy?",
+          "choices": [
+            "That people may create obstacles when you pursue a goal",
+            "That friends are always helpful",
+            "That bets never succeed",
+            "That worms are dangerous"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme emerges from the bet itself?",
+          "choices": [
+            "That kids are resourceful and creative in making challenges",
+            "That gambling is always wrong",
+            "That adults should stop kids’ games",
+            "That competition is meaningless"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why is the bet to eat worms such an unusual and effective central conflict?",
+          "choices": [
+            "Because it is funny, gross, and challenges the reader’s imagination",
+            "Because worms are easy to find",
+            "Because everyone eats worms",
+            "Because it requires no planning"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author create suspense in the story?",
+          "choices": [
+            "By showing the tricks and schemes used to stop Billy from eating worms",
+            "By describing each worm in detail",
+            "By making Billy sick every day",
+            "By focusing only on Billy’s parents"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What deeper message does the story give about facing challenges?",
+          "choices": [
+            "That persistence and courage help overcome difficulties, no matter how strange",
+            "That challenges should always be avoided",
+            "That competition has no value",
+            "That kids should never make bets"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Billy faces both physical and social challenges during the bet?",
+          "choices": [
+            "Because it shows that success is about more than toughness; it requires creativity and resilience",
+            "Because worms are poisonous",
+            "Because Alan cheats",
+            "Because adults are absent"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Billy’s determination inspire Tom and others?",
+          "choices": [
+            "It shows that standing by a friend in hard times builds loyalty",
+            "It makes them dislike worms",
+            "It makes Alan change sides",
+            "It convinces parents to help"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author describe the worms with detail and humor?",
+          "choices": [
+            "To make the story engaging and memorable, even though the subject is unpleasant",
+            "To scare readers",
+            "To encourage kids to eat worms",
+            "To prove Alan is wrong"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of writing down the rules of the bet?",
+          "choices": [
+            "It makes the challenge more serious and binding, raising the stakes of the story",
+            "It confuses readers",
+            "It makes Tom win automatically",
+            "It avoids parent involvement"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do Alan’s failed tricks contribute to the plot?",
+          "choices": [
+            "They build tension and show Billy’s cleverness in overcoming obstacles",
+            "They make Billy quit",
+            "They stop the story",
+            "They make Billy dislike Tom"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Billy’s success suggest about childhood problem-solving?",
+          "choices": [
+            "That kids can show creativity and determination even in unusual situations",
+            "That kids never solve problems",
+            "That kids always need adults",
+            "That bets solve nothing"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the resolution of the story reinforce the theme?",
+          "choices": [
+            "Billy’s victory shows that determination and persistence can overcome even gross or silly challenges",
+            "Alan wins and proves persistence is useless",
+            "The parents cancel the bet",
+            "Billy gives up halfway"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Thomas Rockwell likely choose worms as the central food in the bet?",
+          "choices": [
+            "Because they are gross, funny, and appeal to kids’ sense of humor",
+            "Because worms are delicious",
+            "Because worms are rare",
+            "Because worms are expensive"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does humor serve in the story?",
+          "choices": [
+            "It entertains readers while still teaching lessons about persistence and friendship",
+            "It makes worms seem tasty",
+            "It avoids conflict",
+            "It confuses the plot"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author use exaggeration in describing Billy’s worm meals?",
+          "choices": [
+            "To make the scenes funnier and emphasize the challenge",
+            "To scare readers away",
+            "To prove Billy is unhealthy",
+            "To avoid character growth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include parents’ reactions in the story?",
+          "choices": [
+            "To ground the story in reality and show how adults view the boys’ game",
+            "To make them the main characters",
+            "To remove humor",
+            "To avoid suspense"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the story teach through Billy’s victory?",
+          "choices": [
+            "That determination and courage help achieve goals, even if others try to stop you",
+            "That eating worms is healthy",
+            "That betting is always wrong",
+            "That persistence is meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why did the author make Alan and Joe try so hard to stop Billy?",
+          "choices": [
+            "To add conflict and suspense, making the story more entertaining",
+            "To show kids are always dishonest",
+            "To make Billy give up",
+            "To shorten the story"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author use the boys’ rivalry to support his purpose?",
+          "choices": [
+            "By showing how competition can challenge kids to grow and test their determination",
+            "By showing bets are bad",
+            "By showing friendship ends easily",
+            "By avoiding humor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Billy wins fairly, despite tricks?",
+          "choices": [
+            "It reinforces the lesson that persistence and honesty can overcome unfair obstacles",
+            "It shows tricks always fail",
+            "It proves Tom was wrong",
+            "It discourages friendship"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall purpose does the author achieve with this book?",
+          "choices": [
+            "To mix humor, gross-out fun, and an inspiring message about persistence and friendship",
+            "To prove kids should never eat worms",
+            "To convince parents to stop bets",
+            "To make readers dislike Alan"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why has the book remained popular with children for decades?",
+          "choices": [
+            "Because it combines silly humor with an underlying message of determination",
+            "Because it teaches cooking",
+            "Because it avoids moral lessons",
+            "Because it focuses on adults"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

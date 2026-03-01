@@ -1,0 +1,630 @@
+{
+  "title": "Middle School: The Worst Years of My Life",
+  "author": "James Patterson",
+  "grade": "6th-7th Grade",
+  "lexile": "700L",
+  "arLevel": "4.5",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character in 'Middle School: The Worst Years of My Life'?",
+          "choices": [
+            "Rafe Khatchadorian",
+            "Leo the Silent",
+            "Georgia Khatchadorian",
+            "Miller the Killer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Rafe’s school?",
+          "choices": [
+            "Hills Village Middle School",
+            "Jefferson Middle School",
+            "Washington Prep",
+            "Oak Ridge Middle"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Rafe’s imaginary friend?",
+          "choices": [
+            "Leo the Silent",
+            "Miller the Killer",
+            "Bear",
+            "Arthur"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What plan does Rafe make for sixth grade?",
+          "choices": [
+            "Break every rule in the school handbook",
+            "Follow all rules",
+            "Quit school",
+            "Join the art club"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who bullies Rafe?",
+          "choices": [
+            "Miller the Killer",
+            "Leo",
+            "Bear",
+            "Mr. Dwight"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Rafe’s art teacher?",
+          "choices": [
+            "Mrs. Donatello",
+            "Mr. Dwight",
+            "Ms. Jones",
+            "Mrs. Strickland"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is 'Operation R.A.F.E.'?",
+          "choices": [
+            "Rafe’s game of breaking rules",
+            "A computer game",
+            "A teacher project",
+            "His art notebook"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Bear?",
+          "choices": [
+            "Rafe’s stepfather",
+            "Rafe’s teacher",
+            "His dog",
+            "Georgia’s classmate"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Georgia?",
+          "choices": [
+            "Rafe’s little sister",
+            "Rafe’s classmate",
+            "His teacher",
+            "Miller’s cousin"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What subject does Rafe dislike most?",
+          "choices": [
+            "Math",
+            "Art",
+            "Science",
+            "History"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Rafe’s mother?",
+          "choices": [
+            "Jules",
+            "Marcy",
+            "Becky",
+            "Caroline"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who helps Rafe express himself through art?",
+          "choices": [
+            "Mrs. Donatello",
+            "Leo",
+            "Bear",
+            "Georgia"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What causes Rafe’s mom to get upset with him?",
+          "choices": [
+            "He skips school and lies",
+            "He loses his art project",
+            "He fails gym class",
+            "He draws on walls"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens to Bear at the end?",
+          "choices": [
+            "He leaves after Jules stands up for herself",
+            "He gets a job",
+            "He wins a lottery",
+            "He apologizes to Rafe"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Rafe enjoy doing most?",
+          "choices": [
+            "Drawing and imagining adventures",
+            "Playing video games",
+            "Sports",
+            "Reading textbooks"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Rafe invent the game?",
+          "choices": [
+            "He wants excitement and control in a stressful life",
+            "He wants detention",
+            "He wants to impress Leo",
+            "He’s bored in art class"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Leo symbolize?",
+          "choices": [
+            "Rafe’s creativity and grief over his brother",
+            "His best friend",
+            "His conscience",
+            "His fear"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe like art?",
+          "choices": [
+            "It helps him express feelings he can’t say out loud",
+            "It earns him rewards",
+            "It makes him popular",
+            "It annoys Miller"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe dislike Bear?",
+          "choices": [
+            "Bear is lazy and treats Jules badly",
+            "Bear is too strict",
+            "Bear makes fun of his art",
+            "Bear is Miller’s dad"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe continue the game even after getting in trouble?",
+          "choices": [
+            "He wants control and to escape sadness",
+            "He doesn’t understand rules",
+            "Leo forces him",
+            "He likes detention"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Georgia’s honesty frustrate Rafe?",
+          "choices": [
+            "She reveals his secrets but also keeps him grounded",
+            "She lies about him",
+            "She copies his art",
+            "She tattles to teachers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Rafe learn about rebellion?",
+          "choices": [
+            "It doesn’t fix problems, but it can lead to growth and truth",
+            "It makes him famous",
+            "It’s always bad",
+            "It’s the only way to be happy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Mrs. Donatello important to Rafe?",
+          "choices": [
+            "She encourages him to use creativity to cope positively",
+            "She gives him detention",
+            "She ignores his drawings",
+            "She reports him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe struggle in school?",
+          "choices": [
+            "He feels invisible and misunderstood",
+            "He doesn’t study",
+            "He skips lunch",
+            "He dislikes teachers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Leo comforting to Rafe?",
+          "choices": [
+            "He gives him courage and connection to his lost brother",
+            "He helps with homework",
+            "He distracts him",
+            "He pranks Miller"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe feel invisible?",
+          "choices": [
+            "Adults overlook him at home and school",
+            "He’s quiet",
+            "He hides",
+            "He moves often"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Georgia balance Rafe’s personality?",
+          "choices": [
+            "She is logical and honest",
+            "She is a prankster",
+            "She copies him",
+            "She fights with him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe like drawing his adventures?",
+          "choices": [
+            "It’s how he processes feelings",
+            "He wants attention",
+            "He wants to be famous",
+            "He copies comics"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Rafe’s mom stay with Bear?",
+          "choices": [
+            "She’s scared and hopes for change",
+            "She’s wealthy",
+            "She doesn’t notice him",
+            "She thinks Bear is kind"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Miller a symbol of real-world challenges?",
+          "choices": [
+            "He represents bullies who test self-control",
+            "He’s funny",
+            "He’s smart",
+            "He’s weak"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "What theme does the book explore?",
+          "choices": [
+            "Creativity and rebellion as paths to self-discovery",
+            "Winning is everything",
+            "Friendship matters most",
+            "School is unfair"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does imagination play?",
+          "choices": [
+            "It’s Rafe’s tool for survival and emotional healing",
+            "It distracts him",
+            "It’s unrealistic",
+            "It causes trouble"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Leo’s true identity meaningful?",
+          "choices": [
+            "He’s Rafe’s late brother, showing his grief and coping",
+            "He’s an imaginary teacher",
+            "He’s Miller’s cousin",
+            "He’s Rafe’s dad"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Mrs. Donatello symbolize?",
+          "choices": [
+            "Hope and understanding",
+            "Punishment",
+            "Discipline",
+            "Sarcasm"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the story give about mistakes?",
+          "choices": [
+            "They’re part of learning and growing",
+            "They ruin life",
+            "They are unforgivable",
+            "They don’t matter"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does humor shape the story?",
+          "choices": [
+            "It softens heavy themes while keeping readers engaged",
+            "It distracts from sadness",
+            "It mocks school",
+            "It hides meaning"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Rafe learn about honesty?",
+          "choices": [
+            "It leads to healing and trust",
+            "It causes more problems",
+            "It makes him popular",
+            "It loses him friends"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the story include drawings?",
+          "choices": [
+            "They show Rafe’s emotions and creativity directly",
+            "They fill pages",
+            "They make it funny only",
+            "They confuse readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Rafe’s rebellion sympathetic?",
+          "choices": [
+            "Readers see it as a cry for attention and hope",
+            "He never gets punished",
+            "He is perfect",
+            "He wants power"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Bear’s behavior reveal?",
+          "choices": [
+            "How toxic adults affect kids’ emotional safety",
+            "He’s secretly kind",
+            "He’s funny",
+            "He’s smart"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What makes the principal a balanced figure?",
+          "choices": [
+            "He enforces rules but understands fairness",
+            "He’s mean",
+            "He’s lazy",
+            "He’s absent"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author use a first-person narrator?",
+          "choices": [
+            "It helps readers understand Rafe’s thoughts",
+            "It hides facts",
+            "It’s easier to write",
+            "It adds humor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Rafe learn about art?",
+          "choices": [
+            "It’s not escape but transformation through expression",
+            "It’s for grades",
+            "It’s childish",
+            "It’s useless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What connection does the story make between rules and freedom?",
+          "choices": [
+            "True freedom comes from balance, not chaos",
+            "Rules are unnecessary",
+            "Freedom means rule-breaking",
+            "Rules control creativity"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Rafe’s growth symbolize?",
+          "choices": [
+            "Moving from grief to self-acceptance",
+            "Becoming perfect",
+            "Winning over bullies",
+            "Escaping school"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did James Patterson write this story?",
+          "choices": [
+            "To blend humor and struggle so readers feel seen",
+            "To advertise middle school",
+            "To promote drawing",
+            "To make adults laugh"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the book offer?",
+          "choices": [
+            "You can find hope and creativity in tough times",
+            "Rebellion solves all problems",
+            "Adults are villains",
+            "Rules are bad"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include humor and tragedy?",
+          "choices": [
+            "To mirror real middle school emotions",
+            "To confuse readers",
+            "To make it dramatic",
+            "To avoid sadness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Rafe relatable?",
+          "choices": [
+            "He makes mistakes and learns from them like real kids",
+            "He’s rich",
+            "He’s perfect",
+            "He’s always serious"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can teachers learn from this book?",
+          "choices": [
+            "Creativity motivates students better than punishment",
+            "Rules fix everything",
+            "Art is a waste of time",
+            "Kids don’t need empathy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Rafe’s mom’s story teach?",
+          "choices": [
+            "Standing up for yourself brings strength",
+            "Stay quiet",
+            "Ignore problems",
+            "Run away"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is this book good for reluctant readers?",
+          "choices": [
+            "It’s funny, visual, and emotionally real",
+            "It’s short",
+            "It’s fantasy",
+            "It’s serious"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the purpose of Rafe’s failures?",
+          "choices": [
+            "They show growth and resilience through mistakes",
+            "They make him famous",
+            "They make him bad",
+            "They ruin his future"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does humor encourage empathy?",
+          "choices": [
+            "It helps readers understand Rafe’s pain without being overwhelmed",
+            "It hides sadness",
+            "It mocks teachers",
+            "It keeps it childish"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What final lesson does Rafe learn?",
+          "choices": [
+            "Honesty, courage, and creativity can change life",
+            "Rules are useless",
+            "Adults never help",
+            "Winning matters most"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include art as a major theme?",
+          "choices": [
+            "It shows expression is vital for healing",
+            "It’s colorful",
+            "It’s funny",
+            "It’s random"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the story empower young readers?",
+          "choices": [
+            "By showing that laughter and courage can face pain",
+            "By avoiding tough topics",
+            "By blaming adults",
+            "By focusing on revenge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why use a middle school setting?",
+          "choices": [
+            "It represents growing pains and identity struggles",
+            "It’s trendy",
+            "It’s simpler",
+            "It’s random"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Rafe’s imagination important?",
+          "choices": [
+            "It transforms hardship into creativity and purpose",
+            "It distracts him",
+            "It ruins his life",
+            "It replaces family"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the overall message of the story?",
+          "choices": [
+            "Find humor and hope even in chaos",
+            "Rebellion always wins",
+            "School is boring",
+            "Adults never care"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

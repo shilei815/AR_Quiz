@@ -1,0 +1,430 @@
+{
+  "title": "Percy Jackson and the Olympians: The Lightning Thief",
+  "author": "Rick Riordan",
+  "grade": "4th-5th Grade",
+  "lexile": "680L",
+  "arLevel": "4.7",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the narrator and main character of the story?",
+          "choices": [
+            "Grover Underwood",
+            "Percy Jackson",
+            "Luke Castellan",
+            "Annabeth Chase"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What mythological creature attacks Percy at the museum on the school field trip?",
+          "choices": [
+            "A Fury posing as Mrs. Dodds",
+            "A Minotaur",
+            "A Hydra",
+            "A Cyclops"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Percy’s divine parent?",
+          "choices": [
+            "Zeus",
+            "Hades",
+            "Poseidon",
+            "Apollo"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of the summer camp for demigods Percy attends?",
+          "choices": [
+            "Camp Jupiter",
+            "Camp Half-Blood",
+            "Camp Olympus",
+            "Camp Myrmidon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which two friends accompany Percy on his quest?",
+          "choices": [
+            "Luke and Clarisse",
+            "Grover and Annabeth",
+            "Thalia and Bianca",
+            "Nico and Hazel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What item has been stolen from Zeus, causing the gods’ conflict?",
+          "choices": [
+            "The Helm of Darkness",
+            "The Master Bolt",
+            "The Aegis Shield",
+            "The Trident"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where do Percy, Annabeth, and Grover travel to reach the Underworld?",
+          "choices": [
+            "San Francisco",
+            "Los Angeles, California",
+            "New Orleans, Louisiana",
+            "Miami, Florida"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which monster pursues Percy, his mother, and Grover near the entrance to Camp Half-Blood?",
+          "choices": [
+            "Medusa",
+            "Minotaur",
+            "Chimera",
+            "Ladon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What modern building houses the entrance to Mount Olympus in the novel?",
+          "choices": [
+            "Empire State Building",
+            "Statue of Liberty",
+            "One World Trade Center",
+            "Chrysler Building"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What weapon does Percy receive that appears to be a simple pen?",
+          "choices": [
+            "Backbiter",
+            "Riptide (Anaklusmos)",
+            "Aegis",
+            "Thunderbolt Jr."
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Percy struggle in regular schools before learning he is a demigod?",
+          "choices": [
+            "He dislikes teachers and refuses to try",
+            "His dyslexia and ADHD mask demigod traits, making mortal school a poor fit for his abilities and instincts",
+            "He moves too often and misses classes",
+            "He prefers sports to academics"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Annabeth’s desire to go on the quest reflects what deeper theme?",
+          "choices": [
+            "A need to prove herself and seek recognition in a world that often underestimates her",
+            "A wish to skip chores at camp",
+            "Her curiosity about California beaches",
+            "Her plan to impress Clarisse"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Grover’s loyalty to Percy most strongly illustrate?",
+          "choices": [
+            "Friendship and duty can require courage and sacrifice",
+            "Satyrs are naturally fearless",
+            "Grover wants a promotion from Chiron",
+            "Percy owes him money"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Percy tempted by the Lotus Casino in Las Vegas?",
+          "choices": [
+            "He wants to gamble for quest money",
+            "The magical environment numbs urgency and desire to leave by offering endless fun and distraction",
+            "He plans to meet Hermes there",
+            "He needs a place to sleep"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is reinforced by Percy’s choice to risk himself to save his mother?",
+          "choices": [
+            "Family bonds motivate bravery and shape identity",
+            "Rules should never be broken",
+            "Heroes must work alone",
+            "Adults cannot be trusted"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Luke’s friendliness at camp followed by his betrayal suggests what idea about villains?",
+          "choices": [
+            "Villains are always obvious from the first meeting",
+            "Betrayal often comes from those who feel overlooked or resentful, masking motives behind charm",
+            "Only children become villains",
+            "Ares forced him to act"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the Oracle’s prophecy make Percy uneasy even as it guides him?",
+          "choices": [
+            "It is delivered in a confusing language",
+            "Prophecies reveal partial truths, creating doubt about whom to trust and what sacrifices will be required",
+            "He wanted a different quest",
+            "Chiron tells him to ignore it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Percy’s growing control over water say about his character development?",
+          "choices": [
+            "He becomes arrogant and careless",
+            "He learns discipline and confidence by accepting his identity and responsibilities",
+            "He stops needing friends",
+            "He no longer fears the gods"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Clarisse’s bullying function thematically in the story?",
+          "choices": [
+            "It adds comic relief only",
+            "It shows inter‑cabins rivalry that tests humility and teamwork",
+            "It proves Ares is strongest",
+            "It warns against training too hard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What larger message is suggested by the gods’ conflicts spilling into the mortal world?",
+          "choices": [
+            "Myths are fake",
+            "Powerful beings ignore consequences",
+            "Ancient forces still influence modern lives; personal choices can affect larger systems",
+            "New York is dangerous"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Riordan blend Greek mythology with a contemporary setting to drive the plot?",
+          "choices": [
+            "By placing gods and monsters in recognizable modern locations, he reframes classic trials as road‑trip episodes that test identity and loyalty",
+            "He retells myths verbatim without changes",
+            "He avoids modern references to keep the story timeless",
+            "He sets the entire book on Olympus"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Medusa’s garden encounter important for Percy’s growth?",
+          "choices": [
+            "It gives the trio free statues",
+            "Percy learns to see through flattery and deception, relying on strategy rather than impulse alone",
+            "Annabeth defeats Medusa alone",
+            "Grover gains a new job"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What narrative purpose does the Underworld episode serve beyond recovering the bolt?",
+          "choices": [
+            "It showcases L.A. tourist traps",
+            "It reveals Hades’ helm is also missing, complicating the mystery and shifting suspects",
+            "It delays the ending",
+            "It introduces new cabins at camp"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Percy’s refusal to abandon his friends a turning point?",
+          "choices": [
+            "It dooms the quest",
+            "It aligns him with heroes who value loyalty over personal glory, which ultimately earns divine help",
+            "It angers Poseidon permanently",
+            "It makes Annabeth want to quit"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the duel with Ares on the beach deepen the story’s stakes?",
+          "choices": [
+            "It confirms a god’s direct involvement, proving the conflict exceeds a kid’s prank and forcing Percy to face cosmic consequences",
+            "It removes Ares from the pantheon",
+            "It ends the war immediately",
+            "It breaks Percy's sword"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of the three pearls from the Nereid?",
+          "choices": [
+            "They are decorative souvenirs",
+            "They allow only three escapes from the Underworld, forcing Percy to prioritize others over himself and accept loss",
+            "They buy passage to Olympus",
+            "They heal any wound instantly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Sally Jackson’s portrayal complicate the ‘helpless parent’ trope?",
+          "choices": [
+            "She is uninvolved in Percy's life",
+            "She shows quiet resilience and agency, protecting Percy while making hard choices within mortal limits",
+            "She is a secret goddess",
+            "She wants Percy to stay at Yancy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Luke’s gift of winged shoes foreshadow?",
+          "choices": [
+            "Luke’s desire to help Percy win the quest",
+            "Luke’s alignment with Kronos and a hidden trap that nearly kills Percy in the pit",
+            "Annabeth’s fear of heights",
+            "Grover’s ability to fly safely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Chiron’s role as teacher centaur essential to the hero’s journey structure?",
+          "choices": [
+            "He provides comic relief only",
+            "He represents the mentor archetype, equipping the hero then stepping back so choices have weight",
+            "He fights all Percy’s battles",
+            "He forbids Percy to train"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the ending set up future conflicts while resolving the main plot?",
+          "choices": [
+            "All gods make peace forever",
+            "Luke reveals his betrayal and escapes, signaling Kronos’s rising power despite the bolt’s return",
+            "Percy loses his powers",
+            "Camp Half‑Blood is destroyed"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Rick Riordan likely choose a first‑person, witty narrator for Percy?",
+          "choices": [
+            "To distance readers from Percy",
+            "To create immediacy and humor, helping complex mythology feel accessible and emotionally grounded",
+            "To hide plot details",
+            "To avoid describing action scenes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose is served by setting mythic encounters in places like St. Louis, Las Vegas, and L.A.?",
+          "choices": [
+            "Tourism promotion",
+            "To show mythology interacting with modern America, reinforcing that heroism can emerge in everyday settings",
+            "To parody road‑trip novels only",
+            "To avoid Greek settings entirely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Percy’s learning differences as core traits rather than obstacles to hide?",
+          "choices": [
+            "To make school scenes shorter",
+            "To reframe dyslexia/ADHD as indicators of demigod wiring, turning perceived weaknesses into sources of strength and identity",
+            "To discourage reading",
+            "To limit character growth"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does the book send about loyalty among friends?",
+          "choices": [
+            "Loyalty is optional when quests get hard",
+            "True loyalty—staying and sacrificing—often determines success more than raw power",
+            "Friends should compete to be leader",
+            "Loyalty is less important than luck"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why emphasize parent‑child tensions among gods and demigods?",
+          "choices": [
+            "Family drama adds jokes only",
+            "It explores identity and belonging, showing kids navigating expectations, legacies, and chosen families",
+            "It removes stakes from battles",
+            "It keeps adults as villains only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author likely aiming for by weaving prophecy into the plot?",
+          "choices": [
+            "To spoil the ending",
+            "To create suspense through partial knowledge, forcing characters to make choices that reveal values",
+            "To replace character development",
+            "To avoid surprises"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why depict gods with human flaws like pride and jealousy?",
+          "choices": [
+            "To mock mythology",
+            "To humanize cosmic figures and mirror challenges teens face with authority and fairness",
+            "To remove conflict",
+            "To keep the story short"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What overall purpose does the novel serve for its middle‑grade audience?",
+          "choices": [
+            "To entertain only with battles",
+            "To blend humor, adventure, and myth in a way that celebrates curiosity, resilience, and friendship",
+            "To discourage interest in history",
+            "To argue school isn’t useful"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end with Percy choosing to return home for the school year instead of staying at camp?",
+          "choices": [
+            "Camp closes for winter",
+            "It reinforces the balance between the mortal and mythic worlds and shows growth in facing ordinary life",
+            "He lost his cabin bed",
+            "Chiron orders him to leave"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lasting takeaway about heroism does Riordan seem to offer?",
+          "choices": [
+            "Heroes are born, not made",
+            "Heroism grows from choices—loyalty, courage, and compassion—more than from powers or destiny alone",
+            "Only demigods can be brave",
+            "Victory requires perfect prophecy"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "title": "Lord of the Flies",
+  "author": "William Golding",
+  "grade": "6th-7th Grade",
+  "lexile": "770L",
+  "arLevel": "5.0",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Why do the boys end up stranded on the island?",
+          "choices": [
+            "They escape from a shipwreck",
+            "They are on a planned camping trip",
+            "They are abandoned by their parents",
+            "Their plane crashes during an evacuation"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is elected leader at the first assembly?",
+          "choices": [
+            "Simon",
+            "Piggy",
+            "Ralph",
+            "Jack"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What object is used to call meetings and symbolize authority?",
+          "choices": [
+            "A signal horn",
+            "A drum",
+            "A carved staff",
+            "The conch shell"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who leads the group of boys that focuses on hunting?",
+          "choices": [
+            "Ralph",
+            "Roger",
+            "Jack",
+            "Samneric"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What nickname is given to the overweight, intelligent boy?",
+          "choices": [
+            "Specs",
+            "Brains",
+            "Fatty",
+            "Piggy"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the boys’ main hope for rescue?",
+          "choices": [
+            "Building a raft",
+            "Sending messages in bottles",
+            "Exploring the jungle",
+            "Keeping a signal fire burning"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is responsible for maintaining the signal fire at first?",
+          "choices": [
+            "Piggy alone",
+            "Ralph’s builders",
+            "Jack’s hunters",
+            "The littluns"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What animal do the boys fear as the ‘beast’?",
+          "choices": [
+            "A real tiger",
+            "A wild boar",
+            "An imagined monster",
+            "A giant snake"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who realizes that the ‘beast’ may be something inside themselves?",
+          "choices": [
+            "Simon",
+            "Ralph",
+            "Piggy",
+            "Jack"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens when the boys let the signal fire go out?",
+          "choices": [
+            "They run out of food",
+            "The conch breaks",
+            "A passing ship misses them",
+            "The island floods"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of the boy killed during a frenzied dance?",
+          "choices": [
+            "Roger",
+            "Piggy",
+            "Percival",
+            "Simon"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who destroys the conch shell?",
+          "choices": [
+            "Sam",
+            "Ralph",
+            "Jack",
+            "Roger"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Piggy die?",
+          "choices": [
+            "He is burned",
+            "He drowns",
+            "He is struck by a boulder",
+            "He is stabbed"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who becomes the main target of the hunters near the end?",
+          "choices": [
+            "Simon",
+            "Percival",
+            "Piggy",
+            "Ralph"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who rescues the boys at the end of the novel?",
+          "choices": [
+            "A naval officer",
+            "A passing fisherman",
+            "A rescue helicopter",
+            "Their parents"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the conch shell symbolize throughout most of the novel?",
+          "choices": [
+            "Hunting skill",
+            "Order, rules, and civilized authority",
+            "Fear of the unknown",
+            "Physical strength"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Jack reject the conch’s authority over time?",
+          "choices": [
+            "He forgets what it represents",
+            "He believes it is cursed",
+            "He wants to protect Piggy",
+            "He prefers power through fear and control rather than rules"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is shown by the boys’ descent into savagery?",
+          "choices": [
+            "Children are naturally evil",
+            "Fear always leads to safety",
+            "Civilization is fragile and can collapse without structure",
+            "Rules are unnecessary"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the signal fire so important symbolically?",
+          "choices": [
+            "It represents Jack’s leadership",
+            "It is a symbol of destruction",
+            "It is only useful for warmth",
+            "It represents hope, connection to civilization, and rescue"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the ‘beast’ most strongly represent?",
+          "choices": [
+            "The fear and darkness within humans",
+            "A supernatural creature",
+            "An enemy army",
+            "A natural predator"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Ralph struggle to maintain order?",
+          "choices": [
+            "The boys are tempted by freedom and power without limits",
+            "The island is too small",
+            "Piggy refuses to help",
+            "He lacks intelligence"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Piggy’s reliance on logic and science symbolize?",
+          "choices": [
+            "Reason and intellectual civilization",
+            "Blind obedience",
+            "Fear",
+            "Weakness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does fear help Jack gain followers?",
+          "choices": [
+            "He protects everyone from harm",
+            "He studies fear scientifically",
+            "He ignores fear completely",
+            "He uses fear of the beast to manipulate the boys"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Simon’s death especially tragic?",
+          "choices": [
+            "He tries to overthrow Ralph",
+            "He starts the fire",
+            "He understands the truth about the beast but is killed before he can explain",
+            "He betrays the group"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is reinforced by the boys’ painted faces?",
+          "choices": [
+            "Cultural tradition",
+            "Loss of identity and moral restraint",
+            "Creativity",
+            "Protection from the sun"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Ralph feel guilt after Simon’s death?",
+          "choices": [
+            "He wanted Simon punished",
+            "He feels jealous",
+            "He recognizes his role in the mob violence",
+            "He planned the dance"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the destruction of the conch represent?",
+          "choices": [
+            "The triumph of logic",
+            "The arrival of rescue",
+            "The start of cooperation",
+            "The complete breakdown of law and order"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Golding portray power?",
+          "choices": [
+            "As always beneficial",
+            "As harmless",
+            "As something that can corrupt when unchecked",
+            "As purely physical"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do the littluns cling to fears?",
+          "choices": [
+            "They control the island",
+            "They want attention",
+            "They lack understanding and rely on older boys for reassurance",
+            "They are pretending"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which statement best reflects a central theme?",
+          "choices": [
+            "Without civilization, human nature can turn violent",
+            "Children are incapable of learning",
+            "Nature is the true enemy",
+            "Authority is unnecessary"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the island setting contribute to the novel’s message?",
+          "choices": [
+            "The setting is unimportant",
+            "Isolation removes external rules, revealing true human behavior",
+            "It makes survival easy",
+            "The island provides comfort"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Golding contrast Ralph and Jack as leaders?",
+          "choices": [
+            "To show competing ideas of order versus power",
+            "To represent age differences",
+            "To confuse readers",
+            "To create humor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of Piggy’s glasses?",
+          "choices": [
+            "They represent knowledge and the power of science",
+            "They are just a prop",
+            "They symbolize wealth",
+            "They are a weapon"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the boys’ fear of the beast change their behavior?",
+          "choices": [
+            "It makes them more cooperative",
+            "It helps them survive",
+            "It leads them to abandon reason and follow violence",
+            "It disappears quickly"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Simon’s conversation with the Lord of the Flies important?",
+          "choices": [
+            "It explains island geography",
+            "It predicts rescue",
+            "It reveals the beast as an inner human evil",
+            "It encourages hunting"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Roger’s behavior evolve?",
+          "choices": [
+            "He becomes kinder",
+            "He leaves the island",
+            "He supports Piggy",
+            "He becomes increasingly cruel without remorse"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What role does chanting play in group behavior?",
+          "choices": [
+            "It calms the boys",
+            "It encourages loss of individuality and mob mentality",
+            "It teaches communication",
+            "It keeps order"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ralph’s memory of home important?",
+          "choices": [
+            "It reminds him of lost innocence and order",
+            "It makes him weaker",
+            "It distracts him",
+            "It helps him hunt"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Golding use fire as a double symbol?",
+          "choices": [
+            "It only represents warmth",
+            "It represents both hope and destruction",
+            "It represents Jack’s mask",
+            "It symbolizes fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Piggy marginalized despite his intelligence?",
+          "choices": [
+            "He is too young",
+            "He refuses to speak",
+            "He supports Jack",
+            "He lacks physical power and social status"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the boys’ treatment of Piggy reveal?",
+          "choices": [
+            "Fear of authority",
+            "Respect for logic",
+            "Cruelty toward the vulnerable",
+            "Commitment to fairness"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the naval officer’s reaction emphasize irony?",
+          "choices": [
+            "He joins the boys",
+            "He immediately understands everything",
+            "He fails to recognize the boys’ moral collapse",
+            "He punishes Jack"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the hunt for Ralph represent total chaos?",
+          "choices": [
+            "It restores order",
+            "It is a game",
+            "It ensures rescue",
+            "The group abandons all rules to destroy one of their own"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the significance of the island fire at the end?",
+          "choices": [
+            "It signals peace",
+            "It ironically leads to rescue through destruction",
+            "It proves Jack’s leadership",
+            "It ends hope"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel redefine the idea of ‘evil’?",
+          "choices": [
+            "It defines evil as supernatural",
+            "It suggests evil exists within ordinary people",
+            "It blames nature alone",
+            "It denies the existence of evil"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Golding choose children as the main characters?",
+          "choices": [
+            "To simplify survival skills",
+            "To show that the potential for evil exists in everyone",
+            "To criticize education",
+            "To make the story humorous"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Golding’s purpose in creating the character of Simon?",
+          "choices": [
+            "To provide comic relief",
+            "To lead the hunters",
+            "To symbolize intelligence only",
+            "To represent moral insight and natural goodness"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the novel avoid a clear villain?",
+          "choices": [
+            "To confuse readers",
+            "To make Jack sympathetic",
+            "To suggest that evil comes from within rather than one person",
+            "To hide the theme"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What message does Golding send about civilization?",
+          "choices": [
+            "It is naturally stable",
+            "It requires rules and restraint to survive",
+            "It is unnecessary",
+            "It is always corrupt"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include the Lord of the Flies as a symbol?",
+          "choices": [
+            "To introduce mythology",
+            "To explain island history",
+            "To scare readers only",
+            "To personify inner human savagery"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the purpose of the boys’ face paint?",
+          "choices": [
+            "To mark leaders",
+            "To protect from sunburn",
+            "To celebrate culture",
+            "To free them from shame and identity"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Golding end the novel with adult rescue?",
+          "choices": [
+            "To provide a happy ending",
+            "To erase the story",
+            "To punish the boys",
+            "To contrast adult society with the boys’ chaos"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the novel suggest about authority?",
+          "choices": [
+            "Authority without morality becomes destructive",
+            "Authority is irrelevant",
+            "Authority guarantees safety",
+            "Authority always fails"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the ending emotionally unsettling?",
+          "choices": [
+            "It forces readers to confront human cruelty",
+            "It resolves all fear",
+            "It celebrates victory",
+            "It explains every mystery"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Piggy serve in the narrative?",
+          "choices": [
+            "To provide strength",
+            "To represent reason ignored by society",
+            "To act as a villain",
+            "To slow the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Golding emphasize group behavior?",
+          "choices": [
+            "To show how individuals lose morality in mobs",
+            "To encourage sports",
+            "To teach teamwork",
+            "To glorify unity"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the novel imply about war and society?",
+          "choices": [
+            "The violence of adults mirrors the boys’ behavior",
+            "War is heroic",
+            "Children are different from adults",
+            "Society prevents conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is fear central to Golding’s message?",
+          "choices": [
+            "Fear ensures safety",
+            "Fear strengthens morality",
+            "Fear is harmless",
+            "Fear drives people to abandon reason"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is Golding’s critique of human nature?",
+          "choices": [
+            "Humans improve automatically",
+            "Humans are controlled by nature",
+            "Humans are naturally perfect",
+            "Humans are capable of great cruelty without restraint"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Overall, what is Golding’s main purpose in Lord of the Flies?",
+          "choices": [
+            "To describe island life",
+            "To explore the darkness within human nature",
+            "To entertain without message",
+            "To teach survival skills"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

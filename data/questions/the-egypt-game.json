@@ -1,0 +1,630 @@
+{
+  "title": "The Egypt Game",
+  "author": "Zilpha Keatley Snyder",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who are the first two girls to start the Egypt Game?",
+          "choices": [
+            "Elizabeth and April",
+            "April and Melanie",
+            "Caroline and Dorothea",
+            "Toby and Ken"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does the Egypt Game primarily take place?",
+          "choices": [
+            "A school playground",
+            "The Professor’s abandoned storage yard",
+            "A museum basement",
+            "The girls’ backyard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is April living with Caroline?",
+          "choices": [
+            "Her mother travels for work and sends her to live with her grandmother",
+            "Her mother passed away",
+            "She is attending a special school",
+            "She moved for health reasons"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What object inspires the girls to create the Egypt Game?",
+          "choices": [
+            "A book on kings",
+            "A collection of Egyptian artifacts in a bookstore window",
+            "A school assignment",
+            "A Halloween costume"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who becomes the third member of the Egypt Game?",
+          "choices": [
+            "Ken",
+            "Elizabeth",
+            "Toby",
+            "Marshall"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Melanie’s younger brother?",
+          "choices": [
+            "Marshall",
+            "Henry",
+            "Ken",
+            "Toby"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What doll does Marshall carry everywhere?",
+          "choices": [
+            "Queenie",
+            "Security",
+            "Sir Patrick",
+            "October"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens at the old storage yard that frightens the kids early in the book?",
+          "choices": [
+            "A scream is heard",
+            "A shadowy figure appears",
+            "A crime occurs nearby",
+            "Statues fall over"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What title does April take in the Egypt Game?",
+          "choices": [
+            "High Priestess",
+            "Queen Nefertari",
+            "Scribe of Egypt",
+            "Oracle of Amun"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who becomes the oracle during the later part of the game?",
+          "choices": [
+            "Toby",
+            "Marshall",
+            "April",
+            "The stuffed owl"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What holiday do the children celebrate in their Egypt Game?",
+          "choices": [
+            "Thanksgiving",
+            "Hallloween",
+            "Christmas",
+            "Valentine’s Day"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who first suggests that the Egypt Game should include rituals and ceremonies?",
+          "choices": [
+            "Ken",
+            "April",
+            "Caroline",
+            "Toby"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the group call their sacred Egyptian temple area?",
+          "choices": [
+            "Hall of Kings",
+            "Temple of the Crocodile",
+            "The Land of Egypt",
+            "The Secret Place"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the owner of the antique store attached to the yard?",
+          "choices": [
+            "Mr. Larabee",
+            "Professor Pharaoh",
+            "The Professor",
+            "Mr. Allen"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What event leads adults to forbid children from playing outside alone?",
+          "choices": [
+            "A burglary",
+            "A local child is attacked",
+            "A storm",
+            "A school lockdown"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why do April and Melanie bond quickly despite being very different?",
+          "choices": [
+            "They both dislike school",
+            "They both love imaginative play and find comfort in creating stories",
+            "They want to avoid chores",
+            "Their parents force them to get along"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does April initially act superior to others?",
+          "choices": [
+            "She wants attention",
+            "She is imitating her mother’s glamorous world and hiding insecurity",
+            "She dislikes Melanie",
+            "She dislikes living in a quiet town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Marshall’s attachment to Security represent?",
+          "choices": [
+            "He loves toys",
+            "He fears the Professor",
+            "He needs a source of stability in a world he finds unpredictable",
+            "He wants to impress April"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme appears when the kids secretly return to Egypt despite danger?",
+          "choices": [
+            "Rebellion",
+            "Courage mixed with recklessness and the pull of imaginative escape",
+            "Disrespect for adults",
+            "Competition"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do Elizabeth’s gentle traits help her fit naturally into the Egypt Game?",
+          "choices": [
+            "She is good at math",
+            "Her innocence and kindness balance the group’s stronger personalities",
+            "She can run fast",
+            "She has the best costume"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Toby’s growing interest in the Egypt Game show?",
+          "choices": [
+            "He wants to leave school",
+            "He is looking for ways to tease April",
+            "He discovers imagination and friendship beyond popularity",
+            "He wants to impress teachers"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the group begin consulting an “oracle”?",
+          "choices": [
+            "Toby forces them",
+            "They want to make the game more exciting and meaningful as they face real-life uncertainty",
+            "Melanie demands it",
+            "School requires it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the community’s suspicion toward the Professor illustrate a theme?",
+          "choices": [
+            "Adults always know best",
+            "Fear of the unfamiliar can distort judgment and isolate innocent people",
+            "Kids should avoid stores",
+            "The Professor was known to be dangerous"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by the children’s secrecy?",
+          "choices": [
+            "Secrets are always bad",
+            "Children create private worlds to process emotions and develop independence",
+            "They plan to break the law",
+            "They dislike parents"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does April struggle most with the new rules after the neighborhood attack?",
+          "choices": [
+            "She hates rules",
+            "She feels control of her world is slipping and Egypt was her escape",
+            "She wants to disobey Caroline",
+            "She wants to lead the group"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the group accept Ken and Toby eventually?",
+          "choices": [
+            "They need workers",
+            "They realize imagination can be strengthened by new perspectives",
+            "They feel pressured",
+            "They want snacks"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Melanie worried about April at school?",
+          "choices": [
+            "April might run away",
+            "April hides her loneliness behind a tough persona that isolates her",
+            "April studies too much",
+            "April skips lunch"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Elizabeth’s reaction to playing Egyptian queen suggest?",
+          "choices": [
+            "She is power-hungry",
+            "She enjoys belonging and imaginative identity-building",
+            "She dislikes authority",
+            "She wants to be a writer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does April’s changing attitude toward the Professor show growth?",
+          "choices": [
+            "She wants money",
+            "She learns to see beyond rumors and judge based on truth and empathy",
+            "She wants him arrested",
+            "She wants his store"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is reflected in the group’s cooperation to build rituals?",
+          "choices": [
+            "Work is fun",
+            "Shared creativity strengthens friendships and teaches compromise",
+            "Adults should plan games",
+            "Only leaders matter"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the Egypt Game help April cope with her mother’s abandonment?",
+          "choices": [
+            "It keeps her busy",
+            "It allows her to channel hurt into creativity, forming connections that soften her emotional walls",
+            "It helps her avoid school",
+            "It gives her acting practice"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Melanie important to April’s emotional development?",
+          "choices": [
+            "She imitates April",
+            "She provides warmth and steady friendship that offsets April’s defensiveness",
+            "She gives April homework help",
+            "She shares her room"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel contrast imagination with reality?",
+          "choices": [
+            "Reality always wins",
+            "Imagination allows growth, empathy, and healing, while reality challenges safety and trust",
+            "Imagination is childish",
+            "Reality is boring"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the yard an ideal setting symbolically?",
+          "choices": [
+            "It has statues",
+            "It represents hidden potential and the beauty created in overlooked spaces",
+            "It is large",
+            "It is near a store"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Toby’s leadership during the oracle phase deepen the plot?",
+          "choices": [
+            "He wants power",
+            "He adds tension and highlights responsibility in shaping belief",
+            "He wants to quit school",
+            "He wants to prank the Professor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning lies in the children’s elaborate rituals?",
+          "choices": [
+            "They want fame",
+            "They use ritual to create order and meaning in uncertain times",
+            "They want adults to notice them",
+            "They like costumes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the attack on a child affect the emotional stakes of the story?",
+          "choices": [
+            "It ruins the game",
+            "It reminds readers that imagination exists alongside real danger, forcing characters to confront fear and trust",
+            "It closes the yard forever",
+            "It removes the Professor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the Professor’s eventual kindness significant?",
+          "choices": [
+            "He wants to sell Egypt items",
+            "It reveals misjudgment by the community and the importance of understanding before judging",
+            "He wants to join the game",
+            "He wants to move"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does April’s rescue by the Professor function symbolically?",
+          "choices": [
+            "He becomes a hero",
+            "It represents bridging misunderstanding, compassion overturning suspicion",
+            "It forces him to move away",
+            "It ends the story abruptly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Security’s disappearance meaningful for Marshall?",
+          "choices": [
+            "He is careless",
+            "Losing his comfort object forces him to grow and trust others",
+            "He wants a new toy",
+            "He blames April"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper message is communicated by the children rebuilding Egypt after danger passes?",
+          "choices": [
+            "Kids disobey adults",
+            "True imagination survives fear and adapts to new boundaries",
+            "The Professor pays them",
+            "Egypt grows larger"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Melanie’s “person-typing” skill shape the narrative?",
+          "choices": [
+            "She pretends to be psychic",
+            "Her empathy and awareness help balance April’s impulsiveness and guide group decisions",
+            "She wants attention",
+            "She copies people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ken’s growing enthusiasm important?",
+          "choices": [
+            "He wants leadership",
+            "It shows imagination can break social expectations and expand identity",
+            "He wants to date April",
+            "He gets extra credit"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the oracle failing to give real answers reflect the book’s themes?",
+          "choices": [
+            "Magic is real",
+            "Kids are foolish",
+            "Meaning comes from human connection, not supernatural guidance",
+            "Adults should decide games"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why are costumes and roles essential to the children’s emotional expression?",
+          "choices": [
+            "They want to be actors",
+            "They allow safe exploration of identity, bravery, and authority",
+            "They want attention from the Professor",
+            "They follow Halloween tradition"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why does Snyder center the story on imagination?",
+          "choices": [
+            "To avoid writing dialogue",
+            "To show imagination as a tool for healing, bonding, and self-discovery",
+            "To lengthen chapters",
+            "To teach history"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include a mysterious and slightly eerie setting?",
+          "choices": [
+            "For horror genre rules",
+            "To heighten suspense and mirror the children’s emotional uncertainty",
+            "To make it unrealistic",
+            "To confuse readers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the community’s suspicion of the Professor serve?",
+          "choices": [
+            "Comic relief",
+            "To reveal dangers of prejudice and fear-based assumptions",
+            "To introduce a villain subplot",
+            "To set up a sequel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why contrast April’s glamorous self-image with her real-life fears?",
+          "choices": [
+            "For humor only",
+            "To explore identity, insecurity, and resilience under pressure",
+            "To criticize fashion",
+            "To show she dislikes Avonlea"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why show the group increasingly complicating their rituals?",
+          "choices": [
+            "Kids need something to do",
+            "To demonstrate how imagination evolves and how meaning is constructed through shared play",
+            "To impress the Professor",
+            "To prepare for a contest"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Snyder use multiple character perspectives indirectly?",
+          "choices": [
+            "To stretch chapters",
+            "To show how different personalities interpret events differently, enriching theme and tension",
+            "She could not pick a main character",
+            "It was an accident"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why portray April’s transformation gradually rather than suddenly?",
+          "choices": [
+            "To frustrate readers",
+            "To depict authentic emotional growth shaped by relationships and vulnerability",
+            "Because she forgot earlier chapters",
+            "To stall the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include danger in an otherwise imaginative children’s game?",
+          "choices": [
+            "To shift genres",
+            "To show how imagination coexists with real-world fears and decisions require responsibility",
+            "To scare readers",
+            "To remove characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why give Marshall such an important symbolic role?",
+          "choices": [
+            "He is the youngest",
+            "His innocence and clarity reveal truths adults overlook, highlighting honesty and courage",
+            "He needs screen time",
+            "He represents fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end with the Professor revealing he watched the Egypt Game supportively?",
+          "choices": [
+            "For plot twist",
+            "To dismantle prejudice, show mutual trust, and resolve misunderstanding with warmth",
+            "To hint he is a magician",
+            "To upset April"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the oracle arc serve in the story?",
+          "choices": [
+            "Comedy only",
+            "To explore belief, uncertainty, and the consequences of creating systems of meaning",
+            "To distract from plot",
+            "To fulfill a prophecy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why emphasize friendship across different personalities?",
+          "choices": [
+            "To fill pages",
+            "To demonstrate how diversity enriches group creativity and empathy",
+            "To limit conflict",
+            "To make characters identical"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why introduce adult misunderstanding throughout the novel?",
+          "choices": [
+            "Adults need more lines",
+            "To reflect generational gaps and highlight children’s agency and insight",
+            "To create villains",
+            "To support humor"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why focus heavily on rituals and names?",
+          "choices": [
+            "Kids like memorization",
+            "To highlight how identity is shaped by chosen symbols and language",
+            "To parody religion",
+            "To make chapters longer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end on a hopeful, reflective note?",
+          "choices": [
+            "For sequel potential",
+            "To show growth, community healing, and the lasting value of imagination",
+            "To avoid action scenes",
+            "Because the author ran out of ideas"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

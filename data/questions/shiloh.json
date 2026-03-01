@@ -1,0 +1,430 @@
+{
+  "title": "Shiloh",
+  "author": "Phyllis Reynolds Naylor",
+  "grade": "4th-5th Grade",
+  "lexile": "890L",
+  "arLevel": "4.4",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character and narrator of the story?",
+          "choices": [
+            "Marty Preston",
+            "David Howard",
+            "Judd Travers",
+            "Ray Preston"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What kind of animal is Shiloh?",
+          "choices": [
+            "A beagle dog",
+            "A golden retriever",
+            "A hound mix",
+            "A shepherd puppy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Marty first meet Shiloh?",
+          "choices": [
+            "He finds him wandering near the river",
+            "He sees him at the grocery store",
+            "He meets him at Judd Travers’s house",
+            "He rescues him from the road"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Shiloh’s original owner?",
+          "choices": [
+            "Marty Preston",
+            "David Howard",
+            "Judd Travers",
+            "Doc Murphy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Marty not want Shiloh to return to his owner?",
+          "choices": [
+            "He thinks Judd Travers mistreats and abuses his dogs",
+            "He wants a hunting dog",
+            "He wants to win a contest",
+            "He thinks Shiloh is too old"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What promise does Marty make to Shiloh?",
+          "choices": [
+            "That he will always feed him",
+            "That he will keep him safe no matter what",
+            "That he will return him to Judd",
+            "That he will train him to hunt"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does Marty secretly keep Shiloh to hide him from his family?",
+          "choices": [
+            "In his bedroom closet",
+            "In a pen he builds in the woods",
+            "In the barn",
+            "At David Howard’s house"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Shiloh that forces Marty to tell his parents about him?",
+          "choices": [
+            "He runs away",
+            "He is attacked by another dog and badly hurt",
+            "He breaks his leg",
+            "He becomes sick with fever"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who helps treat Shiloh’s injuries after the attack?",
+          "choices": [
+            "Doc Murphy",
+            "Mrs. Howard",
+            "Judd Travers",
+            "Marty’s mother"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What deal does Marty strike with Judd Travers to keep Shiloh?",
+          "choices": [
+            "He will buy him for $50",
+            "He will work for Judd for 20 hours",
+            "He will trade another dog for Shiloh",
+            "He will keep him secretly without Judd knowing"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is shown by Marty’s determination to protect Shiloh?",
+          "choices": [
+            "That loyalty and compassion can inspire courage to do what is right",
+            "That winning is the most important thing",
+            "That friendship is temporary",
+            "That animals cannot be trusted"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Marty feel guilty about keeping Shiloh a secret?",
+          "choices": [
+            "He knows lying goes against his values and his parents’ rules",
+            "He is afraid of being punished by the law",
+            "He thinks Shiloh will leave him",
+            "He does not want Judd to find out"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Judd’s treatment of his dogs suggest about his character?",
+          "choices": [
+            "That he lacks empathy and sees animals only as property",
+            "That he loves them deeply",
+            "That he is confused",
+            "That he does not care for hunting"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Marty’s secrecy about Shiloh important to the story’s conflict?",
+          "choices": [
+            "It creates tension between Marty’s conscience and his actions",
+            "It causes his parents to move away",
+            "It makes Judd give away all his dogs",
+            "It ends the story quickly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is reinforced when Marty works for Judd to earn Shiloh?",
+          "choices": [
+            "That fairness and responsibility can resolve conflict even in hard circumstances",
+            "That hard work is always pointless",
+            "That money solves every problem",
+            "That honesty is never rewarded"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Marty’s father finally agree that he can keep Shiloh?",
+          "choices": [
+            "He realizes Marty’s love and responsibility toward the dog are genuine",
+            "He wants Judd to stop hunting",
+            "He dislikes dogs",
+            "He thinks Shiloh is too sick to survive"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the community’s reaction to Judd Travers reveal?",
+          "choices": [
+            "That people know he is harsh and unkind but feel powerless to stop him",
+            "That everyone respects him deeply",
+            "That he is a kind neighbor",
+            "That no one cares about dogs"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message can be inferred from Shiloh’s loyalty to Marty?",
+          "choices": [
+            "That love and trust can grow through kindness and care",
+            "That dogs only follow orders",
+            "That animals are unpredictable",
+            "That loyalty does not matter"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Marty learn about honesty through his experiences?",
+          "choices": [
+            "That telling the truth is difficult but necessary to make things right",
+            "That lying is always easier",
+            "That secrets never hurt anyone",
+            "That honesty is not important"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is shown when Marty risks his safety to protect Shiloh?",
+          "choices": [
+            "That true compassion sometimes requires sacrifice",
+            "That rules should always be broken",
+            "That children cannot make good decisions",
+            "That animals are too much trouble"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does the author include the scene where Marty builds a pen for Shiloh in secret?",
+          "choices": [
+            "To highlight Marty’s creativity and determination to protect the dog",
+            "To slow down the story",
+            "To show that Marty dislikes chores",
+            "To prove Judd was right"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Marty’s relationship with his parents change because of Shiloh?",
+          "choices": [
+            "It becomes strained until he confesses, then stronger through honesty",
+            "It ends completely",
+            "It stays exactly the same",
+            "They decide to move away"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Judd’s agreement with Marty important to the resolution?",
+          "choices": [
+            "It shows that even someone cruel can be held accountable through fairness",
+            "It makes Judd kinder forever",
+            "It removes all conflict instantly",
+            "It shows Judd is the hero"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does the setting of rural West Virginia play in the story?",
+          "choices": [
+            "It creates isolation and highlights the closeness of community values",
+            "It is unimportant",
+            "It makes the story confusing",
+            "It shows why Marty likes baseball"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the attack on Shiloh advance the story’s message?",
+          "choices": [
+            "It forces truth to come out and shows that compassion must outweigh secrecy",
+            "It makes Marty abandon Shiloh",
+            "It makes Judd sell all his dogs",
+            "It ends the story"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Marty’s work for Judd portrayed as difficult and exhausting?",
+          "choices": [
+            "To show the cost of responsibility and how much Marty values Shiloh",
+            "To show that Judd is generous",
+            "To delay the ending",
+            "To highlight that chores are easy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What deeper truth does the book suggest about justice?",
+          "choices": [
+            "That justice is not always perfect but can be achieved through persistence and fairness",
+            "That justice always comes quickly",
+            "That justice does not matter",
+            "That justice means revenge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Shiloh function as more than just a dog in the story?",
+          "choices": [
+            "He becomes a symbol of kindness, responsibility, and the courage to do what’s right",
+            "He is only for comic relief",
+            "He is a hunting tool",
+            "He is a distraction"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Marty struggle with whether to tell the truth about Shiloh?",
+          "choices": [
+            "Because he must choose between protecting a friend and obeying rules",
+            "Because he dislikes his parents",
+            "Because he is confused",
+            "Because he does not care"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the ending reveal about Marty’s growth?",
+          "choices": [
+            "That he matures by facing consequences and earning Shiloh through honesty and sacrifice",
+            "That he stays the same",
+            "That he regrets everything",
+            "That he avoids responsibility"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Phyllis Reynolds Naylor write this story from Marty’s perspective?",
+          "choices": [
+            "To show how a child grapples with moral choices and compassion",
+            "To confuse the reader",
+            "To avoid describing Judd",
+            "To make the book longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Shiloh’s character serve in the story?",
+          "choices": [
+            "To act as a symbol of loyalty, love, and moral responsibility",
+            "To distract from the plot",
+            "To make the book sad",
+            "To represent money"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author show Marty struggling with guilt?",
+          "choices": [
+            "To highlight the difficulty of moral choices and the importance of honesty",
+            "To prove he dislikes dogs",
+            "To make the story longer",
+            "To confuse the reader"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author use Judd Travers’s character to support the story’s themes?",
+          "choices": [
+            "By showing how cruelty contrasts with Marty’s compassion, emphasizing kindness and justice",
+            "By making him the hero",
+            "By ignoring him",
+            "By showing he secretly loves dogs"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the story teach about doing what is right?",
+          "choices": [
+            "That doing what is right is not always easy, but it is necessary for true growth",
+            "That rules should always be broken",
+            "That lying always works out",
+            "That fairness does not matter"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the rural setting important to the author’s purpose?",
+          "choices": [
+            "It reflects the close relationship between people, animals, and the land",
+            "It is irrelevant",
+            "It makes the story less believable",
+            "It hides the conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the author send by making Marty earn Shiloh through work?",
+          "choices": [
+            "That responsibility and effort are required to achieve what matters most",
+            "That luck solves problems",
+            "That parents should buy everything",
+            "That dogs are too expensive"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author end the story with Marty keeping Shiloh?",
+          "choices": [
+            "To give resolution that compassion and justice can prevail despite hardship",
+            "To confuse the reader",
+            "To avoid conflict",
+            "To punish Judd"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s style of simple yet emotional writing support the story?",
+          "choices": [
+            "It makes the themes clear and accessible while still deeply moving",
+            "It confuses young readers",
+            "It avoids emotion",
+            "It makes the book too short"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the overall purpose of the novel?",
+          "choices": [
+            "To explore themes of compassion, justice, and responsibility through a boy’s relationship with a dog",
+            "To advertise pet ownership",
+            "To show how to train a hunting dog",
+            "To confuse readers"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

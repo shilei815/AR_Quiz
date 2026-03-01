@@ -1,0 +1,630 @@
+{
+  "title": "Fahrenheit 451",
+  "author": "Ray Bradbury",
+  "grade": "6th-7th Grade",
+  "lexile": "890L",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Guy Montag’s job at the beginning of the novel?",
+          "choices": [
+            "He is a librarian who hides books",
+            "He is a school teacher",
+            "He is a newspaper reporter",
+            "He is a fireman whose duty is to burn books"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the number 451 refer to in the title?",
+          "choices": [
+            "The temperature at which paper is said to catch fire and burn",
+            "The number of books Montag has hidden",
+            "The street number of Montag’s house",
+            "The year the government was formed"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is the teenage neighbor who starts talking with Montag and changes his thinking?",
+          "choices": [
+            "Mildred Montag",
+            "Faber",
+            "Mrs. Phelps",
+            "Clarisse McClellan"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the name of Montag’s wife?",
+          "choices": [
+            "Evelyn",
+            "Mildred",
+            "Clarisse",
+            "Lucille"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Mildred often spend her time doing?",
+          "choices": [
+            "Traveling to visit relatives",
+            "Watching the interactive wall screens and listening to earbuds",
+            "Reading poetry and writing letters",
+            "Gardening and sewing quilts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What mechanical creature is used by authorities to track and punish people?",
+          "choices": [
+            "The Steel Falcon",
+            "The Iron Spider",
+            "The Mechanical Hound",
+            "The Electric Wolf"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What item does Montag take from a burning house early in the story?",
+          "choices": [
+            "A radio",
+            "A book",
+            "A necklace",
+            "A photograph"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which woman chooses to die with her books rather than leave her home?",
+          "choices": [
+            "A school principal",
+            "An older woman whose house is burned while she stays inside",
+            "Mildred’s friend Mrs. Bowles",
+            "Clarisse’s mother"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Montag’s fire captain who defends book burning and lectures Montag?",
+          "choices": [
+            "Captain Granger",
+            "Captain Faber",
+            "Captain Beatty",
+            "Captain Stoneman"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Montag hide in the ventilator grille at his house?",
+          "choices": [
+            "A jar of matches",
+            "A small collection of stolen books",
+            "His fireman uniform",
+            "A bottle of sleeping pills"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the retired English professor Montag seeks for help understanding books?",
+          "choices": [
+            "Clarisse’s uncle",
+            "Faber",
+            "Stoneman",
+            "Granger"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What device does Faber give Montag so they can communicate secretly?",
+          "choices": [
+            "A wristwatch that projects text",
+            "A small two-way ear receiver",
+            "A hidden camera pen",
+            "A coded notebook"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Montag read aloud to Mildred’s friends that upsets them?",
+          "choices": [
+            "A news report",
+            "A poem",
+            "A prayer from a church service",
+            "A history textbook"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Montag’s house near the end of the story?",
+          "choices": [
+            "It is seized and turned into a library",
+            "It is burned down by the firemen under Beatty’s orders",
+            "It is sold and emptied quietly",
+            "It is flooded by a broken pipe"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does Montag go after escaping the city?",
+          "choices": [
+            "To join a group of outcasts who memorize books",
+            "To a military base for protection",
+            "To a hidden underground library",
+            "To Clarisse’s family home in the suburbs"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the society’s book burning mainly represent?",
+          "choices": [
+            "The suppression of ideas and the fear of independent thinking",
+            "A practical way to prevent house fires",
+            "A method of recycling paper",
+            "A celebration of national history"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Clarisse stand out in Montag’s world?",
+          "choices": [
+            "She is a leader of the firemen",
+            "She is a famous actress on the wall screens",
+            "She refuses to ever speak to adults",
+            "She is curious, thoughtful, and values real conversation instead of constant entertainment"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is emphasized by Mildred’s obsession with the ‘family’ on the wall screens?",
+          "choices": [
+            "The benefits of modern education",
+            "Escapism and emotional emptiness created by shallow entertainment",
+            "The power of friendship circles",
+            "The importance of strong family bonds"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Montag begin to question his work after meeting Clarisse and witnessing the woman’s death?",
+          "choices": [
+            "He is angry that Beatty criticizes him",
+            "He decides fire is too dangerous a tool",
+            "He realizes books might contain meaning worth dying for, and he feels guilt and doubt",
+            "He wants a promotion within the fire department"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the Mechanical Hound symbolize in the novel?",
+          "choices": [
+            "Montag’s private conscience",
+            "A cold, unquestioning tool of government control and surveillance",
+            "Nature fighting back against technology",
+            "A loyal pet that protects innocent people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What central idea is developed through Faber’s explanation of what books provide?",
+          "choices": [
+            "Books are dangerous because they cause sickness",
+            "Books offer depth, nuance, and time to think—things the society tries to remove",
+            "Books matter only to older people",
+            "Books are valuable mainly because they are rare antiques"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Captain Beatty quote literature even while he burns books?",
+          "choices": [
+            "He secretly plans to open a library",
+            "He cannot read, so he repeats random phrases",
+            "He wants Montag to become a poet",
+            "He uses knowledge as a weapon to confuse and control, showing hypocrisy and manipulation"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the phrase “We need not to be let alone” reveal about many citizens’ attitudes?",
+          "choices": [
+            "They want to become scholars",
+            "They demand more schools and homework",
+            "They value silence above all else",
+            "They fear quiet thinking and prefer constant noise to avoid facing uncomfortable truths"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Montag’s act of reading a poem to Mildred’s friends a turning point?",
+          "choices": [
+            "It exposes the emptiness and defensiveness beneath their cheerful talk and shows how fragile their comfort is",
+            "It proves poetry is illegal even to firemen",
+            "It convinces them to start a book club immediately",
+            "It makes Montag decide to return to burning books"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is reinforced by Clarisse’s disappearance from the story?",
+          "choices": [
+            "A society that fears difference often erases or destroys those who think independently",
+            "People who are curious always become leaders",
+            "Families are powerless to protect anyone",
+            "Teenagers are always unsafe to trust"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the river journey after Montag escapes most strongly suggest?",
+          "choices": [
+            "A shortcut that returns him to the firehouse",
+            "A punishment designed by Beatty",
+            "A cleansing break from the city’s control and a chance to rebuild identity",
+            "A symbol that nature is the enemy"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Bradbury portray technology in the novel?",
+          "choices": [
+            "As potentially dehumanizing when used to distract, control, and replace relationships",
+            "As always evil regardless of purpose",
+            "As a solution that fixes every social problem",
+            "As harmless entertainment with no consequences"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is one key reason the society in Fahrenheit 451 rejects complex books?",
+          "choices": [
+            "The law requires every citizen to memorize poems",
+            "There are no writers left in the world",
+            "People choose comfort and speed over difficulty, and leaders exploit that preference",
+            "Books are too expensive to print"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Montag’s transformation suggest about personal change?",
+          "choices": [
+            "Change can begin with questions and empathy, but it requires courage to act",
+            "Only leaders are capable of change",
+            "People never truly change their beliefs",
+            "Change happens instantly without struggle"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which statement best captures a central theme of the novel?",
+          "choices": [
+            "Books are valuable only as historical objects",
+            "Happiness is guaranteed when rules are strict",
+            "Censorship and mindless distraction can destroy freedom, but ideas can survive through human memory and courage",
+            "War is the only cause of social problems"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the opening description of Montag enjoying burning books affect the reader’s understanding of his later change?",
+          "choices": [
+            "It suggests he will never question anything",
+            "It shows how deeply he has accepted the system, making his awakening more dramatic and conflicted",
+            "It shows he has always been a secret reader",
+            "It proves he is pretending from the start"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Bradbury include the scene of Mildred’s overdose and the indifferent repair workers?",
+          "choices": [
+            "To explain how hospitals work in detail",
+            "To introduce the leaders of the rebellion",
+            "To prove Mildred is the smartest character",
+            "To show how common despair is and how emotionally numb society has become"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the effect of Beatty’s long speech about why books were banned?",
+          "choices": [
+            "It confirms the government never cared about entertainment",
+            "It provides a rational-sounding justification that reveals how censorship can be sold as ‘happiness’",
+            "It shows Beatty is ignorant and cannot argue",
+            "It proves books were banned only because of fire"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the parlor room (the wall screens) function as a setting symbol?",
+          "choices": [
+            "It serves as a public courtroom for trials",
+            "It represents an artificial world that replaces real relationships and critical thought",
+            "It is a library-like space for discussion",
+            "It is a place where people study quietly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Faber hesitate to help Montag at first?",
+          "choices": [
+            "He is afraid and ashamed of his own passivity, showing how fear keeps people complicit",
+            "He hates books and wants them destroyed",
+            "He is planning to betray Montag immediately",
+            "He does not believe Montag is serious about change"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Montag’s growing physical discomfort (sickness, trembling) suggest about his conflict?",
+          "choices": [
+            "He is allergic to paper",
+            "His body reflects his moral stress as he breaks from beliefs he once accepted",
+            "He has been poisoned by Clarisse",
+            "He is pretending to be ill to avoid work"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel use the chase sequence with the Hound on television to create irony?",
+          "choices": [
+            "It shows the city has no technology",
+            "The chase proves the Hound is harmless",
+            "The broadcast turns real danger into entertainment, showing how the public consumes violence mindlessly",
+            "It reveals the rebels are controlling the media"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Montag’s encounter with Granger and the book-people significant?",
+          "choices": [
+            "It proves books have vanished completely",
+            "It shows that the government is kind to rebels",
+            "It introduces an alternative community where knowledge is preserved through memory and shared purpose",
+            "It demonstrates that the war has already ended"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the significance of the phoenix reference in the novel?",
+          "choices": [
+            "It proves the story is about mythology only",
+            "It shows Montag wants to become a pilot",
+            "It symbolizes the Mechanical Hound",
+            "It suggests cycles of destruction and rebirth, and the hope that humans can learn from mistakes"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Bradbury build tension through the contrast between silence and noise?",
+          "choices": [
+            "Noise makes characters smarter and calmer",
+            "The novel avoids describing sound at all",
+            "Quiet moments allow thought and fear to surface, while constant noise is used to smother reflection",
+            "Silence is always portrayed as dangerous and evil"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Montag struggle to remember parts of the Bible on the train?",
+          "choices": [
+            "The noise and advertisements demonstrate how the society disrupts concentration and deep thought",
+            "Faber is erasing his memory remotely",
+            "Beatty has already burned the Bible",
+            "He never actually learned to read"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the burning of Montag’s own house accomplish structurally?",
+          "choices": [
+            "It returns him to being loyal to Beatty",
+            "It rescues Mildred from the wall screens",
+            "It severs his last tie to his former life and forces him fully into rebellion",
+            "It provides a comedic scene to lighten mood"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Bradbury portray war in the background of the story?",
+          "choices": [
+            "As a problem solved by banning books",
+            "As a heroic, celebrated mission that unites citizens",
+            "As a constant, ignored threat—showing a society distracted from real danger by entertainment",
+            "As something that never affects daily life"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the ending set after the city’s destruction?",
+          "choices": [
+            "It creates space for renewal and shows that rebuilding requires memory, reflection, and human connection",
+            "It suggests the novel has no resolution",
+            "It implies books were never important",
+            "It proves the firemen won completely"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the effect of having Montag repeatedly compare words and ideas to fire and light?",
+          "choices": [
+            "It suggests fire has no symbolism at all",
+            "It proves Montag wants to return to arson",
+            "It shows books are physically glowing",
+            "It reinforces the double nature of fire—destructive in the regime, but potentially illuminating in human understanding"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might Bradbury choose a dystopian future where firemen burn books?",
+          "choices": [
+            "To describe real fire department history",
+            "To warn readers about censorship and anti-intellectualism by exaggerating the consequences",
+            "To encourage people to stop reading for fun",
+            "To predict an exact future law"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is a likely purpose of making Clarisse a gentle, questioning character rather than a violent rebel?",
+          "choices": [
+            "To prove teenagers cannot handle conflict",
+            "To show that simple curiosity and human connection can be revolutionary",
+            "To make the story a romance",
+            "To distract from the main theme of censorship"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Bradbury include Beatty as an articulate defender of censorship?",
+          "choices": [
+            "To show how oppressive ideas can sound reasonable and how knowledge can be twisted to control others",
+            "To explain all literary history accurately",
+            "To create a purely comic villain",
+            "To prove leaders always hate books personally"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does the Mechanical Hound serve in the author’s design?",
+          "choices": [
+            "To represent friendship and loyalty",
+            "To embody fear, surveillance, and the threat of punishment that keeps society obedient",
+            "To add a cute pet to the story",
+            "To teach readers about robotics engineering"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Bradbury emphasize television and constant sound in the characters’ homes?",
+          "choices": [
+            "To show that technology is always beneficial",
+            "To explain how sound systems work",
+            "To argue that silence should be illegal",
+            "To critique media saturation that replaces thinking and real relationships"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the author’s purpose in showing Mildred and her friends react emotionally to a poem without understanding why?",
+          "choices": [
+            "To show that women are the main problem in society",
+            "To argue that only adults should read literature",
+            "To reveal how people starved of deep feeling can be shaken by real language and truth",
+            "To prove poetry causes physical illness"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might the book-people memorize texts instead of carrying physical books?",
+          "choices": [
+            "To show that ideas can survive even when materials are destroyed, and that community can preserve knowledge",
+            "To show they want to hide from each other",
+            "To prove books are impossible to print",
+            "To suggest memorization is easier than reading"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Bradbury accomplish by ending with hope rather than total despair?",
+          "choices": [
+            "He suggests renewal is possible if people choose reflection, learning, and connection",
+            "He implies the war will never end",
+            "He claims the society was correct all along",
+            "He removes the need for moral thinking"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Bradbury repeatedly connect reading with time and patience?",
+          "choices": [
+            "To argue that understanding requires slowing down and thinking deeply—habits the society tries to erase",
+            "To prove clocks control human behavior",
+            "To explain how libraries organize shelves",
+            "To show books should be skimmed quickly only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of the phoenix symbol?",
+          "choices": [
+            "To warn that humans repeat mistakes, but also to suggest they can rebuild wiser after destruction",
+            "To show Montag is a mythological hero",
+            "To predict a literal phoenix will appear",
+            "To imply fire is always good"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Bradbury include the slogan-like ads and fast entertainment on the train?",
+          "choices": [
+            "To show the train is unsafe to ride",
+            "To prove Montag dislikes travel",
+            "To advertise real products to readers",
+            "To demonstrate how distraction competes with thought and makes reflection difficult"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What purpose does Faber serve as a character?",
+          "choices": [
+            "He exists only to provide comic relief",
+            "He represents the government’s strongest soldier",
+            "He represents knowledge and conscience, and his fear shows how difficult it is to act against oppression",
+            "He is included to teach firefighting skills"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might Bradbury use vivid, poetic language in a story about banning books?",
+          "choices": [
+            "To make the plot slow and boring",
+            "To model the power of language itself and remind readers what is lost when literature disappears",
+            "To hide the themes from the audience",
+            "To confuse readers so they stop reading"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author likely suggesting by showing war ignored until it suddenly destroys the city?",
+          "choices": [
+            "Technology prevents all wars",
+            "War is caused only by reading books",
+            "Leaders always protect citizens successfully",
+            "A distracted society may fail to notice real dangers until it is too late"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Overall, what is Bradbury’s main purpose in Fahrenheit 451?",
+          "choices": [
+            "To teach the chemistry of combustion",
+            "To describe a perfect society with no conflict",
+            "To caution against censorship and complacency and to defend the necessity of ideas, reading, and critical thinking",
+            "To provide a simple adventure without deeper meaning"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

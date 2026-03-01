@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word to JSON Quiz Converter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .converter-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .input-section, .output-section {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid #e2e8f0;
+        }
+
+        .section-title {
+            font-size: 1.3em;
+            color: #4a5568;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .template-example {
+            background: #e6fffa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #38b2ac;
+        }
+
+        .template-example h3 {
+            color: #2c7a7b;
+            margin-bottom: 15px;
+        }
+
+        .template-content {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #b2f5ea;
+            white-space: pre-line;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            resize: vertical;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        textarea:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-secondary {
+            background: #f7fafc;
+            color: #4a5568;
+            border: 2px solid #e2e8f0;
+        }
+
+        .btn-secondary:hover {
+            background: #edf2f7;
+            border-color: #cbd5e0;
+        }
+
+        .btn-success {
+            background: #48bb78;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #38a169;
+            transform: translateY(-1px);
+        }
+
+        .status-message {
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: 500;
+        }
+
+        .status-success {
+            background: #f0fff4;
+            color: #38a169;
+            border: 1px solid #9ae6b4;
+        }
+
+        .status-error {
+            background: #fff5f5;
+            color: #e53e3e;
+            border: 1px solid #feb2b2;
+        }
+
+        .file-info {
+            background: #fffaf0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border-left: 4px solid #ed8936;
+        }
+
+        .file-info h4 {
+            color: #c05621;
+            margin-bottom: 10px;
+        }
+
+        .file-info ul {
+            color: #744210;
+            margin-left: 20px;
+        }
+
+        .batch-processor {
+            background: #f0f4ff;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+            border: 2px solid #c3dafe;
+        }
+
+        .batch-processor h3 {
+            color: #3c4fe0;
+            margin-bottom: 20px;
+        }
+
+        .drag-drop-area {
+            border: 3px dashed #c3dafe;
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+            background: white;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .drag-drop-area:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .drag-drop-area.dragover {
+            border-color: #667eea;
+            background: #e6f3ff;
+        }
+
+        @media (max-width: 768px) {
+            .converter-section {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .main-content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📄➡️📊 Word to JSON Converter</h1>
+            <p>Convert your Word document quiz content into JSON format for the BookQuizHub platform</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Template Example -->
+            <div class="template-example">
+                <h3>📋 Required Word Document Format</h3>
+                <div class="template-content">BOOK TITLE: The Night Diary
+AUTHOR: Veera Hiranandani
+ICON: 🌙
+GRADE: 5th Grade
+LEXILE: 700L
+AR_LEVEL: 4.8
+
+SECTION: Character Development
+Q: Who is the narrator of The Night Diary?
+A: Amil
+B: Papa
+C: Nisha
+D: Kazi
+CORRECT: C
+
+Q: What does Nisha use to communicate with her mother?
+A: Letters
+B: A diary
+C: Prayers
+D: Dreams
+CORRECT: B
+
+SECTION: Plot Analysis
+Q: What historical event happens during the story?
+A: World War II
+B: Partition of India and Pakistan
+C: The Great Depression
+D: Indian Independence Movement
+CORRECT: B</div>
+            </div>
+
+            <!-- Converter Section -->
+            <div class="converter-section">
+                <div class="input-section">
+                    <h2 class="section-title">📝 Input: Paste Word Content</h2>
+                    <textarea id="wordInput" placeholder="Paste your Word document content here following the exact format shown above...
+
+BOOK TITLE: Your Book Title
+AUTHOR: Author Name
+ICON: 📚
+GRADE: 4th Grade
+LEXILE: 750L
+AR_LEVEL: 4.5
+
+SECTION: Section Name
+Q: Your question here?
+A: Option A
+B: Option B
+C: Option C
+D: Option D
+CORRECT: A
+
+(Continue with more questions...)"></textarea>
+                    
+                    <div class="button-group">
+                        <button class="btn btn-primary" onclick="convertToJSON()">🔄 Convert to JSON</button>
+                        <button class="btn btn-secondary" onclick="clearInput()">🗑️ Clear Input</button>
+                        <button class="btn btn-secondary" onclick="loadSample()">📖 Load Sample</button>
+                    </div>
+                </div>
+
+                <div class="output-section">
+                    <h2 class="section-title">📊 Output: JSON Format</h2>
+                    <textarea id="jsonOutput" placeholder="Converted JSON will appear here..." readonly></textarea>
+                    
+                    <div class="button-group">
+                        <button class="btn btn-success" onclick="downloadJSON()" id="downloadBtn" disabled>💾 Download JSON</button>
+                        <button class="btn btn-secondary" onclick="copyToClipboard()">📋 Copy to Clipboard</button>
+                        <button class="btn btn-secondary" onclick="validateJSON()">✅ Validate JSON</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status Messages -->
+            <div id="statusMessages"></div>
+
+            <!-- File Information -->
+            <div class="file-info">
+                <h4>📁 File Organization Tips:</h4>
+                <ul>
+                    <li>Save each book as a separate JSON file (e.g., "the-night-diary.json")</li>
+                    <li>Use lowercase, hyphenated names for file IDs</li>
+                    <li>Store all question files in a "questions" folder</li>
+                    <li>Update the main books.json file with metadata for each new book</li>
+                    <li>Keep backups of your original Word documents</li>
+                </ul>
+            </div>
+
+            <!-- Batch Processor -->
+            <div class="batch-processor">
+                <h3>🔧 Batch Processing (Future Feature)</h3>
+                <div class="drag-drop-area" id="dropArea">
+                    <div style="font-size: 2em; margin-bottom: 15px;">📁</div>
+                    <p><strong>Drag & Drop Multiple Word Files Here</strong></p>
+                    <p style="font-size: 0.9em; color: #666; margin-top: 10px;">
+                        Or click to select files for batch conversion<br>
+                        (This feature will be available in the next version)
+                    </p>
+                </div>
+                <input type="file" id="fileInput" multiple accept=".docx,.doc,.txt" style="display: none;">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentBookData = null;
+
+        function loadSample() {
+            const sampleText = `BOOK TITLE: The Night Diary
+AUTHOR: Veera Hiranandani
+ICON: 🌙
+GRADE: 5th Grade
+LEXILE: 700L
+AR_LEVEL: 4.8
+
+SECTION: Character Development
+Q: Who is the narrator of The Night Diary?
+A: Amil
+B: Papa
+C: Nisha
+D: Kazi
+CORRECT: C
+
+Q: What does Nisha use to communicate with her mother?
+A: Letters
+B: A diary
+C: Prayers
+D: Dreams
+CORRECT: B
+
+SECTION: Plot Analysis
+Q: What historical event happens during the story?
+A: World War II
+B: Partition of India and Pakistan
+C: The Great Depression
+D: Indian Independence Movement
+CORRECT: B
+
+Q: Why does the family have to leave their home?
+A: Papa gets a new job
+B: The house is too small
+C: Partition creates dangerous conditions
+D: They want to move to a bigger city
+CORRECT: C`;
+
+            document.getElementById('wordInput').value = sampleText;
+            showMessage('Sample content loaded! Click "Convert to JSON" to see the result.', 'success');
+        }
+
+        function convertToJSON() {
+            const input = document.getElementById('wordInput').value.trim();
+            
+            if (!input) {
+                showMessage('Please paste your Word document content first.', 'error');
+                return;
+            }
+
+            try {
+                const parsedData = parseWordContent(input);
+                const jsonOutput = JSON.stringify(parsedData, null, 2);
+                
+                document.getElementById('jsonOutput').value = jsonOutput;
+                document.getElementById('downloadBtn').disabled = false;
+                currentBookData = parsedData;
+                
+                showMessage(`✅ Successfully converted! Found ${parsedData.totalQuestions} questions across ${parsedData.sections.length} sections.`, 'success');
+            } catch (error) {
+                showMessage(`❌ Conversion failed: ${error.message}`, 'error');
+                console.error('Conversion error:', error);
+            }
+        }
+
+        function parseWordContent(content) {
+            const lines = content.split('\n').map(line => line.trim()).filter(line => line);
+            let currentIndex = 0;
+            
+            // Parse metadata
+            const metadata = {};
+            const sections = [];
+            let currentSection = null;
+            let currentQuestion = null;
+            let totalQuestions = 0;
+
+            while (currentIndex < lines.length) {
+                const line = lines[currentIndex];
+                
+                if (line.startsWith('BOOK TITLE:')) {
+                    metadata.title = line.substring('BOOK TITLE:'.length).trim();
+                } else if (line.startsWith('AUTHOR:')) {
+                    metadata.author = line.substring('AUTHOR:'.length).trim();
+                } else if (line.startsWith('ICON:')) {
+                    metadata.icon = line.substring('ICON:'.length).trim();
+                } else if (line.startsWith('GRADE:')) {
+                    metadata.grade = line.substring('GRADE:'.length).trim();
+                } else if (line.startsWith('LEXILE:')) {
+                    metadata.lexile = line.substring('LEXILE:'.length).trim();
+                } else if (line.startsWith('AR_LEVEL:')) {
+                    metadata.arLevel = line.substring('AR_LEVEL:'.length).trim();
+                } else if (line.startsWith('SECTION:')) {
+                    // Save previous section if exists
+                    if (currentSection) {
+                        sections.push(currentSection);
+                    }
+                    // Start new section
+                    currentSection = {
+                        title: line.substring('SECTION:'.length).trim(),
+                        questions: []
+                    };
+                } else if (line.startsWith('Q:')) {
+                    // Save previous question if exists
+                    if (currentQuestion) {
+                        currentSection.questions.push(currentQuestion);
+                        totalQuestions++;
+                    }
+                    // Start new question
+                    currentQuestion = {
+                        text: line.substring('Q:'.length).trim(),
+                        choices: [],
+                        correct: -1
+                    };
+                } else if (line.startsWith('A:') || line.startsWith('B:') || line.startsWith('C:') || line.startsWith('D:')) {
+                    if (currentQuestion) {
+                        const choiceText = line.substring(2).trim();
+                        currentQuestion.choices.push(choiceText);
+                    }
+                } else if (line.startsWith('CORRECT:')) {
+                    if (currentQuestion) {
+                        const correctLetter = line.substring('CORRECT:'.length).trim().toUpperCase();
+                        const correctIndex = correctLetter.charCodeAt(0) - 'A'.charCodeAt(0);
+                        currentQuestion.correct = correctIndex;
+                    }
+                }
+                
+                currentIndex++;
+            }
+            
+            // Save final question and section
+            if (currentQuestion) {
+                currentSection.questions.push(currentQuestion);
+                totalQuestions++;
+            }
+            if (currentSection) {
+                sections.push(currentSection);
+            }
+
+            // Validation
+            if (!metadata.title) throw new Error('Missing BOOK TITLE');
+            if (!metadata.author) throw new Error('Missing AUTHOR');
+            if (sections.length === 0) throw new Error('No sections found');
+            
+            // Validate questions
+            sections.forEach((section, sIdx) => {
+                section.questions.forEach((question, qIdx) => {
+                    if (!question.text) throw new Error(`Question ${qIdx + 1} in section "${section.title}" is missing text`);
+                    if (question.choices.length !== 4) throw new Error(`Question ${qIdx + 1} in section "${section.title}" must have exactly 4 choices`);
+                    if (question.correct < 0 || question.correct > 3) throw new Error(`Question ${qIdx + 1} in section "${section.title}" has invalid correct answer`);
+                });
+            });
+
+            return {
+                ...metadata,
+                totalQuestions,
+                sections
+            };
+        }
+
+        function downloadJSON() {
+            if (!currentBookData) {
+                showMessage('No data to download. Please convert content first.', 'error');
+                return;
+            }
+
+            const jsonString = JSON.stringify(currentBookData, null, 2);
+            const bookId = currentBookData.title.toLowerCase()
+                .replace(/[^a-z0-9\s]/g, '')
+                .replace(/\s+/g, '-');
+            
+            const blob = new Blob([jsonString], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${bookId}.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showMessage(`📥 Downloaded: ${bookId}.json`, 'success');
+        }
+
+        function copyToClipboard() {
+            const jsonOutput = document.getElementById('jsonOutput');
+            if (!jsonOutput.value) {
+                showMessage('No JSON content to copy. Please convert content first.', 'error');
+                return;
+            }
+
+            jsonOutput.select();
+            document.execCommand('copy');
+            showMessage('📋 JSON copied to clipboard!', 'success');
+        }
+
+        function validateJSON() {
+            const jsonOutput = document.getElementById('jsonOutput').value;
+            if (!jsonOutput) {
+                showMessage('No JSON content to validate. Please convert content first.', 'error');
+                return;
+            }
+
+            try {
+                const parsed = JSON.parse(jsonOutput);
+                let issues = [];
+
+                // Check required fields
+                if (!parsed.title) issues.push('Missing title');
+                if (!parsed.author) issues.push('Missing author');
+                if (!parsed.sections || parsed.sections.length === 0) issues.push('No sections found');
+
+                // Check questions
+                let questionCount = 0;
+                if (parsed.sections) {
+                    parsed.sections.forEach((section, sIdx) => {
+                        if (!section.title) issues.push(`Section ${sIdx + 1} missing title`);
+                        if (!section.questions || section.questions.length === 0) {
+                            issues.push(`Section "${section.title}" has no questions`);
+                        } else {
+                            section.questions.forEach((q, qIdx) => {
+                                questionCount++;
+                                if (!q.text) issues.push(`Question ${qIdx + 1} in "${section.title}" missing text`);
+                                if (!q.choices || q.choices.length !== 4) issues.push(`Question ${qIdx + 1} in "${section.title}" must have 4 choices`);
+                                if (q.correct === undefined || q.correct < 0 || q.correct > 3) issues.push(`Question ${qIdx + 1} in "${section.title}" has invalid correct answer`);
+                            });
+                        }
+                    });
+                }
+
+                if (issues.length === 0) {
+                    showMessage(`✅ JSON is valid! Found ${questionCount} questions across ${parsed.sections.length} sections.`, 'success');
+                } else {
+                    showMessage(`⚠️ Validation issues found:\n${issues.join('\n')}`, 'error');
+                }
+            } catch (error) {
+                showMessage(`❌ Invalid JSON format: ${error.message}`, 'error');
+            }
+        }
+
+        function clearInput() {
+            document.getElementById('wordInput').value = '';
+            document.getElementById('jsonOutput').value = '';
+            document.getElementById('downloadBtn').disabled = true;
+            currentBookData = null;
+            showMessage('Input and output cleared.', 'success');
+        }
+
+        function showMessage(message, type) {
+            const container = document.getElementById('statusMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `status-message status-${type}`;
+            messageDiv.textContent = message;
+            
+            container.innerHTML = '';
+            container.appendChild(messageDiv);
+
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                if (messageDiv.parentNode) {
+                    messageDiv.parentNode.removeChild(messageDiv);
+                }
+            }, 5000);
+        }
+
+        // Drag and drop functionality (placeholder for future feature)
+        const dropArea = document.getElementById('dropArea');
+        const fileInput = document.getElementById('fileInput');
+
+        dropArea.addEventListener('click', () => {
+            showMessage('Batch processing feature coming soon! For now, please use copy-paste method above.', 'error');
+        });
+
+        dropArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropArea.classList.add('dragover');
+        });
+
+        dropArea.addEventListener('dragleave', () => {
+            dropArea.classList.remove('dragover');
+        });
+
+        dropArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropArea.classList.remove('dragover');
+            showMessage('Batch processing feature coming soon! For now, please use copy-paste method above.', 'error');
+        });
+    </script>
+</body>
+</html>

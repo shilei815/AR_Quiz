@@ -1,0 +1,430 @@
+{
+  "title": "The Miraculous Journey of Edward Tulane",
+  "author": "Kate DiCamillo",
+  "grade": "4th-5th Grade",
+  "lexile": "700L",
+  "arLevel": "4.4",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What type of toy is Edward Tulane?",
+          "choices": [
+            "A wooden puppet",
+            "A porcelain rabbit",
+            "A stuffed bear",
+            "A cloth doll"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who originally owns Edward Tulane at the beginning of the story?",
+          "choices": [
+            "Abilene Tulane",
+            "Sarah Ruth",
+            "Nellie",
+            "Bryce"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens to Edward when Abilene takes him on a cruise?",
+          "choices": [
+            "He falls overboard and sinks to the ocean floor",
+            "He is stolen by another passenger",
+            "He is locked in a suitcase",
+            "He is broken by a storm"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who finds Edward after he is lost at sea?",
+          "choices": [
+            "A fisherman named Lawrence",
+            "A kind woman named Nellie",
+            "A little boy named Bryce",
+            "A young girl named Lolly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What name does Nellie give to Edward when he stays with her family?",
+          "choices": [
+            "Jangles",
+            "Susanna",
+            "Malone",
+            "Charlie"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Nellie’s daughter Lolly dislike Edward?",
+          "choices": [
+            "She is jealous of the attention her parents give him",
+            "She wants to sell him for money",
+            "She thinks dolls are bad luck",
+            "She wanted a different toy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who takes Edward after Lolly throws him in the trash?",
+          "choices": [
+            "A poor boy named Bryce",
+            "A dog who carries him away",
+            "A garbage collector",
+            "A homeless man named Bull"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the name of Bull’s dog, who befriends Edward?",
+          "choices": [
+            "Lucy",
+            "Shiloh",
+            "Honey",
+            "Rosie"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens to Edward when he is with Sarah Ruth?",
+          "choices": [
+            "She treats him like a baby and loves him deeply",
+            "She breaks him accidentally",
+            "She leaves him outside in the rain",
+            "She gives him away to her neighbor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What illness does Sarah Ruth suffer from?",
+          "choices": [
+            "Asthma",
+            "Pneumonia",
+            "A weak heart and lung disease",
+            "Measles"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What lesson does Edward begin to learn after falling overboard?",
+          "choices": [
+            "That he must accept loneliness forever",
+            "That love can be lost and regained, but it always changes you",
+            "That toys should never travel",
+            "That humans cannot be trusted"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is revealed through Nellie’s kindness toward Edward?",
+          "choices": [
+            "Love can heal and transform even the most unlikely recipient",
+            "Children should not play with fragile toys",
+            "Family chores are most important",
+            "Love only belongs to children"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Edward’s journey symbolize?",
+          "choices": [
+            "The way love changes and grows through loss and connection",
+            "The importance of wealth",
+            "The danger of oceans",
+            "The power of luck"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Edward finally begin to feel sorrow when Sarah Ruth dies?",
+          "choices": [
+            "He realizes he has lost the only person who ever loved him",
+            "He is angry at Bryce",
+            "He regrets leaving Nellie",
+            "He remembers his life with Abilene"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is supported by Bryce caring for Edward and Sarah Ruth?",
+          "choices": [
+            "Compassion and sacrifice are powerful, even when life is difficult",
+            "Wealth solves problems",
+            "Children cannot care for toys",
+            "Love is meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can readers infer about Edward’s change in character by the end of the book?",
+          "choices": [
+            "He becomes bitter and hopeless",
+            "He transforms from selfishness to empathy and a willingness to love again",
+            "He decides not to trust people",
+            "He becomes more fragile"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Edward’s time with Bull important to his development?",
+          "choices": [
+            "It teaches him the value of loyalty, companionship, and kindness",
+            "It shows him how to beg for food",
+            "It makes him dislike dogs",
+            "It proves traveling is too hard"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message is conveyed through Edward’s repeated losses?",
+          "choices": [
+            "That love can be painful, but it helps us grow and connect",
+            "That people cannot be trusted",
+            "That luck is the only thing that matters",
+            "That toys should not be loved"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Edward feel despair when he is broken in the doll shop?",
+          "choices": [
+            "He thinks his journey is truly over and he cannot be loved again",
+            "He dislikes the shopkeeper",
+            "He misses the ocean",
+            "He wants to return to Bull"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the meaning of Edward’s final reunion with Abilene?",
+          "choices": [
+            "It shows the miraculous power of love’s return after growth and change",
+            "It shows that nothing ever changes",
+            "It shows toys always find their way back home",
+            "It shows Abilene never aged"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does Edward’s porcelain material matter to the story?",
+          "choices": [
+            "It symbolizes both his fragility and resilience through hardship",
+            "It makes him unimportant",
+            "It shows toys cannot survive long",
+            "It means he cannot be loved"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author use repetition in Edward’s journey?",
+          "choices": [
+            "To show he learns nothing",
+            "To highlight the cycle of loss and love that shapes his transformation",
+            "To confuse the reader",
+            "To extend the story unnecessarily"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of Edward learning to listen instead of only being admired?",
+          "choices": [
+            "It shows his growth into empathy and connection",
+            "It shows he is bored",
+            "It shows he wants to be human",
+            "It proves he dislikes people"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Edward’s despair in the doll shop an important low point?",
+          "choices": [
+            "It illustrates how hope can be lost but eventually restored",
+            "It proves he dislikes toys",
+            "It ends his journey",
+            "It shows Nellie was wrong"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Edward’s relationship with children highlight the book’s themes?",
+          "choices": [
+            "Children embody pure love, showing Edward the importance of vulnerability",
+            "Children are careless",
+            "Children dislike toys",
+            "Children cannot help him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Bryce’s dedication to Sarah Ruth and Edward significant?",
+          "choices": [
+            "It reflects love, sacrifice, and hope even in poverty",
+            "It shows he wants money",
+            "It proves children cannot survive",
+            "It shows he dislikes Sarah Ruth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Edward’s journey reflect a hero’s quest?",
+          "choices": [
+            "Through trials, despair, companions, and ultimate transformation through love",
+            "Through wealth and fame",
+            "Through magic powers",
+            "Through battles only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does memory play in Edward’s development?",
+          "choices": [
+            "He carries the memories of those who loved him, shaping his capacity to love again",
+            "He forgets everything",
+            "He ignores the past",
+            "He dislikes memories"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it meaningful that Edward ends up back with Abilene after so many years?",
+          "choices": [
+            "It shows that love, once transformed, can still find its way home",
+            "It shows nothing ever changed",
+            "It shows toys never age",
+            "It shows Abilene stayed the same"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What larger truth does Edward’s journey reveal?",
+          "choices": [
+            "That love requires vulnerability, patience, and the courage to keep going despite loss",
+            "That toys cannot survive",
+            "That journeys are meaningless",
+            "That only wealth matters"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Kate DiCamillo likely write this story as a fable-like journey?",
+          "choices": [
+            "To illustrate universal truths about love, loss, and redemption",
+            "To advertise porcelain dolls",
+            "To focus only on Abilene",
+            "To write a history book"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does the cycle of loss and love serve in the story?",
+          "choices": [
+            "To emphasize transformation and growth through hardship",
+            "To confuse readers",
+            "To make the story longer",
+            "To punish Edward"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s use of a toy as the protagonist affect the story’s message?",
+          "choices": [
+            "It makes the message more accessible to children, showing love and growth through an unlikely hero",
+            "It makes the story less serious",
+            "It avoids human characters",
+            "It makes the book humorous only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include multiple characters who love Edward along his journey?",
+          "choices": [
+            "To show that love exists in many forms and each teaches him something new",
+            "To make the book longer",
+            "To confuse readers",
+            "To make Edward dislike people"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the story leave about despair and hope?",
+          "choices": [
+            "That despair can feel final, but hope and love can return unexpectedly",
+            "That despair always wins",
+            "That hope is meaningless",
+            "That despair is unimportant"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s descriptive style support her purpose?",
+          "choices": [
+            "It makes emotions vivid and universal, helping readers connect with Edward’s journey",
+            "It hides Edward’s feelings",
+            "It avoids character growth",
+            "It focuses only on setting"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the ending important for the book’s message?",
+          "choices": [
+            "It shows the reward of transformation—Edward can love again and be loved",
+            "It avoids closure",
+            "It ignores Edward’s growth",
+            "It proves he failed"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Edward’s fragility serve in the story?",
+          "choices": [
+            "It reminds readers that love makes us vulnerable but also strong",
+            "It shows toys break easily",
+            "It avoids showing hope",
+            "It confuses the reader"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the book told with a serious, almost spiritual tone?",
+          "choices": [
+            "To elevate Edward’s story into a timeless parable about the human heart",
+            "To confuse readers",
+            "To make it sound historical",
+            "To focus on sadness only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall purpose does the author achieve through Edward’s miraculous journey?",
+          "choices": [
+            "To show that through trials, heartbreak, and change, love can be renewed and restored",
+            "To prove toys are magical",
+            "To avoid teaching lessons",
+            "To make the book entertaining only"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

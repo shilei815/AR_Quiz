@@ -1,0 +1,630 @@
+{
+  "title": "Night",
+  "author": "Elie Wiesel",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the author and narrator of Night?",
+          "choices": [
+            "Anne Frank",
+            "Elie Wiesel",
+            "Primo Levi",
+            "Viktor Frankl"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In what town does Elie live at the beginning of the memoir?",
+          "choices": [
+            "Sighet",
+            "Berlin",
+            "Warsaw",
+            "Krakow"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What religious texts is young Elie devoted to studying?",
+          "choices": [
+            "The Bible and the Quran",
+            "The Torah only",
+            "The Talmud and the Kabbalah",
+            "Philosophy texts"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who warns the Jewish community about the danger of the Nazis but is not believed?",
+          "choices": [
+            "A German officer",
+            "Moshe the Beadle",
+            "A village rabbi",
+            "Elie’s father"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which country invades Elie’s hometown and begins deportations?",
+          "choices": [
+            "Austria",
+            "Nazi Germany",
+            "France",
+            "Italy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where are Elie and his family first taken after deportation?",
+          "choices": [
+            "Buchenwald",
+            "Auschwitz",
+            "Treblinka",
+            "Dachau"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Elie’s mother and younger sister upon arrival at the camp?",
+          "choices": [
+            "They are sent to work camps",
+            "They escape",
+            "They are immediately separated and killed",
+            "They stay with Elie"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What tattooed identification does Elie receive?",
+          "choices": [
+            "B-4021",
+            "Z-9910",
+            "A-7713",
+            "C-1105"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which camp is Elie later transferred to after Auschwitz?",
+          "choices": [
+            "Sobibor",
+            "Majdanek",
+            "Chelmno",
+            "Buna"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What job does Elie perform while at Buna?",
+          "choices": [
+            "Cleaning barracks",
+            "Cooking meals",
+            "Digging trenches",
+            "Working in an electrical warehouse"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is Elie’s greatest source of emotional support in the camps?",
+          "choices": [
+            "Moshe the Beadle",
+            "His cousin",
+            "His father",
+            "A fellow rabbi"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What event forces prisoners to evacuate Buna?",
+          "choices": [
+            "The approaching Allied army",
+            "A flood",
+            "A prisoner revolt",
+            "A disease outbreak"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What grueling journey do the prisoners endure during evacuation?",
+          "choices": [
+            "A forced march in the snow",
+            "A boat crossing",
+            "A desert march",
+            "A train ride only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "At which camp does Elie’s father die?",
+          "choices": [
+            "Buna",
+            "Buchenwald",
+            "Auschwitz",
+            "Birkenau"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens shortly after Elie is liberated?",
+          "choices": [
+            "He writes the memoir",
+            "He reunites with his sisters",
+            "He immediately returns home",
+            "He looks at himself in a mirror and barely recognizes his reflection"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the title Night symbolize throughout the memoir?",
+          "choices": [
+            "The secrecy of escape plans",
+            "The literal time of day events occur",
+            "A peaceful time for reflection",
+            "The darkness of suffering, loss of faith, and human cruelty"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Elie’s faith change as the story progresses?",
+          "choices": [
+            "He becomes bored with prayer",
+            "He struggles to reconcile his suffering with his belief in a just God",
+            "His father forces him to stop praying",
+            "He stops believing because religion is forbidden"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is shown by prisoners turning against one another for survival?",
+          "choices": [
+            "Extreme conditions can erode morality and human bonds",
+            "Rules disappear completely in camps",
+            "People are naturally evil",
+            "Survival always requires violence"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the relationship between Elie and his father central to the memoir?",
+          "choices": [
+            "It focuses mainly on arguments",
+            "It replaces all other themes",
+            "It proves families always survive together",
+            "It shows how love and responsibility persist even in dehumanizing conditions"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the silence of the world outside the camps suggest?",
+          "choices": [
+            "War prevents communication",
+            "No one knew anything",
+            "Indifference allows injustice and suffering to continue",
+            "The prisoners were rescued immediately"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the hanging of the young boy especially disturbing to Elie?",
+          "choices": [
+            "It shows justice being served",
+            "It represents the death of innocence and faith",
+            "It causes a rebellion",
+            "It ends the war"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is emphasized by repeated hunger and exhaustion?",
+          "choices": [
+            "Food is more important than family",
+            "Hard work builds strength",
+            "Physical suffering breaks down identity and hope",
+            "Hunger ends quickly"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does fear shape behavior in the camps?",
+          "choices": [
+            "It disappears after arrival",
+            "It drives people to act selfishly or cruelly to survive",
+            "It empowers prisoners",
+            "It encourages unity"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Elie feel guilt after his father’s death?",
+          "choices": [
+            "He feels relief mixed with shame for surviving",
+            "He forgot his name",
+            "He caused his father’s illness",
+            "He betrayed his father"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Night suggest about memory?",
+          "choices": [
+            "Only survivors should remember",
+            "Forgetting is necessary for healing",
+            "Remembering is a moral responsibility",
+            "Memories fade completely"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How is dehumanization shown throughout the memoir?",
+          "choices": [
+            "Through uniforms only",
+            "Through lack of language",
+            "Through numbers replacing names and brutal treatment",
+            "Through strict schedules"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why do some prisoners lose the will to live?",
+          "choices": [
+            "They are punished",
+            "They are freed",
+            "Hopelessness and constant suffering erode their spirit",
+            "They choose escape"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What role does hope play in the memoir?",
+          "choices": [
+            "It flickers but is constantly threatened by cruelty",
+            "It never appears",
+            "It is strong and constant",
+            "It solves all problems"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Elie change from the beginning to the end?",
+          "choices": [
+            "He forgets his past",
+            "He becomes a leader",
+            "He loses innocence and faith but gains awareness and responsibility",
+            "He becomes stronger physically"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which statement best captures a central theme of Night?",
+          "choices": [
+            "The Holocaust destroyed innocence and challenged faith, but remembering honors the victims",
+            "War is always heroic",
+            "Suffering makes people stronger",
+            "Faith always survives unchanged"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does Wiesel begin the memoir with religious study and community life?",
+          "choices": [
+            "To highlight what is lost and the depth of destruction that follows",
+            "To explain Jewish law",
+            "To criticize religion",
+            "To delay the main story"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Moshe the Beadle function structurally in the narrative?",
+          "choices": [
+            "As a narrator replacement",
+            "As a warning voice ignored, foreshadowing tragedy",
+            "As a camp guard",
+            "As a comic character"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the first night in the camp described in such detail?",
+          "choices": [
+            "It introduces all characters",
+            "It contains the most action",
+            "It marks the irreversible loss of innocence and safety",
+            "It explains camp rules"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Wiesel use imagery of fire and smoke?",
+          "choices": [
+            "To describe cooking",
+            "To represent hope",
+            "To show warmth",
+            "To symbolize death, destruction, and hellish suffering"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Elie’s inner conflict about his father matter?",
+          "choices": [
+            "It proves Elie is selfish",
+            "It shows how survival instincts clash with moral duty",
+            "It has no effect on the plot",
+            "It weakens the theme"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of Wiesel’s restrained, factual tone?",
+          "choices": [
+            "It turns events into fiction",
+            "It softens the cruelty",
+            "It distances readers emotionally",
+            "It makes the horror more powerful and credible"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the death march chapter deepen the memoir’s message?",
+          "choices": [
+            "It provides hope",
+            "It reveals the extreme limits of human endurance",
+            "It ends suffering",
+            "It shows kindness from guards"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the selection process significant?",
+          "choices": [
+            "It is fair and orderly",
+            "It rewards hard work",
+            "It shows life and death decided arbitrarily",
+            "It provides justice"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Elie’s view of God evolve during the camps?",
+          "choices": [
+            "From disbelief to faith",
+            "From indifference to love",
+            "From devotion to questioning and anger",
+            "It never changes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Wiesel include moments of cruelty among prisoners?",
+          "choices": [
+            "To show how oppression corrupts relationships",
+            "To shock readers only",
+            "To blame victims",
+            "To exaggerate events"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the importance of the mirror at the end?",
+          "choices": [
+            "It marks victory",
+            "It shows physical healing",
+            "It suggests vanity",
+            "It symbolizes loss of identity and lasting trauma"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Night challenge traditional hero narratives?",
+          "choices": [
+            "Strength ensures victory",
+            "Survival itself becomes the struggle, not triumph",
+            "Good always wins",
+            "Heroes defeat villains"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Wiesel emphasize silence repeatedly?",
+          "choices": [
+            "To hide secrets",
+            "To indicate rest",
+            "To highlight absence of help, faith, and compassion",
+            "To show peace"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the memoir portray time?",
+          "choices": [
+            "As blurred and distorted by trauma",
+            "As hopeful",
+            "As strictly ordered",
+            "As irrelevant"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Wiesel suggest about witnessing?",
+          "choices": [
+            "Witnessing is optional",
+            "Only leaders should witness",
+            "Witnessing causes harm",
+            "Bearing witness is a moral duty to prevent forgetting"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Elie Wiesel write Night?",
+          "choices": [
+            "To teach survival skills",
+            "To entertain readers",
+            "To document military strategy",
+            "To bear witness to the Holocaust and honor the victims"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the author’s purpose in using a memoir rather than fiction?",
+          "choices": [
+            "To simplify history",
+            "To provide firsthand testimony and authenticity",
+            "To avoid responsibility",
+            "To exaggerate events"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Wiesel keep the narrative focused on personal experience?",
+          "choices": [
+            "To humanize history and make suffering relatable",
+            "To glorify himself",
+            "To avoid facts",
+            "To criticize readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does the loss of faith serve in the memoir?",
+          "choices": [
+            "To criticize religion only",
+            "To create drama",
+            "To promote atheism",
+            "To show how extreme suffering challenges belief systems"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Night written in a concise, restrained style?",
+          "choices": [
+            "To confuse readers",
+            "To appeal to children",
+            "To respect the gravity of events and avoid sensationalism",
+            "To shorten the book"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What message does Wiesel send about indifference?",
+          "choices": [
+            "Indifference is kindness",
+            "Indifference enables cruelty and injustice",
+            "Indifference is unavoidable",
+            "Indifference protects people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Wiesel avoid portraying revenge?",
+          "choices": [
+            "To avoid politics",
+            "To end the story quickly",
+            "To hide anger",
+            "To focus on memory and moral responsibility instead"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the purpose of emphasizing father-son relationships?",
+          "choices": [
+            "To create romance",
+            "To replace historical context",
+            "To explore humanity and responsibility under extreme conditions",
+            "To criticize families"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why include graphic suffering despite its difficulty?",
+          "choices": [
+            "To exaggerate history",
+            "To ensure the reality of the Holocaust is not minimized or forgotten",
+            "To shock readers for entertainment",
+            "To discourage reading"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Wiesel suggest about storytelling itself?",
+          "choices": [
+            "Stories are entertainment only",
+            "Stories are unreliable",
+            "Stories preserve memory and resist denial",
+            "Stories distort truth"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Night avoid clear villains or heroes?",
+          "choices": [
+            "To show systemic evil rather than individual monsters",
+            "To confuse readers",
+            "To simplify morality",
+            "To protect perpetrators"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the purpose of ending without comfort or resolution?",
+          "choices": [
+            "To prepare a sequel",
+            "To frustrate readers",
+            "To reflect lasting trauma and responsibility to remember",
+            "To suggest hope is impossible"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Wiesel address readers across generations?",
+          "choices": [
+            "To lecture students",
+            "To predict the future",
+            "To ensure remembrance continues beyond survivors",
+            "To sell books"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What ethical responsibility does Night emphasize?",
+          "choices": [
+            "Punishing all enemies",
+            "Forgetting pain",
+            "Remembering and bearing witness to prevent future atrocities",
+            "Avoiding history"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Overall, what is Wiesel’s main purpose in Night?",
+          "choices": [
+            "To testify to the horrors of the Holocaust and urge moral remembrance",
+            "To analyze politics",
+            "To recount his personal success",
+            "To explain camp logistics"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

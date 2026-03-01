@@ -1,0 +1,630 @@
+{
+  "title": "The Girl Who Drank the Moon",
+  "author": "Kelly Barnhill",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is the name of the witch who accidentally feeds Luna moonlight?",
+          "choices": [
+            "Lily",
+            "Xan",
+            "Ava",
+            "Serafina"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Xan normally feed the babies she rescues?",
+          "choices": [
+            "Starlight",
+            "Moonlight",
+            "River water",
+            "Sunlight"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What forest does Xan travel through?",
+          "choices": [
+            "Forest of Sorrows",
+            "Forest of Falling Leaves",
+            "The Protectorate Woods",
+            "The Old Wyvern Grove"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the name of the tiny dragon who believes he is very large?",
+          "choices": [
+            "Fyrian",
+            "Glerk",
+            "Thorn",
+            "Elden"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What creature is Glerk?",
+          "choices": [
+            "A giant owl",
+            "A swamp monster/poet",
+            "A dragon",
+            "A wizard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What emotion causes Luna’s magic to erupt uncontrollably when she is young?",
+          "choices": [
+            "Happiness",
+            "Fear",
+            "Confusion",
+            "Excitement"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What happens to Luna’s mother?",
+          "choices": [
+            "She moves away",
+            "She becomes the madwoman in the tower",
+            "She is turned into a bird",
+            "She becomes a witch"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who controls the Protectorate through fear?",
+          "choices": [
+            "The Sisterhood",
+            "The Elders",
+            "The Witches' Council",
+            "The Magistrates"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What liquid does Xan give Luna to suppress her magic temporarily?",
+          "choices": [
+            "Starlight tea",
+            "Moonwater",
+            "A forgetting potion",
+            "A protective spell"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Antain training to become at the start of the novel?",
+          "choices": [
+            "A wizard",
+            "An Elder",
+            "A carpenter",
+            "A healer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Luna create when she loses control of her magic?",
+          "choices": [
+            "Paper birds",
+            "Firestorms",
+            "Living shadows",
+            "Glass wolves"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the madwoman leave for Luna each year?",
+          "choices": [
+            "A poem",
+            "A drawing of a bird",
+            "A letter written in magic",
+            "A paper crane"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the main source of power the Elders lie about?",
+          "choices": [
+            "The volcano",
+            "The river",
+            "The Witch",
+            "The Day of Sacrifice"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Glerk say he remembers?",
+          "choices": [
+            "The world forming from the bog",
+            "His life as a king",
+            "The beginning of the moon",
+            "His childhood in the forest"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What major natural threat builds under the Protectorate?",
+          "choices": [
+            "A flood",
+            "An earthquake",
+            "A restless volcano",
+            "A magical storm"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why do the Elders maintain the ritual of sacrificing a baby each year?",
+          "choices": [
+            "They truly fear Xan",
+            "They want to keep power through fear and lies",
+            "They believe the volcano demands it",
+            "They are forced by the Council of Magic"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Xan hide the truth about magic from Luna?",
+          "choices": [
+            "She is afraid Luna will surpass her",
+            "Luna's uncontrolled power is dangerous until she matures",
+            "She wants Luna to become an Elder",
+            "She fears Glerk will disapprove"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Antain’s discomfort with the Day of Sacrifice suggest about him?",
+          "choices": [
+            "He desires promotion",
+            "He is more compassionate and morally aware than the Elders",
+            "He fears Xan deeply",
+            "He wants to leave the Protectorate"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Luna’s magic “lock” inside her as she grows?",
+          "choices": [
+            "A spell from her mother",
+            "The moonlight restricts her memory",
+            "Her emotions are too strong to process magic safely",
+            "Xan’s protective spell temporarily seals it"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is the Protectorate full of sorrow?",
+          "choices": [
+            "The people are naturally sad",
+            "The Elders drain hope through lies and cruelty",
+            "The forest is cursed",
+            "Too many people leave"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Glerk represent thematically?",
+          "choices": [
+            "Chaos",
+            "Memory and ancient wisdom",
+            "Youth and innocence",
+            "Rage"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Fyrian believe he is enormous when he is actually tiny?",
+          "choices": [
+            "A spell went wrong",
+            "His mother told him stories of his potential",
+            "He overheard the Elders lying",
+            "He grew too fast"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Luna drawn to the madwoman’s tower drawings?",
+          "choices": [
+            "Magic recognizes magic; she senses their connection",
+            "They are brightly colored",
+            "They are enchanted with starlight",
+            "She thinks they show treasure maps"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Antain resolve to find the Witch?",
+          "choices": [
+            "To kill her",
+            "To prove courage to the Elders",
+            "To protect his newborn child from the Day of Sacrifice",
+            "To study magic"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme emerges when Luna tries to understand her powers?",
+          "choices": [
+            "Growth and identity require confronting truth and memory",
+            "Magic always leads to danger",
+            "People must obey rules",
+            "Adults always know best"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the madwoman’s hope significant despite her imprisonment?",
+          "choices": [
+            "It fuels her magic and keeps her alive emotionally",
+            "It weakens the tower",
+            "It misleads the Sisters",
+            "It annoys the Elders"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Xan become physically weaker over time?",
+          "choices": [
+            "She stops eating",
+            "Each spell drains a bit of her life force",
+            "The Sisters curse her",
+            "Luna steals her magic"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Luna feel conflicted when her magic returns fully?",
+          "choices": [
+            "She fears losing her family",
+            "She thinks Fyrian will be jealous",
+            "She dislikes magic",
+            "She wants to become an Elder"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the volcano awakening matter thematically?",
+          "choices": [
+            "It symbolizes long-hidden truths rising to the surface",
+            "It clears land for expansion",
+            "It weakens the forest",
+            "It punishes the Elders physically"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Luna’s bond with Glerk and Fyrian reveal?",
+          "choices": [
+            "Family can form through love, not blood",
+            "Children obey magical creatures",
+            "Magic is unpredictable",
+            "Dragons always protect witches"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the novel show the danger of stories controlled by the powerful?",
+          "choices": [
+            "The Elders shape false narratives to keep people afraid",
+            "The Witch writes the Elders’ laws",
+            "The Sisters cannot read",
+            "The Protectorate bans storytelling"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the juxtaposition of starlight and moonlight important?",
+          "choices": [
+            "Starlight symbolizes steady magic; moonlight symbolizes overwhelming, transformative magic",
+            "Starlight is weaker than moonlight",
+            "Moonlight can erase memory",
+            "Starlight is forbidden"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the madwoman’s magic slipping through cracks in the tower serve the narrative?",
+          "choices": [
+            "It reveals magic can't be contained by fear or stone",
+            "It weakens the Sisters’ power",
+            "It cures the volcano",
+            "It helps Fyrian grow"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What deeper meaning lies in Glerk’s poetic reflections?",
+          "choices": [
+            "He loves rhyming",
+            "His poems connect magic, memory, and the origin of life",
+            "He wants to teach Luna grammar",
+            "He studies for wizard school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Fyrian’s misunderstanding of his size thematically rich?",
+          "choices": [
+            "It shows how self-image shapes one’s courage and limitations",
+            "It explains why he can't fly",
+            "It is meant as a joke only",
+            "It foreshadows him shrinking"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Luna’s gradual regaining of memory affect the story?",
+          "choices": [
+            "It causes her to forget Xan",
+            "It ties her magic to identity, showing growth through self‑knowledge",
+            "It forces her to run away",
+            "It makes her angry at Fyrian"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Antain’s break from the Elders meaningful?",
+          "choices": [
+            "It shows choice over tradition—conscience over obedience",
+            "He wants to impress Luna",
+            "He likes the Free Cities",
+            "He fears magic"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the Protectorate rely on collective grief?",
+          "choices": [
+            "Grief keeps people too drained to question the Elders",
+            "People enjoy sadness",
+            "It keeps crops growing",
+            "The Sisters drain grief physically"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the Witch’s act of caring for abandoned babies important?",
+          "choices": [
+            "She wants help with chores",
+            "It counters the Elders’ lie that she is monstrous and shows her true compassion",
+            "She collects magical children",
+            "She follows tradition"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Xan’s aging indicate about the nature of magic?",
+          "choices": [
+            "Magic belongs to the young",
+            "Magic is finite and tied to sacrifice",
+            "Magic drains sunlight",
+            "Magic creates illusions"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Luna’s mother’s madness have symbolic resonance?",
+          "choices": [
+            "Trauma and grief distort perception when truth is suppressed",
+            "She breathes too much moonlight",
+            "She hates the Elders",
+            "She is cursed by Glerk"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the eruption of the volcano serve as climax?",
+          "choices": [
+            "It forces all lies and secrets to crack open—literally and metaphorically",
+            "It kills Fyrian",
+            "It ends magic in the forest",
+            "It destroys the moon"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Luna’s drawing magic represent?",
+          "choices": [
+            "The ability to create bridges between memory and reality",
+            "Her desire to paint over the forest",
+            "A spell gone wrong",
+            "Glerk’s influence"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the reunion between Luna and her mother emotionally central?",
+          "choices": [
+            "It is the first healed link in a community built on broken bonds",
+            "It leads to a dragon battle",
+            "It makes Xan immortal",
+            "It ends the Elders’ rule instantly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the Sisters’ rigid discipline contrast with Xan’s nurturing magic?",
+          "choices": [
+            "It shows the difference between power built on control and power built on care",
+            "It explains why Luna dislikes them",
+            "It causes Fyrian to grow",
+            "It strengthens the Protectorate’s walls"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why does Barnhill structure the novel around multiple viewpoints?",
+          "choices": [
+            "To confuse readers",
+            "To reveal truth gradually and highlight how perspective shapes reality",
+            "To shorten chapters",
+            "To hide the protagonist"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does the dark fairy‑tale tone serve?",
+          "choices": [
+            "To soften the themes",
+            "To frame serious ideas—grief, power, love—in a magical setting children can access",
+            "To mock fairy tales",
+            "To lengthen the book"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why use a baby as the catalyst for the plot?",
+          "choices": [
+            "To show vulnerability and the consequences of cruelty",
+            "To reduce dialogue",
+            "To appeal only to adults",
+            "To foreshadow Fyrian’s growth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include Glerk’s poetic lore?",
+          "choices": [
+            "To world‑build and connect characters to ancient truths",
+            "To distract readers",
+            "To prepare for a sequel",
+            "To hide clues"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why portray the Elders as polite but cruel?",
+          "choices": [
+            "To show how tyranny can hide under civility and tradition",
+            "To make them funny villains",
+            "To reflect fairy‑tale tropes only",
+            "To protect Luna"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Luna’s magic visually artistic?",
+          "choices": [
+            "To create cinematic scenes",
+            "To symbolize imagination as a creative force that resists oppression",
+            "To hint she will be a painter",
+            "To impress Fyrian"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the Moon chosen as the novel’s central symbol?",
+          "choices": [
+            "It is magical and associated with cycles, memory, and transformation",
+            "It controls the tides",
+            "It helps Luna sleep",
+            "It appears in every chapter"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why end the novel with communal healing rather than a simple victory?",
+          "choices": [
+            "Because change must occur in hearts and systems, not only in battles",
+            "Because a sequel is planned",
+            "Because magic disappears",
+            "To surprise readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why give Antain a family by the end?",
+          "choices": [
+            "To show hope can grow from courage to break harmful traditions",
+            "To increase cast size",
+            "To mirror Xan",
+            "To contrast with Fyrian"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Xan’s mortality emphasized?",
+          "choices": [
+            "To show that love, not immortality, gives life meaning",
+            "To warn against magic",
+            "To set up her return",
+            "To scare Luna"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include humor between Fyrian and Glerk?",
+          "choices": [
+            "To provide warmth that balances darker themes",
+            "To distract from the Elders",
+            "To show dragons are silly",
+            "To reduce tension"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the novel send about unquestioned authority?",
+          "choices": [
+            "Authority should always be obeyed",
+            "Authority must be examined, because fear‑based systems harm the vulnerable",
+            "Children should become leaders",
+            "Magic solves corruption"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Barnhill keep the monster identity twist subtle until later?",
+          "choices": [
+            "To build complexity and emphasize that evil can hide in plain sight",
+            "To confuse readers",
+            "To reduce suspense",
+            "To protect Luna"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the power of storytelling highlighted repeatedly?",
+          "choices": [
+            "Stories shape identity, community, and resistance against lies",
+            "Stories are for entertainment only",
+            "Stories replace magic",
+            "Stories weaken characters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why end with Luna choosing to learn magic responsibly?",
+          "choices": [
+            "To show growth, agency, and the value of using power with compassion",
+            "To allow a sequel",
+            "To replace Xan entirely",
+            "To impress Antain"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

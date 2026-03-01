@@ -1,0 +1,430 @@
+{
+  "title": "Charlotte’s Web",
+  "author": "E. B. White",
+  "grade": "4th-5th Grade",
+  "lexile": "680L",
+  "arLevel": "4.4",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the little girl who first saves Wilbur from being killed because he is a runt?",
+          "choices": [
+            "Fern Arable",
+            "Avery Arable",
+            "Mrs. Zuckerman",
+            "Charlotte A. Cavatica"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where does Wilbur live after he leaves the Arables’ house?",
+          "choices": [
+            "At the county fair",
+            "In the Zuckermans’ barn",
+            "In a woodland hollow",
+            "In a henhouse across the road"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What kind of animal is Templeton?",
+          "choices": [
+            "A goose",
+            "A rat",
+            "A sheep",
+            "A gander"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What special talent does Charlotte use to help Wilbur?",
+          "choices": [
+            "She sings to charm the farmers",
+            "She writes words in her web",
+            "She digs tunnels to free him",
+            "She scares away the other animals"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which word appears first in Charlotte’s web to save Wilbur?",
+          "choices": [
+            "Some Pig",
+            "Terrific",
+            "Radiant",
+            "Humble"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who encourages Mr. Zuckerman to keep Wilbur because he might be famous?",
+          "choices": [
+            "Lurvy after reading the news about the web and believing Wilbur is special, urging the farmer not to butcher him",
+            "Avery, who wants Wilbur as a pet and promises to feed him daily",
+            "Fern’s mother, who decides Wilbur is too valuable for the smokehouse",
+            "The goslings, who chant in unison that Wilbur is wonderful"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What food does Templeton collect that often helps the others?",
+          "choices": [
+            "Leftover slops and scraps from the trough",
+            "Corn kernels from the granary",
+            "Apple cores from the orchard",
+            "Bits of newspaper and labels from the dump"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Where do Wilbur and Charlotte travel together later in the story?",
+          "choices": [
+            "To the county fair",
+            "To a circus",
+            "To Fern’s school",
+            "To the ocean"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens to Charlotte after the fair?",
+          "choices": [
+            "She returns to the barn stronger than before",
+            "She spins a new web in the farmhouse kitchen",
+            "She becomes very weak, lays her egg sac, and dies",
+            "She moves to another farm across the road"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Wilbur bring back from the fair to the barn?",
+          "choices": [
+            "A blue ribbon for best pig",
+            "Charlotte’s egg sac so her children can hatch in the barn",
+            "A new water trough for the animals",
+            "A poster that says “Radiant”"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Fern feel strongly that Wilbur should be allowed to live?",
+          "choices": [
+            "She wants to win a prize with him at school",
+            "She believes all lives, even small ones, deserve care and protection",
+            "She thinks pigs are cleaner than other animals",
+            "She hopes to sell him for money later"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can we infer about Charlotte’s character from the way she plans and works?",
+          "choices": [
+            "She is impulsive and careless",
+            "She is patient, strategic, and willing to work quietly for a friend",
+            "She is mostly interested in fame",
+            "She is timid and avoids attention at all costs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do the humans believe the messages in the web are signs about Wilbur instead of Charlotte?",
+          "choices": [
+            "They never notice spiders in barns and focus on the pig as the center of attention, so they interpret the miracle as belonging to Wilbur",
+            "They can read only when the words are near the pigpen",
+            "They think spiders cannot make webs",
+            "They believe pigs can talk secretly at night"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is best supported by Charlotte risking her life to help Wilbur?",
+          "choices": [
+            "Cleverness always leads to riches",
+            "Friendship involves loyalty and sacrifice for others",
+            "Hard work guarantees public fame",
+            "Nature is stronger than people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Templeton’s behavior suggest about his values early in the book?",
+          "choices": [
+            "He is generous and always shares food",
+            "He is curious about poetry",
+            "He is self-serving but can be persuaded when it benefits him",
+            "He is afraid of Charlotte"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the word “Humble” a fitting final message in the web?",
+          "choices": [
+            "It is the shortest word Charlotte knows",
+            "It describes a pig who is modest and kind rather than proud, capturing the real way Wilbur treats others",
+            "It is easier to spin with silk than other words",
+            "It tricks Templeton into helping more"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Fern’s changing interest—from spending time in the barn to riding the Ferris wheel—suggest?",
+          "choices": [
+            "She dislikes animals by the end",
+            "She is growing up and balancing childhood fascinations with new experiences",
+            "She plans to work at the fair",
+            "She thinks Wilbur no longer needs her"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What idea about miracles does the story suggest?",
+          "choices": [
+            "Miracles only happen to famous people",
+            "Miracles can be created through kindness, careful planning, and community belief",
+            "Miracles are always explained by science",
+            "Miracles require magic spells"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do the other barn animals eventually support Charlotte’s plan?",
+          "choices": [
+            "They want more visitors at the farm",
+            "They respect Charlotte’s wisdom and see saving Wilbur preserves the peace of the barn",
+            "They hope to move to the fair permanently",
+            "They think Mr. Zuckerman will give them treats"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Wilbur’s promise to protect Charlotte’s egg sac reveal?",
+          "choices": [
+            "He wants to become a spider",
+            "He values repayment of debts more than friendship",
+            "He has learned to act with gratitude and responsibility toward those who help him",
+            "He believes the egg sac will make him famous"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the author use seasons (spring to late summer/fall) to shape the story’s mood and events?",
+          "choices": [
+            "The changing seasons mark Wilbur’s growth and raise the stakes toward the fair, moving from new life and play toward urgency and farewell",
+            "The seasons are mentioned only to describe weather",
+            "Winter is the main setting for Charlotte’s work",
+            "The seasons do not affect the plot at all"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "In what way does publicity affect Mr. Zuckerman’s treatment of Wilbur?",
+          "choices": [
+            "He ignores Wilbur because of the crowds",
+            "He decides Wilbur is extraordinary and treats him carefully once people visit to see the web words",
+            "He sells Wilbur right away",
+            "He stops feeding Wilbur to keep him small"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Templeton’s collection of scraps crucial to Charlotte’s plan?",
+          "choices": [
+            "The scraps provide words and ideas from advertisements and labels that Charlotte adapts for the web, making the messages persuasive to humans",
+            "Templeton uses them to build a ladder",
+            "They feed Wilbur during the night",
+            "They distract Avery from the barn"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What narrative effect is achieved by giving animals distinct voices and opinions?",
+          "choices": [
+            "It turns the story into a history book",
+            "It makes the barn community feel real and allows the author to explore themes like friendship, vanity, and courage from multiple viewpoints",
+            "It helps readers learn scientific facts about spiders",
+            "It reduces suspense in the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Charlotte’s death portrayed quietly rather than with dramatic action?",
+          "choices": [
+            "The author ran out of pages",
+            "A quiet passing emphasizes the natural cycle of life and allows the focus to remain on the legacy she leaves behind",
+            "It is meant to surprise readers with a sudden twist",
+            "It is not important to the story"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Wilbur change from the beginning to the end?",
+          "choices": [
+            "From a frightened, dependent pig to one who shows courage, gratitude, and care for Charlotte’s egg sac and her children",
+            "From brave to cowardly",
+            "From talkative to silent",
+            "From small to gigantic"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the repetition of new web words (\"Terrific,\" \"Radiant,\" \"Humble\") accomplish?",
+          "choices": [
+            "It confuses the farmer",
+            "It builds a public story around Wilbur that shapes human perception and keeps him safe, while tracing his inner growth from showy praise to true character",
+            "It makes Templeton jealous enough to leave",
+            "It convinces Fern to sell Wilbur"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the fair a turning point for both Wilbur and Charlotte?",
+          "choices": [
+            "It is where Wilbur is finally sold",
+            "It provides an audience to confirm Wilbur’s worth and the moment for Charlotte to complete her life’s work by laying the egg sac",
+            "It is where Fern meets new friends and never returns",
+            "It ends the friendship between Wilbur and Templeton"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of Wilbur adopting Charlotte’s children in the barn?",
+          "choices": [
+            "He wants help spinning webs",
+            "It shows the continuity of friendship across generations and honors Charlotte’s sacrifice through ongoing community",
+            "He needs guards at night",
+            "He is trying to win a ribbon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does humor (like the goose’s repetitive speech and Avery’s bluster) support the story?",
+          "choices": [
+            "It distracts from the serious parts",
+            "It lightens the tone while highlighting personalities, making the lessons about kindness and pride easier for readers to absorb",
+            "It makes the book a comedy only",
+            "It replaces the need for plot"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "What is the author’s main purpose in portraying Charlotte as both a hunter and a gentle friend?",
+          "choices": [
+            "To show spiders are pets",
+            "To present nature honestly—both practical and compassionate—so readers respect Charlotte’s skill and kindness",
+            "To make the story frightening",
+            "To convince readers to keep spiders indoors"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author include detailed descriptions of the barn?",
+          "choices": [
+            "To create a vivid, lived-in setting that feels like a small society where relationships and values can be observed closely",
+            "To teach barn construction",
+            "To make the chapters longer",
+            "To hide clues about a mystery"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do the web words function as a literary device?",
+          "choices": [
+            "They are random decorations",
+            "They serve as symbols and public messages that drive the plot and reveal themes about identity and perception",
+            "They are secret codes for Templeton",
+            "They are jokes meant only for Avery"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does E. B. White let humans misunderstand the true source of the miracle?",
+          "choices": [
+            "To create dramatic irony, letting readers know more than the characters so we think about how easily appearances shape human belief",
+            "Because the author forgot to explain it",
+            "To make Mr. Zuckerman angry",
+            "To prove Wilbur can read"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message about fame and worth does the story communicate?",
+          "choices": [
+            "Fame is the only path to safety",
+            "True worth comes from character and friendship, not just public praise or ribbons",
+            "Worth is measured by size and strength",
+            "Only humans can grant value"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end the book with Wilbur content among Charlotte’s daughters and granddaughters?",
+          "choices": [
+            "To show the barn got crowded",
+            "To emphasize legacy, the endurance of friendship, and the idea that love continues through memory and new life",
+            "To set up a sequel about Templeton",
+            "To demonstrate spiders learn to talk"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of the calm, conversational narrator’s voice?",
+          "choices": [
+            "It makes the story confusing",
+            "It builds trust and warmth, helping readers face serious ideas—life, death, loyalty—without fear",
+            "It turns the story into poetry",
+            "It hides important details"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why are small acts (like carrying the egg sac) highlighted with care?",
+          "choices": [
+            "They slow the book down for length",
+            "They illustrate that compassion often appears in ordinary, steady choices that change outcomes for others",
+            "They give Templeton more lines",
+            "They are filler between fair scenes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lesson about persuasion can readers learn from Charlotte’s plan?",
+          "choices": [
+            "Repetition and spectacle always beat truth",
+            "Understanding your audience and choosing words that shape their attention can guide decisions toward kindness",
+            "Only loud voices persuade",
+            "People never change their minds"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author show Fern gradually stepping back from Wilbur’s life?",
+          "choices": [
+            "To criticize Fern",
+            "To reflect a natural shift as children grow, suggesting that care can be passed on and friendships can evolve without ending",
+            "To remove a character from the story",
+            "To make room for Avery’s adventures"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

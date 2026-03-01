@@ -1,0 +1,630 @@
+{
+  "title": "Speak",
+  "author": "Laurie Halse Anderson",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the protagonist and narrator of Speak?",
+          "choices": [
+            "Ivy",
+            "Heather",
+            "Rachel Bruin",
+            "Melinda Sordino"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What grade is Melinda in during the novel?",
+          "choices": [
+            "Tenth grade",
+            "Ninth grade",
+            "Seventh grade",
+            "Eighth grade"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Melinda ostracized at the beginning of the school year?",
+          "choices": [
+            "She failed an important test",
+            "She called the police at a summer party",
+            "She spread rumors about classmates",
+            "She moved from another town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What traumatic event happened to Melinda at the summer party?",
+          "choices": [
+            "She was arrested",
+            "She was injured in a fight",
+            "She witnessed a robbery",
+            "She was sexually assaulted by Andy Evans"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What subject does Melinda enjoy the most?",
+          "choices": [
+            "Math",
+            "History",
+            "Science",
+            "Art"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is Melinda’s art teacher?",
+          "choices": [
+            "Mr. Freeman",
+            "Mr. Evans",
+            "Ms. Keen",
+            "Mr. Neck"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What recurring object becomes a symbol of Melinda’s struggle and growth?",
+          "choices": [
+            "A mirror",
+            "A notebook",
+            "A locker",
+            "A tree"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is Melinda’s former best friend who becomes distant?",
+          "choices": [
+            "Heather",
+            "Rachel",
+            "Jessica",
+            "Ivy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What sport does Melinda briefly try to join?",
+          "choices": [
+            "Basketball",
+            "Soccer",
+            "Track",
+            "Tennis"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is the boy responsible for Melinda’s trauma?",
+          "choices": [
+            "Mr. Neck",
+            "David Petrakis",
+            "Eric",
+            "Andy Evans"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What nickname does Melinda give to her closet hideout?",
+          "choices": [
+            "The bunker",
+            "The art room",
+            "The cave",
+            "The closet sanctuary"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which teacher repeatedly disciplines Melinda unfairly?",
+          "choices": [
+            "Mr. Freeman",
+            "Mr. Neck",
+            "Principal Principal",
+            "Ms. Keen"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What project dominates Melinda’s art class for most of the year?",
+          "choices": [
+            "Designing posters",
+            "Drawing and understanding a tree",
+            "Sculpting animals",
+            "Creating self-portraits"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Melinda usually communicate early in the novel?",
+          "choices": [
+            "She jokes constantly",
+            "She writes letters",
+            "She argues loudly",
+            "She stays mostly silent and withdrawn"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Melinda finally do near the end of the novel?",
+          "choices": [
+            "She runs away",
+            "She confronts her parents angrily",
+            "She transfers schools",
+            "She speaks out about her assault"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Melinda’s silence most strongly represent?",
+          "choices": [
+            "A lack of intelligence",
+            "The emotional impact of trauma and fear of being misunderstood",
+            "Indifference toward others",
+            "Defiance against school rules"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the tree such an important symbol throughout the novel?",
+          "choices": [
+            "It reflects Melinda’s damaged but slowly healing sense of self",
+            "It symbolizes school authority",
+            "It represents her love of nature only",
+            "It is simply an art assignment"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is highlighted by Melinda’s isolation at school?",
+          "choices": [
+            "The value of popularity",
+            "The importance of competition",
+            "The excitement of independence",
+            "The pain of being unheard and misunderstood"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Melinda struggle to trust adults?",
+          "choices": [
+            "She believes adults are always cruel",
+            "She fears they will not listen or will blame her",
+            "She wants complete independence",
+            "She dislikes authority figures"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does art help Melinda cope with her trauma?",
+          "choices": [
+            "It distracts her from schoolwork",
+            "It earns her popularity",
+            "It provides a safe way to express feelings she cannot yet say aloud",
+            "It replaces communication completely"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Rachel’s reaction to Melinda reveal about friendship?",
+          "choices": [
+            "Misunderstanding can damage relationships when truth is hidden",
+            "Popularity ensures happiness",
+            "Friends are always loyal no matter what",
+            "Arguments always strengthen bonds"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Andy Evans symbolize in the novel?",
+          "choices": [
+            "The presence of unchallenged violence and abuse",
+            "Teen rebellion",
+            "Authority figures",
+            "Peer pressure at school"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Melinda’s body react physically to stress?",
+          "choices": [
+            "She has a chronic disease",
+            "She is pretending to be ill",
+            "Trauma affects both mind and body",
+            "She wants attention"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is reinforced by Melinda’s gradual return to speaking?",
+          "choices": [
+            "Change happens instantly",
+            "Healing requires isolation",
+            "Silence is always safer",
+            "Finding one’s voice is a process that takes time and courage"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the school environment contribute to Melinda’s struggle?",
+          "choices": [
+            "It prioritizes rules and appearances over listening and understanding",
+            "It protects vulnerable students",
+            "It offers constant support",
+            "It encourages openness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Heather’s behavior suggest about identity?",
+          "choices": [
+            "Trying to reinvent oneself without honesty can lead to emptiness",
+            "Belonging requires conformity",
+            "New identities always succeed",
+            "Confidence comes from popularity"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Melinda fear being blamed for what happened?",
+          "choices": [
+            "She wants to protect Andy",
+            "Society often questions victims instead of perpetrators",
+            "She does not remember clearly",
+            "She believes she did something wrong"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What role does anger play in Melinda’s healing?",
+          "choices": [
+            "It causes her to isolate more",
+            "It destroys all progress",
+            "It helps her recognize injustice and regain self-worth",
+            "It replaces fear entirely"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Melinda’s view of herself change by the end?",
+          "choices": [
+            "She becomes popular",
+            "She forgets the past",
+            "She becomes emotionally numb",
+            "She begins to see herself as deserving of safety and voice"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which statement best captures a central theme of Speak?",
+          "choices": [
+            "School is the main source of trauma",
+            "Friendship solves every problem",
+            "Speaking the truth is painful but necessary for healing and justice",
+            "Silence is always the safest option"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does Anderson use short chapters and fragmented thoughts?",
+          "choices": [
+            "To mirror Melinda’s fractured emotional state",
+            "To avoid description",
+            "To speed up the plot",
+            "To simplify reading only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Melinda’s perception of school change over time?",
+          "choices": [
+            "It turns into a safe haven immediately",
+            "It remains unchanged",
+            "It shifts from overwhelming hostility to a place where she can reclaim control",
+            "It becomes more frightening"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Mr. Freeman’s teaching style important?",
+          "choices": [
+            "He enforces strict discipline",
+            "He focuses only on grades",
+            "He encourages individual expression rather than perfection",
+            "He ignores students’ feelings"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Anderson portray adult failure in the novel?",
+          "choices": [
+            "Adults are absent entirely",
+            "Adults often miss warning signs and fail to listen deeply",
+            "Adults are intentionally cruel",
+            "Adults fully understand everything"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Melinda retreat to her closet?",
+          "choices": [
+            "It gives her a sense of control and safety",
+            "She is hiding stolen items",
+            "She wants to avoid homework",
+            "She is planning to run away"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of Melinda’s nightmares?",
+          "choices": [
+            "They predict future events",
+            "They disappear quickly",
+            "They are exaggerated fears",
+            "They show how trauma resurfaces when suppressed"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the tennis team episode contribute to characterization?",
+          "choices": [
+            "It improves her popularity",
+            "It resolves her conflicts",
+            "It shows Melinda attempting engagement but still feeling disconnected",
+            "It proves she dislikes sports"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Melinda’s confrontation with Andy crucial?",
+          "choices": [
+            "It solves all her problems",
+            "It is an act of revenge",
+            "It represents reclaiming power and refusing silence",
+            "It is forced by teachers"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the novel build tension without traditional action scenes?",
+          "choices": [
+            "Through internal conflict and emotional stakes",
+            "Through romantic drama",
+            "Through constant violence",
+            "Through mystery clues"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Melinda’s evolving artwork show about growth?",
+          "choices": [
+            "Healing involves revision, failure, and persistence",
+            "Talent appears instantly",
+            "Art fixes trauma immediately",
+            "Growth is linear and easy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Rachel’s realization about Andy important?",
+          "choices": [
+            "It creates rivalry",
+            "It ends their friendship permanently",
+            "It shifts blame",
+            "It validates Melinda’s truth and breaks isolation"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does humor function in the novel?",
+          "choices": [
+            "It provides relief and shows Melinda’s intelligence despite pain",
+            "It trivializes trauma",
+            "It distracts from themes",
+            "It replaces seriousness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Melinda fear speaking even when she wants to?",
+          "choices": [
+            "She wants revenge",
+            "She dislikes attention",
+            "She forgets words",
+            "Fear and shame have conditioned her silence"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the ending resist a simple resolution?",
+          "choices": [
+            "It shows healing has begun but is not complete",
+            "It solves every conflict",
+            "It ends with punishment",
+            "It erases trauma"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What makes Speak a coming-of-age story?",
+          "choices": [
+            "She wins awards",
+            "She becomes popular",
+            "Melinda gains self-awareness, agency, and voice",
+            "She graduates"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Laurie Halse Anderson write Speak?",
+          "choices": [
+            "To criticize schools only",
+            "To write a mystery novel",
+            "To entertain without message",
+            "To give voice to survivors of sexual assault and challenge silence"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the purpose of centering the story on a teenage girl?",
+          "choices": [
+            "To avoid adult themes",
+            "To highlight how vulnerable voices are often ignored",
+            "To create romance",
+            "To appeal only to teens"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author avoid graphic description of the assault?",
+          "choices": [
+            "To shorten the book",
+            "To hide the truth",
+            "To confuse readers",
+            "To focus on emotional impact rather than sensational detail"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What message does the novel send about speaking up?",
+          "choices": [
+            "Speaking is difficult but essential for healing and justice",
+            "Speaking always fixes everything instantly",
+            "Silence protects victims",
+            "Only adults should speak"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include unsympathetic teachers like Mr. Neck?",
+          "choices": [
+            "To show school realism only",
+            "To critique systems that punish rather than listen",
+            "To balance positive adults",
+            "To create humor only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author’s purpose in using art as a motif?",
+          "choices": [
+            "To show alternative forms of expression when words fail",
+            "To symbolize rebellion",
+            "To promote art education",
+            "To replace dialogue"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Anderson depict peer cruelty as casual and common?",
+          "choices": [
+            "To show how normalized harm can deepen trauma",
+            "To make characters unlikeable",
+            "To excuse bullying",
+            "To exaggerate teen behavior"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the novel suggest about recovery from trauma?",
+          "choices": [
+            "Recovery happens alone",
+            "Recovery is gradual and requires support and self-advocacy",
+            "Recovery is impossible",
+            "Recovery is quick"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Melinda’s final act of speaking not public or dramatic?",
+          "choices": [
+            "To show fear remains",
+            "To avoid consequences",
+            "To emphasize personal truth over spectacle",
+            "To reduce impact"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What purpose does first-person narration serve?",
+          "choices": [
+            "It limits perspective accidentally",
+            "It speeds pacing",
+            "It immerses readers in Melinda’s inner world",
+            "It hides themes"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the author portray both helpful and harmful adults?",
+          "choices": [
+            "To show that systems are made of individuals with choices",
+            "To confuse readers",
+            "To blame all adults equally",
+            "To avoid responsibility"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What social issue is Speak primarily addressing?",
+          "choices": [
+            "Sexual assault and the silencing of victims",
+            "Teen romance",
+            "School funding",
+            "Academic pressure"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the novel challenge the idea of ‘normal’ teenage life?",
+          "choices": [
+            "To deny teen joy",
+            "To reveal unseen struggles behind everyday routines",
+            "To exaggerate drama",
+            "To criticize adolescence"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What responsibility does the novel place on readers?",
+          "choices": [
+            "To stay neutral",
+            "To listen, believe, and support those who speak up",
+            "To avoid difficult topics",
+            "To judge victims"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Overall, what is the author’s main purpose in Speak?",
+          "choices": [
+            "To write a tragedy without hope",
+            "To confront silence around trauma and empower readers to value truth and voice",
+            "To depict school life only",
+            "To argue against art classes"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

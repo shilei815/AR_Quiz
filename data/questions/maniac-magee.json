@@ -1,0 +1,630 @@
+{
+  "title": "Maniac Magee",
+  "author": "Jerry Spinelli",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Maniac Magee’s real name?",
+          "choices": [
+            "Jeffrey Lionel Magee",
+            "John Edward Magee",
+            "Michael Jeffrey Magee",
+            "Jeffrey Marcus Magee"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "In what town is the story set?",
+          "choices": [
+            "Two Mills",
+            "Three Rivers",
+            "Twin Oaks",
+            "Millstone"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happened to Jeffrey’s parents when he was a baby?",
+          "choices": [
+            "They moved overseas",
+            "They died in a trolley accident",
+            "They divorced and moved away",
+            "They were lost in a storm"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Before running away, with whom does Jeffrey live?",
+          "choices": [
+            "His grandparents",
+            "Aunt Dot and Uncle Dan",
+            "The Beales",
+            "The McNabs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Amanda Beale carry that catches Jeffrey’s attention?",
+          "choices": [
+            "A violin case",
+            "A suitcase full of books",
+            "A stack of baseball cards",
+            "A paint set"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What nickname do people give Jeffrey after his feats around town?",
+          "choices": [
+            "Speedy",
+            "Magee the Mighty",
+            "Maniac",
+            "Streak"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which pitcher does Maniac embarrass by hitting everything he throws?",
+          "choices": [
+            "Mars Bar Thompson",
+            "Earl Grayson",
+            "John McNab",
+            "George McNab"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What famous challenge does Maniac complete at Cobble’s Corner?",
+          "choices": [
+            "Climbs the water tower",
+            "Unties Cobble’s Knot",
+            "Wins a pie-eating contest",
+            "Runs a marathon"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What food is repeatedly associated with Maniac’s sweet tooth?",
+          "choices": [
+            "Butterscotch Krimpets",
+            "Cherry pie",
+            "Licorice whips",
+            "Chocolate bars"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "With which family does Maniac first find a home in the East End?",
+          "choices": [
+            "The McNabs",
+            "The Beales",
+            "The Finsterwalds",
+            "The Pickwells"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What are the names of the Beales’ young children who adore Maniac?",
+          "choices": [
+            "Hester and Lester",
+            "Russell and Piper",
+            "Ken and George",
+            "Arnold and Pete"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of the tough kid who initially bullies Maniac?",
+          "choices": [
+            "Mars Bar Thompson",
+            "Earl Grayson",
+            "Arnold Jones",
+            "George McNab"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where do Maniac and Grayson live together for a time?",
+          "choices": [
+            "At 728 Sycamore Street",
+            "In the band shell at the zoo",
+            "In the school gym",
+            "Over the A-Z Market"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What skill does Maniac help Grayson improve?",
+          "choices": [
+            "Pitching speed",
+            "Reading",
+            "Woodworking",
+            "Driving"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Grayson after their first Christmas together?",
+          "choices": [
+            "He moves to another state",
+            "He returns to baseball",
+            "He dies quietly, leaving Maniac alone again",
+            "He adopts Maniac legally"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What larger issue is highlighted by the East End/West End division of Two Mills?",
+          "choices": [
+            "Age differences in school",
+            "Economic inflation",
+            "Racial segregation and fear of the ‘other’",
+            "Sports team rivalries"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Maniac keep running instead of settling down at first?",
+          "choices": [
+            "He is training for races",
+            "Movement feels safer than belonging after repeated losses",
+            "He wants to explore new towns",
+            "He dislikes school rules"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Amanda’s lending Maniac a book suggest about her?",
+          "choices": [
+            "She is careless with her belongings",
+            "She recognizes his hunger for learning and treats him with trust and respect",
+            "She wants to impress classmates",
+            "She expects payment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Maniac leave the Beales’ house even though he loves them?",
+          "choices": [
+            "He’s bored",
+            "He wants to join a baseball team",
+            "He worries his presence draws hateful attention to the family",
+            "He has to move for work"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is implied by the town’s growing legends about Maniac?",
+          "choices": [
+            "People mistake kindness for weakness",
+            "Tall tales grow when a community tries to explain what it admires and fears",
+            "Adults never notice kids",
+            "Reading causes confusion"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do Russell and Piper McNab’s antics reveal?",
+          "choices": [
+            "They love school",
+            "They are products of neglect and prejudice, needing guidance and stability",
+            "They plan to move away",
+            "They dislike sports"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Mars Bar’s attitude toward Maniac begin to change?",
+          "choices": [
+            "He immediately becomes best friends",
+            "He respects Maniac’s courage and fairness, even if he won’t admit it at first",
+            "He ignores Maniac forever",
+            "He moves away"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Maniac eat with strangers and sleep outdoors at times?",
+          "choices": [
+            "He is avoiding homework",
+            "He seeks neutrality between divided neighborhoods and refuses to choose a side",
+            "He is training for camping trips",
+            "He wants attention"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is emphasized by Maniac teaching Grayson to read?",
+          "choices": [
+            "Sports over academics",
+            "Literacy as dignity, connection, and second chances",
+            "Competition in classrooms",
+            "Libraries are unnecessary"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the pranks and insults thrown at Maniac and the Beales indicate?",
+          "choices": [
+            "Friendly teasing",
+            "Deep-seated prejudice that hurts families",
+            "Normal school bullying only",
+            "A desire to recruit Maniac to a team"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Maniac insist Russell and Piper go to school?",
+          "choices": [
+            "He wants a reward",
+            "He believes routine and learning can steady kids drifting toward trouble",
+            "He wants to meet teachers",
+            "He plans to move into their house"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the trolley trestle rescue reveal about Mars Bar?",
+          "choices": [
+            "He is selfish",
+            "He is brave and capable of compassion beyond bravado",
+            "He wants fame",
+            "He dislikes his friends"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Maniac drawn to the perimeter of town—the tracks, the borders, the in-between places?",
+          "choices": [
+            "He likes trains",
+            "Those spaces mirror his outsider status and reluctance to claim a single home",
+            "He is afraid of crowds",
+            "He is mapping the town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by Maniac refusing to retaliate against insults?",
+          "choices": [
+            "He is weak",
+            "He chooses empathy and dignity over escalation",
+            "He does not understand the jokes",
+            "He wants adults to intervene"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Amanda’s defense of Maniac in conflicts communicate?",
+          "choices": [
+            "She likes arguments",
+            "Loyal friendship can challenge community bias and change minds",
+            "She wants attention in class",
+            "She plans to move"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does running function symbolically for Maniac?",
+          "choices": [
+            "It is just exercise",
+            "It represents freedom, escape, and the search for belonging without barriers",
+            "It keeps him from reading",
+            "It replaces friendships"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning lies in Cobble’s Knot?",
+          "choices": [
+            "It is a carnival trick",
+            "It symbolizes tangled divisions and the hope that patience and courage can loosen them",
+            "It hides treasure",
+            "It proves who is strongest"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the band shell home with Grayson so important?",
+          "choices": [
+            "It has great acoustics",
+            "It gives Maniac a season of ordinary love, routine, and shared stories—what he’s been missing",
+            "It is closer to school",
+            "It helps his running time"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel use tall-tale exaggeration (hyperbole)?",
+          "choices": [
+            "To mislead readers permanently",
+            "To magnify virtues like courage and kindness, turning Maniac into a legend that critiques real social problems",
+            "To replace character development",
+            "To mock serious topics"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Grayson’s death do to the narrative?",
+          "choices": [
+            "Ends the story",
+            "Resets Maniac’s grief and tests whether he will choose despair or keep seeking connection",
+            "Introduces a new sport",
+            "Shifts to another town"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the Beale household shape Maniac’s understanding of family?",
+          "choices": [
+            "It shows chores are most important",
+            "It shows family as laughter, reading, and everyday care, not just blood ties",
+            "It proves boys shouldn’t cook",
+            "It focuses on punishment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why are the McNabs’ bunker fantasies significant?",
+          "choices": [
+            "They like architecture",
+            "They expose fear-based prejudice and the danger of teaching hate to children",
+            "They prepare for a storm",
+            "They improve safety"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is implied when Maniac refuses to sleep in the Beales’ bed after vandalism?",
+          "choices": [
+            "He dislikes their house",
+            "He tries to protect them by removing the target he thinks he has become",
+            "He wants to camp",
+            "He wants to prank Mars Bar"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Amanda’s book suitcase operate as a motif?",
+          "choices": [
+            "It is heavy for jokes",
+            "Books represent voice, curiosity, and the power to define yourself beyond other people’s labels",
+            "It hides gifts",
+            "It is a travel symbol only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the rescue on the trolley trestle matter thematically?",
+          "choices": [
+            "It proves Russell can run fast",
+            "It bridges East and West through shared risk and care, challenging the town’s dividing myths",
+            "It shows the trestle is unsafe",
+            "It leads to a parade"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Maniac’s comfort with many doorsteps—Pickwells, Beales, others—suggest?",
+          "choices": [
+            "He wants free food",
+            "Community can be built across households; hospitality creates chosen family",
+            "He dislikes cooking",
+            "He avoids sleeping"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Mars Bar’s final friendship gesture affect the legend of Maniac?",
+          "choices": [
+            "It replaces Maniac in the story",
+            "It shows legends can change: the ‘toughest kid’ chooses respect, not rivalry",
+            "It ends the legend",
+            "It makes school boring"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Finsterwald’s backyard important early in the book?",
+          "choices": [
+            "It is pretty",
+            "The neighborhood’s fear around it shows how stories control behavior until someone breaks the spell",
+            "It belongs to the Beales",
+            "It has a secret pool"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper role do Russell and Piper play in Maniac’s arc?",
+          "choices": [
+            "Comic relief only",
+            "They force Maniac to mentor, pushing him toward responsibility and connection",
+            "They win him prizes",
+            "They replace Amanda"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Spinelli balance humor with serious topics?",
+          "choices": [
+            "He avoids seriousness",
+            "He uses playful narration to make difficult themes approachable, then lands emotional moments with clarity",
+            "He relies only on jokes",
+            "He ends conflicts quickly"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why does Spinelli tell the story in a tall-tale, legendary voice?",
+          "choices": [
+            "To brag about sports",
+            "To invite readers to see ordinary kindness as heroic and to examine community myths",
+            "To avoid realism",
+            "To target only athletes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why center the novel on a homeless boy who chooses doorsteps over shelters?",
+          "choices": [
+            "To stereotype kids",
+            "To question what ‘home’ means and show how belonging can be created through relationships",
+            "To promote running",
+            "To keep adults out of the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include both the Beales and the McNabs prominently?",
+          "choices": [
+            "To compare two schools",
+            "To contrast love-based and fear-based households and show how kids are shaped by each",
+            "To reduce other characters",
+            "To add sports scenes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does Grayson’s literacy storyline serve?",
+          "choices": [
+            "Comic filler",
+            "It honors lifelong learning and shows how teaching and being taught build mutual dignity",
+            "A sports montage",
+            "A detour from the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why have Maniac refuse to hate anyone, even bullies?",
+          "choices": [
+            "To make him unrealistic",
+            "To model radical empathy as a force that can interrupt cycles of contempt",
+            "To shorten conflicts",
+            "To avoid dialogue"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why present segregation through neighborhood boundaries instead of formal laws?",
+          "choices": [
+            "To simplify geography",
+            "To show how everyday habits and fears enforce divisions just as powerfully as written rules",
+            "To avoid history",
+            "To make mapping easier"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why use recurring objects (Krimpets, books, gloves) throughout?",
+          "choices": [
+            "Product placement",
+            "Motifs anchor emotional memory and track Maniac’s search for sweetness, voice, and belonging",
+            "Random details",
+            "To teach shopping"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Spinelli give Maniac superhuman-seeming feats?",
+          "choices": [
+            "For fantasy genre",
+            "To create a fable that magnifies character over physics, focusing on courage and compassion",
+            "To set up a superhero sequel",
+            "To confuse readers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Mars Bar given a meaningful arc from antagonist to ally?",
+          "choices": [
+            "To remove conflict",
+            "To demonstrate that people can change when seen and challenged with respect",
+            "To set up a spin-off",
+            "To make Maniac weaker"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include the humorous Pickwell dinner whistle scene?",
+          "choices": [
+            "To pad chapters",
+            "To celebrate inclusive community life that contrasts with division elsewhere",
+            "To show noise pollution",
+            "To introduce a new sport"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the novel avoid a simple ‘happily ever after’ ending?",
+          "choices": [
+            "To frustrate readers",
+            "To leave space for ongoing work of community healing and belonging rather than a single solution",
+            "To set up a sequel only",
+            "Because the author ran out of time"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the narrative interested in names and nicknames (Jeffrey, Maniac, Mars Bar)?",
+          "choices": [
+            "They sound funny",
+            "Names explore identity and how communities label or liberate people",
+            "They help with rhymes",
+            "They signal age"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of showing adults who change their minds (e.g., Amanda’s parents, the Pickwells)?",
+          "choices": [
+            "Adults never change",
+            "It models growth for readers of all ages and suggests communities can learn",
+            "It mocks adults",
+            "It shifts focus from kids"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why keep some events slightly exaggerated or mysterious (e.g., legends about feats)?",
+          "choices": [
+            "To hide plot holes",
+            "To sustain mythic tone and invite readers to debate what matters most—the truth of the heart over exact measurements",
+            "To confuse teachers",
+            "To teach measurement"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Spinelli write many short, vivid chapters?",
+          "choices": [
+            "Magazine serialization",
+            "To keep momentum for middle-grade readers while layering episodes that build a larger moral tapestry",
+            "To avoid description",
+            "To reduce vocabulary"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

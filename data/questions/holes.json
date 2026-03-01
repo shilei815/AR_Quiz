@@ -1,0 +1,430 @@
+{
+  "title": "Holes",
+  "author": "Louis Sachar",
+  "grade": "4th-5th Grade",
+  "lexile": "660L",
+  "arLevel": "4.6",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is the full name of the main character in Holes?",
+          "choices": [
+            "Stanley Yelnats",
+            "Hector Zeroni",
+            "Trout Walker",
+            "Sam Green"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where is Stanley sent after being accused of stealing shoes?",
+          "choices": [
+            "Camp Half-Blood",
+            "Camp Green Lake",
+            "Juvenile Jail",
+            "Camp Desert Sun"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is unusual about Camp Green Lake?",
+          "choices": [
+            "It is located in the mountains",
+            "It has no lake, only a dry desert",
+            "It is a prison for adults",
+            "It has a river running through it"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the boys at Camp Green Lake have to do every day?",
+          "choices": [
+            "Run laps around the desert",
+            "Dig a hole five feet deep and wide",
+            "Write essays about their crimes",
+            "Plant trees"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Stanley’s closest friend at Camp Green Lake?",
+          "choices": [
+            "X-Ray",
+            "Magnet",
+            "Zero",
+            "Squid"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Zero’s real name?",
+          "choices": [
+            "Hector Zeroni",
+            "Samuel Green",
+            "Trout Walker",
+            "Brian Johnson"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the Warden of Camp Green Lake especially interested in finding?",
+          "choices": [
+            "Gold",
+            "A buried treasure connected to Kissin’ Kate Barlow",
+            "Rare rocks",
+            "Fresh water"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What object belonging to Kate Barlow does Stanley find while digging?",
+          "choices": [
+            "A lipstick tube",
+            "A gold watch",
+            "A pair of shoes",
+            "A sheriff’s badge"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What crime did Stanley supposedly commit that sent him to camp?",
+          "choices": [
+            "Stealing onions",
+            "Stealing Clyde Livingston’s sneakers",
+            "Robbing a store",
+            "Breaking into a house"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What food do Stanley and Zero survive on while in the desert?",
+          "choices": [
+            "Cactus fruit",
+            "Wild berries",
+            "Onions from Sam’s old farm",
+            "Rabbits"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is shown through Stanley and Zero’s friendship?",
+          "choices": [
+            "That kindness and loyalty can help overcome hardship",
+            "That survival is impossible without money",
+            "That adults cannot be trusted",
+            "That winning is everything"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the dry lake symbolize?",
+          "choices": [
+            "Hopelessness and the passage of time",
+            "The wealth of the past",
+            "A place of healing",
+            "The power of water"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Stanley teaches Zero to read?",
+          "choices": [
+            "Because Zero wants to impress the Warden",
+            "Because literacy symbolizes empowerment and hope for change",
+            "Because Stanley needs help digging",
+            "Because it shortens their punishment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the family curse represent in the story?",
+          "choices": [
+            "The punishment of bad luck passed through generations",
+            "The importance of wealth",
+            "The need for food",
+            "The dangers of travel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel show the theme of justice?",
+          "choices": [
+            "By revealing how unfair systems can be overturned through truth and perseverance",
+            "By showing that luck always wins",
+            "By focusing only on Kate Barlow",
+            "By proving that the Warden is good"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why do the boys give each other nicknames at camp?",
+          "choices": [
+            "To hide their identities",
+            "To form bonds and create a sense of belonging in harsh conditions",
+            "To confuse the Warden",
+            "To avoid punishment"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can be inferred from Zero’s silence early in the book?",
+          "choices": [
+            "That he is shy but observant and smarter than others realize",
+            "That he doesn’t understand English",
+            "That he is unfriendly",
+            "That he is plotting against Stanley"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is reflected in Stanley’s physical transformation?",
+          "choices": [
+            "That struggle and perseverance can lead to growth",
+            "That only strong people survive",
+            "That exercise always solves problems",
+            "That size determines strength"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Stanley feel responsible for Zero?",
+          "choices": [
+            "Because Zero is his relative",
+            "Because Zero helped him when he was weak, and friendship demands loyalty",
+            "Because Mr. Sir told him to",
+            "Because Stanley owes him money"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message is sent when Stanley carries Zero up the mountain?",
+          "choices": [
+            "That breaking the curse requires compassion, sacrifice, and fulfilling a promise from the past",
+            "That mountains are magical",
+            "That friendship is meaningless",
+            "That Zero is weak"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the story of Kissin’ Kate Barlow connect to Stanley’s family?",
+          "choices": [
+            "Her treasure becomes tied to the Yelnats curse and their redemption",
+            "She curses Stanley directly",
+            "She is Stanley’s grandmother",
+            "She teaches Stanley to read"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the flashback to Elya Yelnats important?",
+          "choices": [
+            "It explains the origin of the Yelnats family curse",
+            "It introduces Zero",
+            "It explains why Stanley is sent to camp",
+            "It describes Texas history"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the Warden’s obsession with Kate Barlow’s treasure drive the plot?",
+          "choices": [
+            "It explains why the boys are forced to dig holes and provides the central mystery",
+            "It shows her kindness",
+            "It proves she is good",
+            "It distracts from Stanley"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it significant that Stanley and Zero find onions on the mountain?",
+          "choices": [
+            "Because onions symbolize healing and connect to Sam’s history",
+            "Because onions are magic",
+            "Because onions are money",
+            "Because onions scare snakes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does fate versus choice play in Holes?",
+          "choices": [
+            "It shows that while fate influences lives, choices ultimately determine character and redemption",
+            "It proves fate is stronger than choice",
+            "It proves choice is meaningless",
+            "It avoids the theme entirely"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Zero run away from camp?",
+          "choices": [
+            "Because he is mistreated and feels hopeless at camp",
+            "Because he wants to find Kate Barlow’s treasure",
+            "Because he is bored",
+            "Because Stanley tells him to"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Stanley’s character change throughout the story?",
+          "choices": [
+            "He grows from insecure and unlucky to confident, loyal, and brave",
+            "He becomes mean like the Warden",
+            "He becomes rich but not kind",
+            "He changes very little"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the discovery of the suitcase important?",
+          "choices": [
+            "It breaks the Yelnats curse and proves Stanley’s innocence",
+            "It belongs to Zero’s mother",
+            "It ends the Warden’s career",
+            "It shows Kate was kind"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the story balance past and present narratives?",
+          "choices": [
+            "By weaving together history and modern events to show the impact of family and justice",
+            "By focusing only on Zero",
+            "By focusing only on Kate Barlow",
+            "By ignoring Stanley"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Stanley’s story teach about resilience?",
+          "choices": [
+            "That resilience, friendship, and honesty can help overcome even unfair challenges",
+            "That resilience always fails",
+            "That resilience comes from luck only",
+            "That resilience is meaningless"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Louis Sachar likely write Holes with multiple timelines?",
+          "choices": [
+            "To show how past and present connect to shape justice and redemption",
+            "To confuse the reader",
+            "To make the book longer",
+            "To avoid focusing on Stanley"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson about justice does the novel suggest?",
+          "choices": [
+            "That justice may take time but can be achieved through truth and perseverance",
+            "That justice is impossible",
+            "That justice is random",
+            "That justice is only about wealth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why did the author create the character of Zero as Stanley’s partner?",
+          "choices": [
+            "To show how friendship, loyalty, and shared struggle lead to strength and redemption",
+            "To distract from Stanley",
+            "To make the story longer",
+            "To emphasize weakness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include humor in the book despite serious themes?",
+          "choices": [
+            "To balance the darker themes and keep the story engaging for young readers",
+            "To avoid teaching lessons",
+            "To confuse readers",
+            "To make the Warden likable"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the author achieve by connecting the curse to Stanley’s story?",
+          "choices": [
+            "He shows how family history influences the present but can be changed through courage and love",
+            "He proves curses are real",
+            "He proves fate cannot change",
+            "He shows Zero was wrong"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Stanley wins his freedom fairly?",
+          "choices": [
+            "Because it emphasizes justice, honesty, and the reward of perseverance",
+            "Because it proves the Warden was nice",
+            "Because it makes him rich instantly",
+            "Because it shows luck is everything"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does the desert setting serve in the novel?",
+          "choices": [
+            "It symbolizes hardship, emptiness, and the search for truth",
+            "It represents abundance",
+            "It distracts from Stanley",
+            "It proves luck is random"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the ending important when Stanley and Zero leave camp?",
+          "choices": [
+            "It shows justice is restored and friendship leads to freedom",
+            "It proves they were lucky",
+            "It shows camp is easy",
+            "It proves curses always last"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall purpose does the novel serve for readers?",
+          "choices": [
+            "To inspire hope, resilience, and the belief that justice and friendship can overcome hardship",
+            "To teach history",
+            "To warn kids not to dig holes",
+            "To discourage kindness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why has Holes remained a popular book for middle schoolers?",
+          "choices": [
+            "Because it combines mystery, humor, history, and powerful themes of justice and friendship",
+            "Because it avoids lessons",
+            "Because it is short",
+            "Because it focuses only on digging"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

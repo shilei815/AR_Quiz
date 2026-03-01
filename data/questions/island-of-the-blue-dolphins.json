@@ -1,0 +1,430 @@
+{
+  "title": "Island of the Blue Dolphins",
+  "author": "Scott O'Dell",
+  "grade": "4th-5th Grade",
+  "lexile": "1000L",
+  "arLevel": "5.4",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character and narrator of the story?",
+          "choices": [
+            "Tutok",
+            "Karana",
+            "Ramo",
+            "Chief Chowig"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does the story take place?",
+          "choices": [
+            "A desert village",
+            "An island off the coast of California",
+            "A mountain valley",
+            "A ship crossing the ocean"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Karana’s brother’s name?",
+          "choices": [
+            "Rontu",
+            "Mando",
+            "Ramo",
+            "Kimki"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What happens to Chief Chowig during the Aleut visit?",
+          "choices": [
+            "He makes peace with them",
+            "He is killed in battle",
+            "He travels away with them",
+            "He becomes their ally"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Ramo left behind when the ship departs?",
+          "choices": [
+            "He runs back to get his spear",
+            "He refuses to leave the island",
+            "He is too sick to travel",
+            "He hides from the others"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What tragic event happens to Ramo soon after being left behind?",
+          "choices": [
+            "He drowns in the ocean",
+            "He is killed by wild dogs",
+            "He gets lost forever",
+            "He leaves on another boat"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Karana build to survive alone?",
+          "choices": [
+            "A house of whale bones and a fence of tusks",
+            "A tent of cloth",
+            "A cabin of bricks",
+            "A shelter of reeds"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What animal does Karana tame and befriend, naming him Rontu?",
+          "choices": [
+            "A wolf",
+            "A sea otter",
+            "A wild dog (the leader of the pack)",
+            "A seal"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What name does Karana give to the dog Rontu’s son?",
+          "choices": [
+            "Rontu-Aru",
+            "Seal",
+            "Won-a-Tai",
+            "Lobo"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who is Tutok in the story?",
+          "choices": [
+            "A young Aleut girl who befriends Karana",
+            "Karana’s cousin from another tribe",
+            "The leader of the dogs",
+            "A sea hunter who lives nearby"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is shown through Karana’s survival skills on the island?",
+          "choices": [
+            "That humans are always stronger than animals",
+            "That independence, courage, and adaptability are necessary in hardship",
+            "That islands are safer than the mainland",
+            "That working alone is always better than community"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Karana refuse to kill sea otters even though others hunt them?",
+          "choices": [
+            "She wants to keep them as pets",
+            "She admires their playfulness and recognizes the importance of respecting nature",
+            "She is afraid of water",
+            "She thinks they taste bad"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Karana’s friendship with Tutok reveal?",
+          "choices": [
+            "That enemies can never be trusted",
+            "That friendship and compassion can exist across cultures and differences",
+            "That Aleuts plan to conquer the island",
+            "That Karana is easily tricked"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lesson does Karana learn after taming Rontu?",
+          "choices": [
+            "That companionship can ease loneliness and transform enemies into friends",
+            "That wild dogs cannot be trusted",
+            "That animals should only be feared",
+            "That taming animals is impossible"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is revealed by Karana’s decision not to use weapons against humans again?",
+          "choices": [
+            "She wants to focus on hunting",
+            "She has grown wiser, valuing peace over revenge",
+            "She prefers fishing to fighting",
+            "She loses interest in survival"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Karana’s relationship with the sea so important?",
+          "choices": [
+            "It provides a barrier to keep her safe",
+            "It symbolizes both danger and connection, reminding her of loss but also life",
+            "She dislikes the sea",
+            "It is her only way to talk to others"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Karana destroy the weapons she made?",
+          "choices": [
+            "She is afraid the Aleuts will steal them",
+            "She decides that living in peace is more important than fighting",
+            "She wants to use only her hands",
+            "She has too many already"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Karana’s care for animals show about her?",
+          "choices": [
+            "That she is weak",
+            "That she respects life and seeks companionship where she can find it",
+            "That she depends only on hunting",
+            "That she avoids responsibility"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is supported by Karana’s patience and persistence?",
+          "choices": [
+            "That quick decisions always solve problems",
+            "That endurance and steady effort bring survival and growth",
+            "That luck matters more than choices",
+            "That survival is impossible"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Karana’s fear of Aleuts returning symbolize?",
+          "choices": [
+            "Her fear of storms",
+            "The trauma of past conflict and the danger of losing what she built",
+            "Her dislike of visitors",
+            "Her wish to leave the island"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Karana show growth from grief to resilience?",
+          "choices": [
+            "By refusing to eat",
+            "By learning to survive and finding companionship through animals and memories",
+            "By isolating herself completely",
+            "By waiting for others to save her"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the significance of Karana’s decision to build a home of whale bones?",
+          "choices": [
+            "It shows her creativity and ability to use what is available",
+            "It was the tradition of her tribe",
+            "It proves she dislikes wood",
+            "It is just for decoration"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author use description of the island’s natural world?",
+          "choices": [
+            "To slow the story",
+            "To create a vivid backdrop and highlight Karana’s deep connection with her environment",
+            "To distract from Karana’s struggles",
+            "To teach geography lessons"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Rontu’s death an important moment?",
+          "choices": [
+            "It shows Karana’s lack of care",
+            "It is the end of companionship and forces Karana to rely again on her strength",
+            "It makes Karana decide to leave the island",
+            "It causes a fight with the Aleuts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning can be seen in Karana’s relationship with the sea otters?",
+          "choices": [
+            "They remind her of childhood games",
+            "They reflect harmony with nature and her rejection of wasteful hunting",
+            "They symbolize danger",
+            "They teach her how to fish"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Karana’s time alone affect her understanding of community?",
+          "choices": [
+            "She forgets about people completely",
+            "She learns that while solitude builds strength, community and connection are deeply missed",
+            "She prefers animals to people always",
+            "She decides she will never speak again"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What role does memory of her family play in Karana’s survival?",
+          "choices": [
+            "She avoids remembering them",
+            "Their memory gives her purpose and strength to continue",
+            "It makes her hopeless",
+            "It confuses her"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Karana’s friendship with Tutok significant?",
+          "choices": [
+            "It shows that trust and friendship can exist even between supposed enemies",
+            "It proves Karana wants to join the Aleuts",
+            "It means Karana will leave the island",
+            "It ends her bond with animals"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of Karana’s decision to spare the wounded Aleut girl?",
+          "choices": [
+            "It shows mercy and growth, valuing compassion over vengeance",
+            "It shows she is afraid of fighting",
+            "It reveals she wants to be captured",
+            "It shows she dislikes the island"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Karana’s survival for so many years alone demonstrate?",
+          "choices": [
+            "That isolation is easy",
+            "That determination, courage, and respect for nature can sustain life",
+            "That survival is only due to luck",
+            "That help always arrives quickly"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Scott O’Dell likely choose to base this novel on a true story of a Native American girl?",
+          "choices": [
+            "To connect history and fiction, teaching resilience through a compelling narrative",
+            "To avoid creating characters",
+            "To make the story shorter",
+            "To focus only on animals"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s use of first-person narration shape the novel?",
+          "choices": [
+            "It makes the story more personal, letting readers feel Karana’s emotions and struggles directly",
+            "It hides Karana’s emotions",
+            "It keeps readers distant",
+            "It prevents descriptions of nature"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author emphasize Karana’s relationship with animals?",
+          "choices": [
+            "To show them only as food",
+            "To reveal themes of companionship, respect, and harmony with nature",
+            "To add unnecessary details",
+            "To make the story humorous"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What effect is created by describing the island in detail?",
+          "choices": [
+            "It bores the reader",
+            "It immerses readers in Karana’s world and underscores survival against beauty and hardship",
+            "It avoids plot development",
+            "It shortens the story"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include Aleut hunters in the story?",
+          "choices": [
+            "To introduce conflict and highlight themes of cultural clash, survival, and forgiveness",
+            "To show they were friendly visitors",
+            "To avoid describing Karana’s life",
+            "To lengthen the novel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does O’Dell balance hardship with hope in the novel?",
+          "choices": [
+            "By showing that even in tragedy, love, resilience, and connection bring meaning and endurance",
+            "By removing all challenges",
+            "By focusing only on sadness",
+            "By ignoring Karana’s growth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the author have chosen a young female protagonist?",
+          "choices": [
+            "To make survival stories appealing only to girls",
+            "To highlight strength and courage where it was less expected, breaking stereotypes",
+            "To shorten the plot",
+            "To avoid describing battles"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the purpose of showing Karana making peace with her environment?",
+          "choices": [
+            "To demonstrate that respect and harmony with nature are central to survival and meaning",
+            "To avoid writing about humans",
+            "To end the book faster",
+            "To criticize her culture"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s style of simple, clear language help the story?",
+          "choices": [
+            "It makes the book confusing",
+            "It allows younger readers to access deep themes of survival and hope",
+            "It removes all emotion",
+            "It avoids showing character growth"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end the story with Karana being rescued?",
+          "choices": [
+            "To show that resilience has limits, but hope and survival can sustain until connection with others returns",
+            "To make the ending unrealistic",
+            "To ignore her survival skills",
+            "To avoid finishing the novel"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

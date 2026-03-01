@@ -1,0 +1,430 @@
+{
+  "title": "Bridge to Terabithia",
+  "author": "Katherine Paterson",
+  "grade": "4th-5th Grade",
+  "lexile": "810L",
+  "arLevel": "4.6",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is the name of the main character in Bridge to Terabithia?",
+          "choices": [
+            "Jesse Aarons",
+            "Leslie Burke",
+            "Jack Aarons",
+            "Gary Fulcher"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What hobby does Jess secretly enjoy?",
+          "choices": [
+            "Reading poetry",
+            "Running",
+            "Drawing and painting",
+            "Building forts"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who becomes Jess’s best friend?",
+          "choices": [
+            "Gary Fulcher",
+            "Janice Avery",
+            "Leslie Burke",
+            "May Belle"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What do Jess and Leslie create together in the woods?",
+          "choices": [
+            "A treehouse",
+            "A magical kingdom called Terabithia",
+            "A secret tunnel",
+            "A racing track"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do Jess and Leslie enter Terabithia?",
+          "choices": [
+            "By swinging on a rope across a creek",
+            "By walking down a secret trail",
+            "By climbing a tree",
+            "By crawling through a tunnel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Jess’s younger sister who admires him?",
+          "choices": [
+            "Ellie",
+            "May Belle",
+            "Brenda",
+            "Joyce Ann"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What subject does Miss Edmunds teach?",
+          "choices": [
+            "Math",
+            "English",
+            "Music",
+            "Art"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where does Miss Edmunds take Jess on a special trip?",
+          "choices": [
+            "The circus",
+            "The zoo",
+            "An art museum in Washington, D.C.",
+            "A concert"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What tragic event happens to Leslie?",
+          "choices": [
+            "She drowns while trying to cross the creek to Terabithia",
+            "She runs away",
+            "She moves to another state",
+            "She is injured in a car accident"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Jess build at the end of the story to honor Leslie?",
+          "choices": [
+            "A new treehouse",
+            "A wooden bridge to Terabithia",
+            "A garden of flowers",
+            "A shrine of drawings"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is revealed through Jess and Leslie’s friendship?",
+          "choices": [
+            "The importance of popularity",
+            "The power of imagination and acceptance",
+            "The dangers of the forest",
+            "The struggle for survival"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Jess drawn to Leslie despite her differences?",
+          "choices": [
+            "Because she is wealthy",
+            "Because she is creative, fearless, and encourages him to dream",
+            "Because she is popular",
+            "Because she helps him win races"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Terabithia symbolize in the story?",
+          "choices": [
+            "A place to hide from bullies",
+            "A magical escape where Jess and Leslie’s imagination can thrive",
+            "A dangerous forest",
+            "A sports training ground"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Jess’s guilt after Leslie’s death reveal about him?",
+          "choices": [
+            "He feels responsible for not inviting her along to the museum",
+            "He is angry at Leslie",
+            "He wishes he never met her",
+            "He does not miss her"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Jess share Terabithia with May Belle at the end?",
+          "choices": [
+            "To pass on the legacy of imagination and keep Leslie’s spirit alive",
+            "To make May Belle happy",
+            "Because he is bored",
+            "Because May Belle demanded it"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme does Leslie’s death emphasize most strongly?",
+          "choices": [
+            "The fragility of life and the importance of cherishing relationships",
+            "The need to move to the city",
+            "The joy of winning races",
+            "The sadness of losing a toy"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why do Jess’s parents often overlook his artistic talent?",
+          "choices": [
+            "They think art is less important than chores and hard work",
+            "They cannot see his drawings",
+            "They prefer sports",
+            "They want him to be a musician"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Jess learn about courage by the end?",
+          "choices": [
+            "That courage means facing fear, grief, and responsibilities with love",
+            "That courage means avoiding sadness",
+            "That courage comes only from being strong",
+            "That courage means fighting bullies"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Leslie’s character so important to Jess’s development?",
+          "choices": [
+            "She challenges his worldview, inspires creativity, and helps him grow emotionally",
+            "She teaches him math",
+            "She makes him rich",
+            "She helps him fight bullies physically"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is shown when Jess finally accepts Leslie’s death?",
+          "choices": [
+            "Healing and moving forward while keeping memories alive",
+            "Forgetting about the past",
+            "Avoiding sadness forever",
+            "Pretending Terabithia never existed"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the rope swing symbolize both adventure and risk?",
+          "choices": [
+            "It provides excitement but also leads to Leslie’s accident",
+            "It makes Jess popular",
+            "It teaches Jess to be an athlete",
+            "It gives May Belle confidence"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Jess admire Miss Edmunds so much?",
+          "choices": [
+            "Because she values creativity and encourages his artistic side",
+            "Because she lets him skip school",
+            "Because she gives him money",
+            "Because she takes him shopping"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does bullying play in Jess’s growth?",
+          "choices": [
+            "It makes him afraid forever",
+            "It forces him to rely on Leslie and their friendship for strength",
+            "It helps him become popular",
+            "It makes him dislike school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Jess feel conflicted about spending time with Leslie instead of his classmates?",
+          "choices": [
+            "Because he worries about being teased, but he values Leslie’s friendship more",
+            "Because he wants to be popular",
+            "Because he dislikes her",
+            "Because she is younger"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do Jess’s responsibilities at home shape his character?",
+          "choices": [
+            "They make him hardworking and responsible, though often underappreciated",
+            "They make him rebellious",
+            "They make him lazy",
+            "They make him careless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Jess’s invitation to the museum significant?",
+          "choices": [
+            "Because it is the only time he feels special and recognized by an adult",
+            "Because it proves he is rich",
+            "Because he wants to leave Leslie behind",
+            "Because he dislikes home"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the story explore gender roles through Jess and Leslie?",
+          "choices": [
+            "By showing Leslie’s strength and creativity challenging traditional stereotypes, while Jess learns sensitivity and courage",
+            "By ignoring gender entirely",
+            "By making Jess stronger than Leslie",
+            "By making Leslie timid"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Jess’s anger turn to grief after Leslie’s death?",
+          "choices": [
+            "Because he realizes anger is part of denial, and grief helps him heal",
+            "Because he wants revenge",
+            "Because he blames May Belle",
+            "Because he dislikes Miss Edmunds"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the bridge symbolize in the story’s ending?",
+          "choices": [
+            "Jess’s acceptance of loss and his step toward maturity and healing",
+            "A shortcut to school",
+            "A new toy",
+            "The end of Terabithia"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does May Belle’s role at the end show Jess’s growth?",
+          "choices": [
+            "He becomes a protector and guide, just as Leslie had been for him",
+            "He ignores her",
+            "He lets her take over Terabithia alone",
+            "He blames her for Leslie’s death"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Katherine Paterson write Bridge to Terabithia?",
+          "choices": [
+            "To explore friendship, imagination, and coping with grief",
+            "To describe how to build a treehouse",
+            "To encourage kids to avoid forests",
+            "To focus only on school life"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does Terabithia serve in the novel?",
+          "choices": [
+            "It acts as a metaphorical space for imagination, courage, and friendship",
+            "It is just a playground",
+            "It is only a dangerous forest",
+            "It is a real kingdom"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include Leslie’s tragic death in a children’s book?",
+          "choices": [
+            "To teach readers about grief, resilience, and the reality of loss",
+            "To scare children",
+            "To avoid finishing the story",
+            "To make Jess leave school"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why use Jess as the narrator instead of Leslie?",
+          "choices": [
+            "So readers can witness growth, grief, and healing from his perspective",
+            "Because Leslie is unimportant",
+            "Because Jess is older",
+            "Because May Belle prefers Jess"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author contrast Jess’s poor family with Leslie’s wealthy one?",
+          "choices": [
+            "To highlight class differences and show that true friendship transcends wealth",
+            "To show Jess is jealous",
+            "To prove money makes friends",
+            "To avoid focusing on imagination"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the book teach about imagination?",
+          "choices": [
+            "That imagination can provide comfort, courage, and a way to face challenges",
+            "That imagination is useless",
+            "That imagination is only for children",
+            "That imagination distracts from work"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the novel end with Jess sharing Terabithia with May Belle?",
+          "choices": [
+            "To show the healing power of passing on imagination and love",
+            "To prove May Belle is bossy",
+            "To make May Belle happy",
+            "To end the story quickly"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message about loss does the book give young readers?",
+          "choices": [
+            "That loss is painful but healing and growth are possible through love and memory",
+            "That loss should be ignored",
+            "That loss never heals",
+            "That loss is punishment"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Paterson use both humor and sadness in the novel?",
+          "choices": [
+            "To balance real emotions and make the story relatable and meaningful",
+            "To confuse readers",
+            "To make the book longer",
+            "To avoid themes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall purpose does Bridge to Terabithia serve?",
+          "choices": [
+            "To inspire empathy, imagination, and resilience in facing both joy and sorrow",
+            "To explain art skills",
+            "To encourage running races",
+            "To show forest adventures"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

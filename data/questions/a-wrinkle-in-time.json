@@ -1,0 +1,430 @@
+{
+  "title": "A Wrinkle in Time",
+  "author": "Madeleine L'Engle",
+  "grade": "4th-5th Grade",
+  "lexile": "740L",
+  "arLevel": "4.7",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Meg Murry’s full first name?",
+          "choices": [
+            "Megan",
+            "Margaret",
+            "Megara",
+            "Marge"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which siblings travel with Meg on the main adventure?",
+          "choices": [
+            "Sandy and Dennys",
+            "Charles Wallace",
+            "Polly and Andrew",
+            "Calvin and Sandy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the friend from school who joins Meg and Charles Wallace?",
+          "choices": [
+            "Calvin O'Keefe",
+            "Zachary Gray",
+            "Adam Eddington",
+            "Tommy Murry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What are the names of the three mysterious women who guide the children?",
+          "choices": [
+            "Mrs. Who, Mrs. Which, Mrs. Whatsit",
+            "Mrs. This, Mrs. That, Mrs. Other",
+            "Mrs. Light, Mrs. Star, Mrs. Dark",
+            "Mrs. Time, Mrs. Space, Mrs. Mind"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a 'tesseract' in the novel?",
+          "choices": [
+            "A folding of space and time that allows instant travel",
+            "A device that controls the weather",
+            "A crystal used for communication",
+            "A code word for the planet Camazotz"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of the dark force threatening the universe?",
+          "choices": [
+            "The Shadow",
+            "IT",
+            "The Black Thing",
+            "The Echo"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "On which planet do Meg and the others meet Aunt Beast?",
+          "choices": [
+            "Uriel",
+            "Ixchel",
+            "Camazotz",
+            "Mars"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is imprisoned on Camazotz and must be rescued?",
+          "choices": [
+            "Calvin’s father",
+            "Meg’s mother",
+            "Mr. Murry",
+            "Mrs. Whatsit"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is unusual about the children playing ball on Camazotz?",
+          "choices": [
+            "They all play in perfect rhythm at the exact same time",
+            "They hover above the ground",
+            "They turn invisible every minute",
+            "They speak in riddles"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which character communicates using quotations from famous texts?",
+          "choices": [
+            "Mrs. Which",
+            "Mrs. Whatsit",
+            "Mrs. Who",
+            "Aunt Beast"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why is Meg often angry and frustrated at the beginning of the novel?",
+          "choices": [
+            "She dislikes her family and wants to run away",
+            "She struggles with feeling different and misunderstood while worrying about her missing father",
+            "She wants to be the most popular student at school",
+            "She thinks science is boring"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Charles Wallace’s unusual awareness suggest about his character?",
+          "choices": [
+            "He is a telepathic prodigy sensing emotions and intentions beyond normal understanding",
+            "He is pretending to be smart",
+            "He has memorized everyone’s routines",
+            "He reads secret diaries"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is emphasized when the three Mrs. W’s show the children stars fighting the Black Thing?",
+          "choices": [
+            "War is inevitable",
+            "Goodness, sacrifice, and love resist evil",
+            "Art has no power",
+            "Only adults win battles"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is conformity on Camazotz portrayed as dangerous?",
+          "choices": [
+            "Synchronized games are boring",
+            "Absolute sameness erases individuality, freedom, and love",
+            "It prevents science progress",
+            "It lowers taxes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Meg’s struggle with school symbolize?",
+          "choices": [
+            "Her laziness",
+            "Her need to see her differences as strengths not flaws defined by rigid systems",
+            "Her dislike of teachers",
+            "Her plan to drop out"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Mrs. Whatsit’s transformation matter?",
+          "choices": [
+            "Shows she is a villain",
+            "Shows beauty and power can be hidden behind ordinary appearances",
+            "Shows physics is fake",
+            "Frightens the kids"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Calvin’s background contrast with Meg’s?",
+          "choices": [
+            "He is rich",
+            "He feels unseen at home, highlighting the need for chosen belonging",
+            "He hates reading",
+            "He dislikes friendship"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Meg return alone for Charles Wallace?",
+          "choices": [
+            "She wants glory",
+            "Love compels her to act despite fear",
+            "She is ordered to",
+            "She wants revenge"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is IT effective?",
+          "choices": [
+            "Entertainment",
+            "Removing free will for shallow safety",
+            "Gifts",
+            "Magic"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What do the children have IT does not?",
+          "choices": [
+            "Weapons",
+            "Technology",
+            "Love freely chosen",
+            "Perfect logic"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does L’Engle use science within a fantasy?",
+          "choices": [
+            "As trivia",
+            "To explore wonder and moral choice through imagination and reason together",
+            "To reject magic",
+            "To remove tension"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Meg succeed over IT?",
+          "choices": [
+            "She is strongest",
+            "Her stubborn, fierce love resists IT’s logic",
+            "She has a weapon",
+            "She memorized spells"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Mr. Murry limited after rescuing?",
+          "choices": [
+            "Proof he is weak",
+            "Shows adults cannot fix everything — children’s choices matter too",
+            "He regrets rescuing",
+            "He is secretly IT"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Aunt Beast help Meg?",
+          "choices": [
+            "Magic potion",
+            "Non‑visual comfort teaches Meg to trust love beyond appearances",
+            "She hides Meg",
+            "She trains her"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Camazotz show?",
+          "choices": [
+            "Home safety",
+            "Uniformity destroys freedom and identity",
+            "Perfect fairness",
+            "Future Earth"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Mrs. Which’s voice strange?",
+          "choices": [
+            "She whispers",
+            "She struggles to materialize fully, showing dimensional distance",
+            "She is shy",
+            "Spelling error"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Charles’s possession important?",
+          "choices": [
+            "Removes him",
+            "Makes rescue personal and morally complex",
+            "He joins villains",
+            "IT is bored"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why use quotations through Mrs. Who?",
+          "choices": [
+            "Padding",
+            "Links the children to worldwide wisdom across time",
+            "Confusion",
+            "Secret codes"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Meg angry at her father on Ixchel?",
+          "choices": [
+            "She hates him",
+            "Shows real grief when heroes fail and she must grow",
+            "She wants to leave",
+            "She prefers IT"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why a dark and stormy night?",
+          "choices": [
+            "Cliché joke",
+            "Sets emotional turbulence and foreshadows cosmic conflict",
+            "Weather note",
+            "Coincidence"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why center Meg as awkward and angry?",
+          "choices": [
+            "To mock her",
+            "To show difference can become strength guided by love",
+            "To punish her",
+            "To shorten plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why blend science and faith?",
+          "choices": [
+            "Confuse readers",
+            "Show truth can include reason + wonder",
+            "Avoid plot",
+            "Mock religion"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is love the power against IT?",
+          "choices": [
+            "Coincidence",
+            "Love honors dignity and cannot be forced",
+            "Luck",
+            "Fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message about individuality?",
+          "choices": [
+            "Sameness = safety",
+            "Difference = danger",
+            "Communities need uniqueness not forced sameness",
+            "Rules are evil"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why not give full instructions to kids?",
+          "choices": [
+            "Delay plot",
+            "Let them grow through real choices",
+            "Hide answers",
+            "Avoid clarity"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is a scientist father missing?",
+          "choices": [
+            "Science = bad",
+            "Exploration requires wisdom + love",
+            "Punishment",
+            "He is lazy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end quickly after rescue?",
+          "choices": [
+            "Rushed",
+            "Shows home + love are the point after cosmic trials",
+            "Secret sequel",
+            "Printer issue"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How are flaws treated?",
+          "choices": [
+            "Erase them",
+            "Redeemed into strengths with love and purpose",
+            "Punish them",
+            "Mock them"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose for young readers?",
+          "choices": [
+            "Avoid fear",
+            "Model resilience and hope against dark forces",
+            "Sell sequels",
+            "Discourage thought"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why Mrs. Who quoting cultures?",
+          "choices": [
+            "Padding",
+            "Celebrate shared human wisdom",
+            "Comedic only",
+            "Confuse plot"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

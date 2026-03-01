@@ -1,0 +1,430 @@
+{
+  "title": "From the Mixed-Up Files of Mrs. Basil E. Frankweiler",
+  "author": "E.L. Konigsburg",
+  "grade": "4th-5th Grade",
+  "lexile": "700L",
+  "arLevel": "4.7",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who are the two main characters in the story?",
+          "choices": [
+            "Claudia and Jamie Kincaid",
+            "Susan and Peter",
+            "Claudia and Michael",
+            "Jamie and Claudia Frankweiler"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where do Claudia and Jamie decide to run away to?",
+          "choices": [
+            "The New York Public Library",
+            "The Metropolitan Museum of Art",
+            "Central Park",
+            "The Empire State Building"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do Claudia and Jamie travel to New York City?",
+          "choices": [
+            "They ride their bicycles",
+            "They hitchhike with strangers",
+            "They take a school bus",
+            "They take a commuter train"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How do Claudia and Jamie avoid being discovered at night in the museum?",
+          "choices": [
+            "They hide in the attic",
+            "They sleep in the museum’s bathrooms",
+            "They hide in exhibit displays and sleep in antique beds",
+            "They lock themselves in closets"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What object becomes the central mystery of the story?",
+          "choices": [
+            "A diamond necklace",
+            "A marble statue of an angel",
+            "An ancient manuscript",
+            "A golden crown"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who do Claudia and Jamie seek out to solve the mystery of the angel statue?",
+          "choices": [
+            "A famous detective",
+            "Mrs. Basil E. Frankweiler",
+            "The museum director",
+            "The mayor of New York"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What relation are Claudia and Jamie to each other?",
+          "choices": [
+            "They are cousins",
+            "They are brother and sister",
+            "They are neighbors",
+            "They are friends from school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do Claudia and Jamie pay for food during their adventure?",
+          "choices": [
+            "They use Jamie’s savings and frugal spending habits",
+            "They steal from stores",
+            "They sell trinkets on the street",
+            "They use money found in the museum"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Claudia hope to gain by running away?",
+          "choices": [
+            "To escape her chores and feel important",
+            "To become rich and famous",
+            "To find her lost pet",
+            "To learn how to be an artist"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is Mrs. Basil E. Frankweiler’s role in the story?",
+          "choices": [
+            "She is the children’s grandmother",
+            "She is the museum guard",
+            "She owns the mixed-up files that hold the secret of the statue",
+            "She is Claudia’s teacher"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Claudia choose to bring Jamie with her instead of another sibling?",
+          "choices": [
+            "He is the youngest",
+            "He is the most adventurous",
+            "He is good with money and can help fund their trip",
+            "He is the only one who agrees"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is illustrated by the children hiding in the museum?",
+          "choices": [
+            "The importance of family chores",
+            "The thrill of independence and self-discovery",
+            "The dangers of New York City",
+            "The value of secrecy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can readers infer about Claudia’s personality from her plan to run away?",
+          "choices": [
+            "She is reckless and careless",
+            "She is organized, determined, and searching for meaning in her life",
+            "She dislikes her brother",
+            "She prefers the outdoors"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is reflected in Claudia’s desire to solve the mystery of the angel statue?",
+          "choices": [
+            "The need for recognition and self-worth",
+            "The dangers of art",
+            "The problem of wealth",
+            "The conflict between adults and children"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Jamie enjoy the adventure more than Claudia at times?",
+          "choices": [
+            "He is carefree, thrifty, and finds humor in situations",
+            "He wants to be famous",
+            "He is less intelligent than Claudia",
+            "He is planning to leave early"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Claudia’s persistence in solving the mystery symbolize?",
+          "choices": [
+            "Her need for closure and transformation before she can return home",
+            "Her dislike of her family",
+            "Her boredom with the museum",
+            "Her plan to become rich"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can readers infer about Mrs. Frankweiler’s personality from her interactions with Claudia and Jamie?",
+          "choices": [
+            "She is secretive yet kind, enjoying games of knowledge and control",
+            "She is cruel and dismissive",
+            "She is fearful of strangers",
+            "She is indifferent to art"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is revealed through Claudia’s search for importance?",
+          "choices": [
+            "Children always disobey rules",
+            "True importance comes from experiences and knowledge rather than recognition alone",
+            "Money solves all problems",
+            "Art is meaningless"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is it important that Jamie balances Claudia’s seriousness with humor?",
+          "choices": [
+            "It makes the story boring",
+            "It creates conflict",
+            "It provides balance and shows how teamwork strengthens their adventure",
+            "It makes Claudia quit the plan"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is symbolized by the mixed-up files of Mrs. Basil E. Frankweiler?",
+          "choices": [
+            "The confusion of the museum",
+            "The richness of secrets, hidden knowledge, and discovery",
+            "The rules of the library",
+            "The chores at home"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does running away to the museum change Claudia’s view of herself?",
+          "choices": [
+            "She feels more important and begins to understand her own independence",
+            "She becomes careless and angry",
+            "She regrets leaving immediately",
+            "She feels unnoticed"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of the children’s careful budgeting during the adventure?",
+          "choices": [
+            "It highlights Jamie’s skill and the importance of resourcefulness in independence",
+            "It proves that money is unimportant",
+            "It shows Claudia dislikes money",
+            "It is only mentioned once"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is solving the statue’s mystery so important to Claudia?",
+          "choices": [
+            "She needs to prove her intelligence to her classmates",
+            "She wants to return home changed, with a sense of accomplishment",
+            "She hopes to sell the statue",
+            "She wants to impress Jamie"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the relationship between Claudia and Jamie develop during the story?",
+          "choices": [
+            "They grow more distant as they argue constantly",
+            "They learn to appreciate each other’s strengths and differences",
+            "They stop speaking to one another",
+            "They forget they are siblings"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning can be seen in Mrs. Frankweiler sharing her secret with the children?",
+          "choices": [
+            "She is teaching them the value of keeping mysteries and knowledge personal",
+            "She wants to trick them",
+            "She plans to adopt them",
+            "She dislikes the museum"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does humor play a role in the novel?",
+          "choices": [
+            "It adds levity to the children’s adventure and highlights Jamie’s personality",
+            "It distracts from the story",
+            "It confuses the mystery",
+            "It is not used at all"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it significant that Claudia and Jamie never reveal their secret to the museum staff?",
+          "choices": [
+            "It shows their need to keep their independence and control of their story",
+            "They are afraid of getting caught",
+            "They want to be rewarded later",
+            "They dislike the museum"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does art play in Claudia’s transformation?",
+          "choices": [
+            "Art becomes a mirror for her own need for meaning, showing her how beauty and mystery can shape identity",
+            "It makes her tired",
+            "It distracts her from home",
+            "It makes her dislike her brother"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Mrs. Frankweiler’s character essential to the ending?",
+          "choices": [
+            "She provides a wise perspective and resolution, showing the children how secrets give life richness",
+            "She ends the adventure with a punishment",
+            "She ignores the children",
+            "She reports them to the police"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the overall impact of the children’s adventure?",
+          "choices": [
+            "They become fugitives",
+            "They gain confidence, independence, and a deeper sense of self-worth",
+            "They lose everything",
+            "They forget the experience"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did E.L. Konigsburg set the story in a museum?",
+          "choices": [
+            "To highlight a place full of art, mystery, and history where children can explore identity and discovery",
+            "To make the book confusing",
+            "To hide from readers",
+            "To advertise the museum"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the purpose of contrasting Claudia’s seriousness with Jamie’s humor?",
+          "choices": [
+            "To show sibling rivalry only",
+            "To demonstrate how balance in personality leads to growth and success",
+            "To make Jamie the main character",
+            "To cause Claudia to fail"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author use Mrs. Frankweiler as the narrator?",
+          "choices": [
+            "To create a unique frame story and add depth to the mystery",
+            "To confuse the reader",
+            "To avoid Claudia’s perspective",
+            "To make the book longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the story give about childhood independence?",
+          "choices": [
+            "That independence is dangerous and meaningless",
+            "That through independence, children can learn responsibility and self-worth",
+            "That children should never leave home",
+            "That independence only causes trouble"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why might the author include humor in a story about running away?",
+          "choices": [
+            "To balance tension with playfulness, making the story enjoyable while serious themes unfold",
+            "To avoid plot development",
+            "To confuse readers",
+            "To make the story unrealistic"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the ending support the author’s purpose?",
+          "choices": [
+            "It shows that discovery and growth are more valuable than fame",
+            "It proves the children should not have left home",
+            "It hides the mystery",
+            "It shifts focus to the museum director"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose is served by Claudia’s insistence on learning the statue’s secret?",
+          "choices": [
+            "It highlights her deeper need for meaning and transformation through discovery",
+            "It shows she dislikes art",
+            "It distracts from Jamie’s humor",
+            "It adds extra pages"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the author avoid giving a clear answer about the statue’s origin?",
+          "choices": [
+            "To frustrate the reader",
+            "To emphasize that mystery and curiosity can be as valuable as certainty",
+            "To avoid research",
+            "To make Claudia unhappy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What lesson does the author emphasize about secrets?",
+          "choices": [
+            "That secrets can give personal meaning and do not always need public recognition",
+            "That secrets are harmful",
+            "That secrets should be avoided",
+            "That secrets ruin families"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the novel remain popular with young readers?",
+          "choices": [
+            "Because it blends adventure, humor, and mystery with relatable themes of identity and independence",
+            "Because it avoids character growth",
+            "Because it is short",
+            "Because it is confusing"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

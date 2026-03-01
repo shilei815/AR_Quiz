@@ -1,0 +1,630 @@
+{
+  "title": "The Call of the Wild",
+  "author": "Jack London",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Where does Buck live at the start of the novel?",
+          "choices": [
+            "Judge Miller\u2019s estate in California",
+            "A cabin in Alaska",
+            "A ranch in Montana",
+            "A farm in Oregon"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who steals Buck from Judge Miller?",
+          "choices": [
+            "A mail carrier",
+            "A gardener named Manuel",
+            "A gold prospector",
+            "A police officer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What event causes a huge demand for strong dogs like Buck?",
+          "choices": [
+            "The Civil War",
+            "The Klondike Gold Rush",
+            "A drought in the West",
+            "An outbreak of disease"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What weapon does the man in the red sweater use to teach Buck submission?",
+          "choices": [
+            "A knife",
+            "A spear",
+            "A club",
+            "A whip"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who buys Buck to use as a sled dog after he is shipped north?",
+          "choices": [
+            "Perrault and Fran\u00e7ois",
+            "John Thornton",
+            "Hal and Charles",
+            "Judge Miller"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What dog is the original lead dog of the sled team Buck joins?",
+          "choices": [
+            "Dave",
+            "Sol-leks",
+            "Spitz",
+            "Joe"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which dog is Buck\u2019s first enemy and eventual rival?",
+          "choices": [
+            "Spitz",
+            "Curly",
+            "Billee",
+            "Pike"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What happens to Curly early in the story?",
+          "choices": [
+            "She becomes lead dog",
+            "She runs away",
+            "She is killed by a husky pack",
+            "She is sold south"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who becomes Buck\u2019s beloved master after saving him from Hal?",
+          "choices": [
+            "Perrault",
+            "John Thornton",
+            "The Scotch half-breed",
+            "Manuel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What feat wins money for John Thornton?",
+          "choices": [
+            "Buck pulls a 1,000-pound load",
+            "Buck swims a frozen river",
+            "Buck wins a dog race",
+            "Buck kills a moose"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which trio mistreats the sled dogs near the middle of the novel?",
+          "choices": [
+            "Perrault, Fran\u00e7ois, and the half-breed",
+            "Thornton, Pete, and Hans",
+            "Hal, Charles, and Mercedes",
+            "Yeehat hunters"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What causes the death of Hal, Charles, and Mercedes?",
+          "choices": [
+            "A wolf attack",
+            "Falling through thin ice",
+            "Starvation",
+            "A blizzard"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which dog insists on working even when he is dying?",
+          "choices": [
+            "Dave",
+            "Joe",
+            "Billee",
+            "Teek"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What animal does Buck begin hunting alone, showing his growing wild instincts?",
+          "choices": [
+            "Rabbits",
+            "Salmon",
+            "Moose",
+            "Caribou"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who kills John Thornton?",
+          "choices": [
+            "A bear",
+            "A wolf pack",
+            "The Yeehats",
+            "Hal"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Buck\u2019s fast adjustment to sled life suggest?",
+          "choices": [
+            "He was secretly trained earlier",
+            "He quickly learns survival through instinct",
+            "He dislikes other dogs",
+            "He wants to return home"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning is shown by Buck defeating Spitz?",
+          "choices": [
+            "He becomes friends with Spitz",
+            "Survival favors the strongest leader",
+            "He will become weaker over time",
+            "Spitz returns later"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do Perrault and Fran\u00e7ois respect Buck?",
+          "choices": [
+            "He sleeps all day",
+            "He obeys without thinking",
+            "He shows strength, loyalty, and intelligence",
+            "He refuses to lead"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is represented by Curly\u2019s sudden death?",
+          "choices": [
+            "Northland life is gentle",
+            "Friendliness can be deadly in the wild",
+            "Dogs never fight",
+            "Curly was careless but safe"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Buck's loyalty to Thornton reveal?",
+          "choices": [
+            "He only wants food",
+            "He is capable of deep emotional bonds",
+            "He is afraid of other humans",
+            "He dislikes the wilderness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the trio\u2019s mistreatment of the dogs show about nature?",
+          "choices": [
+            "Nature rewards the foolish",
+            "Harsh environments expose incompetence and destroy the unprepared",
+            "Dogs are too strong to suffer",
+            "The North is easy to survive"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Buck\u2019s attraction to the forest represent?",
+          "choices": [
+            "Curiosity only",
+            "A call to return to his ancestral instincts",
+            "A desire to find Judge Miller",
+            "A sign of fear"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is reinforced by the constant fight for food?",
+          "choices": [
+            "Sharing is natural",
+            "Only humans fight over food",
+            "Scarcity drives competition in harsh conditions",
+            "Dogs prefer not to eat"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the moose hunt symbolize?",
+          "choices": [
+            "Buck\u2019s inability to survive alone",
+            "Buck\u2019s evolution into a true creature of the wild",
+            "His desire to return to California",
+            "His fear of wolves"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the bond between the sled dogs important?",
+          "choices": [
+            "It shows teamwork essential to survival",
+            "It shows all dogs like each other",
+            "It prevents conflict always",
+            "It replaces instincts"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Buck\u2019s leadership style reveal?",
+          "choices": [
+            "He abuses weaker dogs",
+            "He leads with a mix of strength and discipline",
+            "He refuses to pull",
+            "He ignores the team"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Buck feel torn between Thornton and the wild?",
+          "choices": [
+            "He dislikes Thornton",
+            "He fears the forest",
+            "His loyalty conflicts with growing instincts",
+            "He wants new owners"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Buck learn about human nature?",
+          "choices": [
+            "All humans are cruel",
+            "Humans vary greatly\u2014some brutal, some deeply kind",
+            "Humans never help dogs",
+            "Humans survive poorly"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do the Yeehats fear Buck?",
+          "choices": [
+            "He speaks human language",
+            "They believe he is a ghostly spirit of the forest",
+            "He never fights back",
+            "He avoids them"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Buck\u2019s final choice symbolize?",
+          "choices": [
+            "Returning to weakness",
+            "Becoming a civilized pet again",
+            "Embracing his true nature and answering the wild",
+            "Giving up survival"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does London\u2019s description of the Northland affect the reader?",
+          "choices": [
+            "It creates boredom",
+            "It highlights danger, beauty, and harsh survival",
+            "It makes the story unrealistic",
+            "It suggests comfort"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does telling the story through Buck shape the novel?",
+          "choices": [
+            "Readers understand his instincts and transformation deeply",
+            "Readers never see Buck\u2019s thoughts",
+            "Readers know only human actions",
+            "It limits emotion"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the man in the red sweater important?",
+          "choices": [
+            "He teaches Buck the law of club, shaping his view of human power",
+            "He feeds Buck kindly",
+            "He trains Buck for racing",
+            "He frees Buck"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the importance of Dave\u2019s death?",
+          "choices": [
+            "Shows the team is replaceable",
+            "Emphasizes dedication and the brutal cost of loyalty",
+            "Shows dogs heal quickly",
+            "It has no effect"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper meaning lies in Buck killing the moose?",
+          "choices": [
+            "Buck rejects hunting",
+            "It marks his full step into wilderness mastery",
+            "He wants to impress Thornton",
+            "He avoids instincts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is it significant that the dogs fail under Hal?",
+          "choices": [
+            "Because dogs dislike work",
+            "Because incompetence and cruelty cause destruction",
+            "Because the weather is warm",
+            "Because Buck wants rest"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the hunt of the wild rabbit before the fight with Spitz represent?",
+          "choices": [
+            "Team bonding",
+            "The natural order of predators",
+            "Spitz always wins",
+            "Buck giving up"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Buck's dreaming of ancient men contribute to the novel?",
+          "choices": [
+            "Shows memory loss",
+            "Represents ancestral instincts awakening",
+            "Shows fear of fire",
+            "Means he misses Judge Miller"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Thornton\u2019s death transformative?",
+          "choices": [
+            "Buck wants a new owner",
+            "It releases Buck\u2019s last tie to civilization",
+            "It makes Buck afraid of wolves",
+            "It teaches Buck to avoid humans"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Buck become a legend?",
+          "choices": [
+            "He learns to talk",
+            "His strength and wild presence inspire stories among the Yeehats",
+            "He writes messages",
+            "He leads humans"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the wolf pack symbolize?",
+          "choices": [
+            "Buck\u2019s final weakness",
+            "Danger only",
+            "Buck\u2019s acceptance into nature\u2019s order",
+            "A threat to Buck"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Perrault\u2019s team described as efficient?",
+          "choices": [
+            "They represent disciplined survival in contrast to later chaos",
+            "They are cruel",
+            "They run slowly",
+            "They never train"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does London portray nature?",
+          "choices": [
+            "As a balanced force that is both beautiful and deadly",
+            "As always gentle",
+            "As meaningless",
+            "As controlled by humans"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Buck\u2019s rivalry with Spitz reveal about dominance?",
+          "choices": [
+            "Dominance is random",
+            "True leadership emerges from strength, intelligence, and instinct",
+            "Spitz should always win",
+            "Leadership doesn\u2019t matter"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Buck claim leadership quickly after defeating Spitz?",
+          "choices": [
+            "The team instantly recognizes his superior ability",
+            "The humans vote",
+            "He threatens them",
+            "He avoids authority"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did London likely write The Call of the Wild?",
+          "choices": [
+            "To describe mining in detail",
+            "To entertain while exploring instinct, survival, and transformation",
+            "To teach geography",
+            "To criticize gold seekers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Buck chosen as the main character instead of a human?",
+          "choices": [
+            "To simplify the story",
+            "Animals cannot feel emotions",
+            "His journey from tame to wild highlights instinct power",
+            "London disliked human characters"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What message is expressed through Buck\u2019s transformation?",
+          "choices": [
+            "Domestication always wins",
+            "Instinct and environment shape identity",
+            "Luxury makes animals stronger",
+            "Dogs should remain pets"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include both kind and cruel humans?",
+          "choices": [
+            "To show the wide range of human nature",
+            "To prove all humans are cruel",
+            "To avoid writing about dogs",
+            "To confuse readers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why emphasize vivid sensory details of the wilderness?",
+          "choices": [
+            "To bore the reader",
+            "To fully immerse readers in the harsh and beautiful North",
+            "To lengthen the story",
+            "To avoid dialogue"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is reinforced by Buck\u2019s loyalty to Thornton?",
+          "choices": [
+            "Loyalty can be powerful and emotional",
+            "Loyalty is never positive",
+            "Dogs can\u2019t love",
+            "Only wolves bond"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message is shown through Hal\u2019s cruelty?",
+          "choices": [
+            "Cruelty leads to ruin and nature punishes arrogance",
+            "Cruelty makes leaders strong",
+            "Dogs prefer cruelty",
+            "Arrogance has no effect"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why end the story with Buck joining the wolves?",
+          "choices": [
+            "To show he never loved Thornton",
+            "To symbolize his complete transformation and acceptance into the wild",
+            "To set up a sequel",
+            "To show failure"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the \"call\" symbolize?",
+          "choices": [
+            "Noise in the trees",
+            "Thornton calling Buck",
+            "Ancestral instinct drawing Buck to the wild",
+            "A storm"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why include scenes of hardship and death?",
+          "choices": [
+            "To show survival\u2019s true cost",
+            "For humor",
+            "To shorten the story",
+            "To show nature is safe"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Buck\u2019s mastery of the wild represent?",
+          "choices": [
+            "Civilization winning",
+            "A creature fulfilling its natural destiny",
+            "Weakness",
+            "A return to Judge Miller"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why portray nature as neither cruel nor kind?",
+          "choices": [
+            "To show it is a balanced force governed by survival",
+            "To show it is unfair",
+            "To protect dogs",
+            "To teach weather patterns"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why show Buck\u2019s conflict between love and instinct?",
+          "choices": [
+            "To confuse readers",
+            "To highlight tension between civilization and the wild",
+            "To prove dogs dislike humans",
+            "To avoid explaining instincts"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message comes from Buck\u2019s leadership over the pack?",
+          "choices": [
+            "True leadership grows from strength and instinct",
+            "Only humans lead",
+            "Wolves choose randomly",
+            "Leadership is meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What overall idea does London convey?",
+          "choices": [
+            "Struggle reveals true nature and instinct can transform a creature",
+            "Comfort always wins",
+            "Civilization is weakest",
+            "Instinct is useless"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "title": "Because of Winn-Dixie",
+  "author": "Kate DiCamillo",
+  "grade": "4th-5th Grade",
+  "lexile": "610L",
+  "arLevel": "3.9",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Where does Opal first meet the dog who becomes Winn-Dixie?",
+          "choices": [
+            "At the local supermarket",
+            "At a dog park",
+            "In front of the church",
+            "At the library steps"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is Opal’s father usually called in the story?",
+          "choices": [
+            "Mr. Buloni",
+            "The Preacher",
+            "Pastor Samuel",
+            "Daddy Joe"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "In which town does the story take place?",
+          "choices": [
+            "Orange, Florida",
+            "Naomi, Florida",
+            "Jacksonville, Florida",
+            "Mercy, Florida"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Winn-Dixie famously do with his mouth that looks like a human expression?",
+          "choices": [
+            "He whistles",
+            "He smiles and shows his teeth",
+            "He yawns loudly on cue",
+            "He mimics words"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What job does Opal get to help pay for Winn-Dixie?",
+          "choices": [
+            "Walking neighborhood dogs after school",
+            "Working at Gertrude’s Pets for Otis",
+            "Shelving books at the library",
+            "Cleaning at the church"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who owns the pet store where Opal works?",
+          "choices": [
+            "Miss Franny Block",
+            "Gloria Dump",
+            "Otis",
+            "Mr. Alfred"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which creature at the pet store keeps saying its own name?",
+          "choices": [
+            "Gertrude the parrot",
+            "A cockatiel named Sunny",
+            "A talking myna bird",
+            "A crow from the yard"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Miss Franny Block do for a living?",
+          "choices": [
+            "She runs the library in Naomi",
+            "She teaches school",
+            "She owns the grocery",
+            "She is the town mayor"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of the candy made by Littmus W. Block?",
+          "choices": [
+            "Block’s Bitter Sweets",
+            "Littmus Lozenges",
+            "Naomi Nuggets",
+            "Sweet-Sad Chews"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which two brothers tease Opal early in the story?",
+          "choices": [
+            "Stevie and Dunlap Dewberry",
+            "Billy and Ben Boyle",
+            "Frank and Eddie Finkle",
+            "Tucker and Ty Turner"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Opal feel drawn to Winn-Dixie from the start?",
+          "choices": [
+            "He reminds her of her mother through his gentleness and need for belonging",
+            "He is the prettiest dog she has ever seen and looks expensive",
+            "He is a trained show dog who obeys every command perfectly",
+            "He helps her carry groceries home the first day"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Gloria Dump’s ‘bottle tree’ most likely symbolize?",
+          "choices": [
+            "The money she has saved over the years",
+            "The mistakes she has made and learned from",
+            "A decoration to scare away birds",
+            "A way to mark special holidays"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do Littmus Lozenges taste both sweet and sad to people?",
+          "choices": [
+            "They are made with salt and sugar in equal amounts",
+            "They are old-fashioned and remind people of childhood",
+            "They carry Littmus’s feelings about war and loss, mixed with hope",
+            "They are lemon candies with a bitter rind center"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What inference can you make about Otis based on his guitar playing for the animals?",
+          "choices": [
+            "Music helps him express kindness and calm that he struggles to show with words",
+            "He plays to keep the animals from escaping because they fear the sound",
+            "He is trying to become famous by practicing at the store",
+            "He thinks animals can learn English through melodies"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Amanda Wilkinson often described as ‘pinch-faced’ before Opal knows her well?",
+          "choices": [
+            "Amanda is trying to act older than her age to impress adults",
+            "Opal judges her too quickly without knowing she is grieving",
+            "Amanda dislikes dogs and is jealous of Winn-Dixie",
+            "Amanda competes with Opal for a job at the pet store"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is supported by the way the town gathers at Gloria’s party?",
+          "choices": [
+            "Community can form when people risk being open and kind to one another",
+            "Good parties always need expensive food and decorations",
+            "Secrets should always be kept to protect friendships",
+            "Only children can fix problems that adults create"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Opal’s list of ‘Ten Things About My Mother’ show about her?",
+          "choices": [
+            "She wants to memorize trivia for a school project",
+            "She is ready to forget the past and move on quickly",
+            "She is trying to hold on to love while facing loss and unanswered questions",
+            "She needs to prove to the preacher that her mother was perfect"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the preacher hesitate to get close to Winn-Dixie at first?",
+          "choices": [
+            "He is allergic to dogs and avoids them completely",
+            "He is afraid of large animals because of a childhood incident",
+            "He keeps his heart guarded after his wife left, even from a friendly dog",
+            "He thinks Opal is too young to care for a pet"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What best explains why Miss Franny enjoys telling stories to Opal and her friends?",
+          "choices": [
+            "She wants to advertise the library to increase funding",
+            "She is lonely and finds connection through sharing her memories",
+            "She needs to practice for a storytelling contest",
+            "She must read aloud to keep her job"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What message does the novel send through Opal befriending people of different ages and backgrounds?",
+          "choices": [
+            "Friendships only work when people are the same age",
+            "Differences make friendships impossible",
+            "Empathy and listening can bridge differences and heal loneliness",
+            "Adults cannot be true friends with children"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Winn-Dixie change the relationship between Opal and her father?",
+          "choices": [
+            "He distracts Opal so she talks less to the preacher",
+            "Through caring for the dog together, they begin sharing feelings and time",
+            "He makes the preacher give up his work at the church",
+            "He causes more arguments about responsibility"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the deeper purpose of Opal working at Gertrude’s Pets beyond paying for Winn-Dixie?",
+          "choices": [
+            "It teaches her business math",
+            "It gives her a routine and a place where she builds trust and community",
+            "It helps her enter a pet-training competition",
+            "It lets her avoid chores at home"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the author include Miss Franny’s story about the bear in the library?",
+          "choices": [
+            "To show that Miss Franny once owned a pet bear",
+            "To add random humor unrelated to the plot",
+            "To reveal Miss Franny’s bravery and to connect characters through shared stories",
+            "To warn children not to bring animals indoors"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Gloria Dump guide Opal toward maturity?",
+          "choices": [
+            "By giving her chores and homework assignments every day",
+            "By listening without judging and reminding her to judge people by their actions",
+            "By teaching her how to cook and sew",
+            "By buying her presents to cheer her up"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Otis’s arrest history and his tenderness with animals suggest?",
+          "choices": [
+            "People are only defined by their worst mistake",
+            "Compassion and growth can follow regret; people are more than a single moment",
+            "Music should be banned in public places",
+            "Animals are easier to handle than people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the thunderstorm at Gloria’s party function in the narrative?",
+          "choices": [
+            "It creates a moment of crisis that forces characters to act and reveals their care for one another",
+            "It is only a weather report to mark the season",
+            "It is included to end the party early for convenience",
+            "It shows why Naomi often floods"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Opal’s decision to invite many townspeople to the party significant?",
+          "choices": [
+            "She wants to prove she is popular at school",
+            "She is trying to sell Littmus Lozenges for profit",
+            "She is weaving together a new ‘family’ out of the community she has built",
+            "She wants Gloria to meet the mayor for permission to keep the bottle tree"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the ending suggest about Opal’s search for her mother?",
+          "choices": [
+            "She has a firm plan to leave Naomi immediately and find her",
+            "She accepts that some questions remain, but she is not alone and can keep loving",
+            "She discovers her mother is secretly living nearby",
+            "She forgets her mother completely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do Littmus Lozenges serve the story thematically?",
+          "choices": [
+            "They are a clue in a mystery about the grocery store",
+            "They represent that joy and sorrow can sit together in a person’s heart",
+            "They are a reward for finishing chores",
+            "They make Winn-Dixie sneeze and cause trouble"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Amanda’s change in behavior toward Opal important?",
+          "choices": [
+            "It shows how jealousy can ruin friendships",
+            "It proves that Opal was right to avoid her",
+            "It reveals that understanding someone’s pain can replace judgment with kindness",
+            "It sets up a competition between them"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why does Kate DiCamillo use a first-person narrator (Opal) for this story?",
+          "choices": [
+            "To keep readers distant from the emotions",
+            "To give a direct window into Opal’s feelings of loss, hope, and belonging",
+            "Because it is the simplest way to write a book",
+            "To hide key events from readers"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose does Winn-Dixie serve in the novel beyond being a pet?",
+          "choices": [
+            "He is a symbol and catalyst who brings isolated people together into community",
+            "He mainly provides comic relief through tricks",
+            "He causes most of the conflicts that need solving",
+            "He represents the town’s rules and traditions"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include characters from different ages like Gloria Dump and Miss Franny alongside children?",
+          "choices": [
+            "To add pages without advancing the plot",
+            "To show that friendship and wisdom can move across generations when people listen",
+            "To make the story feel like a history lesson",
+            "To contrast ‘good’ kids with ‘bad’ adults"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the author use humor (like Winn-Dixie’s smile) with serious topics?",
+          "choices": [
+            "Humor distracts from the plot and avoids sadness",
+            "Humor and warmth make difficult themes accessible and hopeful",
+            "Humor replaces the need for character development",
+            "Humor is used only in the first chapter and then stops"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is most likely the author’s purpose in describing the town’s small details (the church in a store, the library, the pet shop)?",
+          "choices": [
+            "To create a vivid setting where ordinary places become sites of connection",
+            "To confuse readers with too many locations",
+            "To advertise Naomi as a tourist destination",
+            "To delay the introduction of main characters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does DiCamillo give many characters a private hurt or secret (Otis’s jail time, Amanda’s grief, the preacher’s sadness)?",
+          "choices": [
+            "To argue that people should never talk about their problems",
+            "To show that nearly everyone carries pain and needs compassion and community",
+            "To make the story darker without reason",
+            "To keep readers from liking any characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the author likely emphasizing by having the church meet in a former store building called Open Arms?",
+          "choices": [
+            "That churches should only meet in stores",
+            "That faith and welcome can happen in ordinary spaces when hearts are open",
+            "That the town is too poor for a church",
+            "That Opal dislikes traditional church buildings"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end the novel with a sense of ongoing community rather than a perfectly solved problem?",
+          "choices": [
+            "To leave room for a sequel only",
+            "To reflect real life, where healing is gradual and relationships sustain hope",
+            "To avoid writing a final chapter",
+            "To make readers guess the plot"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do the repeated motifs (lists, stories, songs) support the author’s purpose?",
+          "choices": [
+            "They show how sharing and remembering help people make meaning from loss",
+            "They are filler elements that don’t connect to the themes",
+            "They are included only to lengthen chapters",
+            "They confuse the timeline intentionally"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author have Opal invite people who don’t get along to the same party?",
+          "choices": [
+            "To create chaos for comedy only",
+            "To show that hospitality can cross boundaries and begin reconciliation",
+            "To punish characters who were unkind",
+            "To end the story quickly"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

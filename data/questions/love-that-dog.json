@@ -1,0 +1,430 @@
+{
+  "title": "Love That Dog",
+  "author": "Sharon Creech",
+  "grade": "4th-5th Grade",
+  "lexile": "1010L",
+  "arLevel": "4.5",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the narrator of the book?",
+          "choices": [
+            "Jack",
+            "Sky",
+            "Mr. Walter Dean Myers",
+            "Miss Stretchberry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What format is the book written in?",
+          "choices": [
+            "Diary entries",
+            "Poems and free verse journal",
+            "Traditional novel chapters",
+            "Letters to a friend"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is Jack’s teacher?",
+          "choices": [
+            "Mrs. Creech",
+            "Miss Stretchberry",
+            "Mrs. Patterson",
+            "Ms. Hall"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which poet’s work inspires Jack the most?",
+          "choices": [
+            "Shel Silverstein",
+            "Walter Dean Myers",
+            "Emily Dickinson",
+            "Robert Frost"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Jack’s dog?",
+          "choices": [
+            "Blue",
+            "Sky",
+            "Lucky",
+            "Scout"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What tragic event happened to Sky?",
+          "choices": [
+            "He ran away",
+            "He was hit by a car and died",
+            "He was stolen",
+            "He drowned in the river"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is Jack’s initial opinion about writing poetry?",
+          "choices": [
+            "He loves it",
+            "He thinks only girls write poetry",
+            "He is confused by it",
+            "He thinks it is too easy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which famous poem does Jack rewrite in his own style?",
+          "choices": [
+            "Stopping by Woods on a Snowy Evening",
+            "The Red Wheelbarrow",
+            "Love That Boy",
+            "The Raven"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who does Jack invite to visit his class?",
+          "choices": [
+            "Emily Dickinson",
+            "Shel Silverstein",
+            "Walter Dean Myers",
+            "Robert Frost"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Does Walter Dean Myers accept Jack’s invitation?",
+          "choices": [
+            "No, he ignores it",
+            "Yes, he visits the class",
+            "He sends books instead",
+            "He writes back only"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why does Jack resist signing his name to his poems at first?",
+          "choices": [
+            "He wants to keep them private and is afraid others will judge him",
+            "He forgets to write his name",
+            "He wants to pretend another poet wrote them",
+            "He dislikes his handwriting"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Jack’s growth as a poet suggest about learning?",
+          "choices": [
+            "That skill and confidence can grow when students feel encouraged and inspired",
+            "That only natural talent matters",
+            "That poetry is too hard for kids",
+            "That learning doesn’t require practice"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is developed through Jack’s relationship with his teacher?",
+          "choices": [
+            "Teachers forcing students to work harder makes them quit",
+            "Gentle encouragement and support can help creativity blossom",
+            "Teachers should avoid teaching poetry",
+            "Strict rules make students creative"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Jack connect so strongly with Walter Dean Myers’s poem 'Love That Boy'?",
+          "choices": [
+            "It reminds him of his own dog, Sky, and helps him express love and grief",
+            "It makes him laugh",
+            "It has a rhyme he likes",
+            "It talks about baseball"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can readers infer about Jack’s feelings when Myers visits the class?",
+          "choices": [
+            "He is nervous but proud, feeling validated as a writer",
+            "He is disappointed",
+            "He ignores him",
+            "He is angry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Jack’s final poem about Sky so powerful?",
+          "choices": [
+            "It is funny and lighthearted",
+            "It finally shows his deep grief and love, written in his own words",
+            "It is copied from another poet",
+            "It is short and easy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is shown through Jack’s journey from reluctance to expression?",
+          "choices": [
+            "Creativity emerges when students feel safe to take risks",
+            "Poetry is too complicated",
+            "Sadness cannot be expressed in words",
+            "Writing is only for professionals"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Jack’s choice to share his poem publicly reveal?",
+          "choices": [
+            "That courage can come from vulnerability and sharing personal stories",
+            "That he wants to show off",
+            "That he dislikes poetry less",
+            "That poems must rhyme"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is developed through Sky’s death?",
+          "choices": [
+            "Grief can be transformed into art and memory through writing",
+            "Losing pets is unimportant",
+            "Children should not have pets",
+            "Sadness cannot be overcome"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Jack gradually stop imitating other poets?",
+          "choices": [
+            "He runs out of poems to copy",
+            "He begins to discover his own voice and confidence",
+            "He is forced by his teacher",
+            "He dislikes poetry again"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "What role does Miss Stretchberry play in Jack’s development?",
+          "choices": [
+            "She criticizes his work harshly",
+            "She nurtures his talent with patience and encouragement",
+            "She ignores his writing",
+            "She asks him to stop writing"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the free-verse format support the story?",
+          "choices": [
+            "It allows Jack’s voice to feel authentic and immediate, reflecting his emotions directly",
+            "It confuses the reader",
+            "It hides Jack’s feelings",
+            "It makes the story longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Jack’s shift from anonymity to pride important?",
+          "choices": [
+            "It shows the transition from fear to self-expression, a key step in growth",
+            "It proves he wants fame",
+            "It means he dislikes poetry",
+            "It avoids criticism"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the story highlight the value of mentorship?",
+          "choices": [
+            "Through the positive influence of a teacher and a poet, Jack discovers his voice",
+            "By discouraging creativity",
+            "By showing Jack working only alone",
+            "By ignoring adult influence"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the inclusion of Walter Dean Myers significant to the story?",
+          "choices": [
+            "It connects Jack’s personal journey to the broader tradition of poetry and shows the power of authors to inspire students",
+            "It makes the book longer",
+            "It is meant as a joke",
+            "It shows Jack dislikes poetry"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Jack’s writing about Sky help him process grief?",
+          "choices": [
+            "It distracts him",
+            "It allows him to honor Sky’s memory and express emotions he kept hidden",
+            "It makes him angry",
+            "It avoids the topic"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper message does the story give about poetry?",
+          "choices": [
+            "That poetry is a tool for healing, growth, and communication",
+            "That poetry is boring",
+            "That only adults can write poetry",
+            "That poetry must rhyme"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the use of humor balance the sadness in the story?",
+          "choices": [
+            "It keeps the tone engaging while handling difficult emotions",
+            "It avoids the sadness",
+            "It mocks poetry",
+            "It makes the story unrealistic"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Jack writes directly to Miss Stretchberry in his journal-poems?",
+          "choices": [
+            "It shows trust and makes his growth personal, as if confiding in her",
+            "It makes the book confusing",
+            "It avoids showing emotion",
+            "It hides meaning"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the ending demonstrate Jack’s transformation?",
+          "choices": [
+            "He becomes a published poet",
+            "He fully embraces his voice, expressing grief and pride through his own poem",
+            "He quits writing",
+            "He decides poetry is only for class"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Sharon Creech likely choose poetry as the form for this novel?",
+          "choices": [
+            "To show that poetry can tell stories and express emotions just as powerfully as prose",
+            "To make the book confusing",
+            "To avoid character development",
+            "To keep it short"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What purpose does including real poets and poems serve?",
+          "choices": [
+            "It grounds the story in real literary traditions and shows how writers influence readers",
+            "It makes the book nonfiction",
+            "It avoids character creation",
+            "It lengthens the text unnecessarily"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the book encourage students to try poetry themselves?",
+          "choices": [
+            "By showing Jack’s journey from reluctance to pride, making poetry approachable",
+            "By discouraging expression",
+            "By showing only professional poets matter",
+            "By making poetry seem impossible"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the author focus on the relationship between student and teacher?",
+          "choices": [
+            "To highlight the transformative power of mentorship in unlocking creativity",
+            "To avoid describing family",
+            "To criticize teachers",
+            "To fill space"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the book suggest about the role of writing in healing?",
+          "choices": [
+            "It shows that expressing feelings through writing can help process loss and bring comfort",
+            "It shows writing cannot help grief",
+            "It avoids grief",
+            "It suggests only speaking helps"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s choice of a child narrator affect the novel’s purpose?",
+          "choices": [
+            "It makes the story relatable to young readers, showing their voices matter",
+            "It confuses readers",
+            "It avoids emotions",
+            "It hides meaning"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the story avoid a traditional plot structure?",
+          "choices": [
+            "To mirror the way poetry and journaling reflect growth gradually, not through a single climax",
+            "To confuse readers",
+            "To shorten the story",
+            "To avoid conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does the author emphasize through Walter Dean Myers’s visit?",
+          "choices": [
+            "That literature connects generations and shows students their voices have value",
+            "That famous authors ignore students",
+            "That teachers should not invite guests",
+            "That poems are unimportant"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why end the novel with Jack’s own poem about Sky?",
+          "choices": [
+            "To show his full growth, using poetry as healing and self-expression",
+            "To confuse readers",
+            "To avoid closure",
+            "To highlight Walter Dean Myers only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Creech use Jack’s reluctance to show a universal theme?",
+          "choices": [
+            "That many people doubt their creativity until encouragement helps them discover their voice",
+            "That poetry is always easy",
+            "That no one likes writing",
+            "That kids should avoid poetry"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "title": "The Hobbit",
+  "author": "J.R.R. Tolkien",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "What is Bilbo Baggins' race?",
+          "choices": [
+            "Elf",
+            "Hobbit",
+            "Dwarf",
+            "Man"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Where does Bilbo live at the beginning of the story?",
+          "choices": [
+            "Rivendell",
+            "Mirkwood",
+            "Bag End in the Shire",
+            "Lake-town"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the wizard that invites Bilbo on the adventure?",
+          "choices": [
+            "Radagast",
+            "Saruman",
+            "Gandalf",
+            "Elrond"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How many dwarves come to Bilbo\u2019s house for the unexpected party?",
+          "choices": [
+            "Seven",
+            "Thirteen",
+            "Nine",
+            "Three"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the leader of the dwarves' company?",
+          "choices": [
+            "Balin",
+            "Thorin Oakenshield",
+            "Dwalin",
+            "Bombur"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of the mountain the dwarves want to reclaim?",
+          "choices": [
+            "Lonely Mountain (Erebor)",
+            "Misty Mountain",
+            "Carrock",
+            "Weathertop"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What creature captures Bilbo and the dwarves in the caves of the Misty Mountains?",
+          "choices": [
+            "Trolls",
+            "Goblins",
+            "Spiders",
+            "Wargs"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What special object does Bilbo find in the dark tunnels under the Misty Mountains?",
+          "choices": [
+            "A silver crown",
+            "A sword with a jeweled hilt",
+            "A golden harp",
+            "A small ring that can make him invisible"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who is the strange creature Bilbo meets in the dark who loves riddles?",
+          "choices": [
+            "Beorn",
+            "Gollum",
+            "Bard",
+            "Thranduil"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Bilbo\u2019s sword after it is given a name?",
+          "choices": [
+            "Orcrist",
+            "Glamdring",
+            "Sting",
+            "And\u00faril"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which three creatures turn to stone when the sun rises, saving Bilbo and the dwarves?",
+          "choices": [
+            "Three dragons",
+            "Three trolls arguing over how to cook the dwarves",
+            "Three goblin chiefs",
+            "Three giant spiders"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the shape-shifter who can become a great bear and helps the company after the goblins and Wargs attack?",
+          "choices": [
+            "Beorn",
+            "Bard",
+            "Elrond",
+            "Smaug"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What dangerous forest must the company travel through on their way to the mountain?",
+          "choices": [
+            "Fangorn Forest",
+            "Mirkwood",
+            "The Old Forest",
+            "Lothl\u00f3rien"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What kind of creature captures the dwarves in Mirkwood by wrapping them in webs?",
+          "choices": [
+            "Wolves",
+            "Spiders",
+            "Goblins",
+            "Giants"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of the dragon living inside the Lonely Mountain?",
+          "choices": [
+            "Glaurung",
+            "Ancalagon",
+            "Smaug",
+            "Scatha"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does Bilbo\u2019s decision to join the adventure suggest about his character?",
+          "choices": [
+            "He is careless",
+            "He is greedy",
+            "He is brave and willing to step out of his comfort zone",
+            "He is easily tricked"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What can you infer about Thorin from the way he speaks about his ancestors and the treasure?",
+          "choices": [
+            "He is embarrassed",
+            "He is proud and stubborn",
+            "He does not care who rules",
+            "He refuses to talk"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do the dwarves begin to respect Bilbo more after his early adventures?",
+          "choices": [
+            "They need a new leader",
+            "They see he has cleverness and courage",
+            "They fear Gandalf",
+            "They want him to carry treasure"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme is supported by Bilbo\u2019s growth?",
+          "choices": [
+            "Growing up means hiding",
+            "Adventure is disaster",
+            "Ordinary people can discover unexpected strength",
+            "Strength is all that matters"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the company\u2019s hunger in Mirkwood suggest?",
+          "choices": [
+            "Quests require sacrifice",
+            "Forests are bad",
+            "They should have turned back",
+            "Danger only occurs in mountains"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What can we infer about Gollum?",
+          "choices": [
+            "Calm and trusting",
+            "Lonely and twisted by obsession",
+            "Cheerful",
+            "Planning to give the ring away"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is suggested by greed causing tension?",
+          "choices": [
+            "Wealth unites everyone",
+            "Gold brings happiness",
+            "Elves never argue",
+            "Wealth can create conflict"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is it important Bilbo gives up the Arkenstone?",
+          "choices": [
+            "He doesn\u2019t understand value",
+            "He cares more about peace",
+            "He wants Bard as king",
+            "He regrets the adventure"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What can you infer about Bard?",
+          "choices": [
+            "He panics",
+            "He leads calmly and bravely",
+            "He refuses to help",
+            "He only saves belongings"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does the Elvenking distrust the dwarves?",
+          "choices": [
+            "They are polite",
+            "Jealous of Bilbo",
+            "They hide their purpose",
+            "He can\u2019t speak their language"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What deeper idea is shown when Bilbo uses wits?",
+          "choices": [
+            "Violence is fastest",
+            "Strength always wins",
+            "Creativity can be powerful",
+            "Only dwarves think"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What can you infer about Thorin\u2019s refusal to share treasure?",
+          "choices": [
+            "He has forgotten Lake-town\u2019s suffering",
+            "He doesn\u2019t know them",
+            "He is shy",
+            "He doesn\u2019t care about treasure"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is shown by the company receiving help from others?",
+          "choices": [
+            "No one needs help",
+            "Journeys are about one hero",
+            "Success depends on allies",
+            "Trust always leads to betrayal"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Bilbo returning with little treasure meaningful?",
+          "choices": [
+            "He can\u2019t count",
+            "He never liked treasure",
+            "He values peace and memories over riches",
+            "The dwarves gave him nothing"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the change in how others see Bilbo suggest?",
+          "choices": [
+            "People never change",
+            "Others may not understand your growth",
+            "Adventures make people unkind",
+            "Only physical changes matter"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does the riddle game build tension?",
+          "choices": [
+            "It slows the plot",
+            "It is playful",
+            "It becomes life-or-death",
+            "It teaches riddles"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the Misty Mountains setting affect mood?",
+          "choices": [
+            "Safe",
+            "Darkness adds fear",
+            "Empty",
+            "Goblins guide them"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do Gandalf\u2019s disappearances affect the story?",
+          "choices": [
+            "Prevent learning",
+            "Leave before action",
+            "Force growth",
+            "He never returns"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Mirkwood effective?",
+          "choices": [
+            "Safe",
+            "Dark and dangerous",
+            "Clear roads",
+            "Restful"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does Bilbo\u2019s rescue shift leadership?",
+          "choices": [
+            "He leads in crisis",
+            "Dwarves rescue Bilbo",
+            "Gandalf orders them",
+            "Thorin hides him"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Smaug\u2019s dialogue reveal personality?",
+          "choices": [
+            "Silent",
+            "Proud and intelligent",
+            "Polite",
+            "Leaves mountain"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is the Arkenstone important?",
+          "choices": [
+            "Light",
+            "Only magic gem",
+            "Symbol of kingship",
+            "Belongs to Bard"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the Master\u2019s reaction show?",
+          "choices": [
+            "He cares for people",
+            "He is brave",
+            "He gives wealth",
+            "He cares about power"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does the Battle of Five Armies resolve conflict?",
+          "choices": [
+            "One group wins",
+            "Treasure destroyed",
+            "Unites groups",
+            "Smaug wins"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Thorin\u2019s deathbed apology show?",
+          "choices": [
+            "No regret",
+            "Blames Bilbo",
+            "Admits mistakes",
+            "Wants treasure"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Bilbo feel like an outsider?",
+          "choices": [
+            "Useless",
+            "Does not care",
+            "Shows differences but contributions matter",
+            "Only dwarves hero"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How do songs add depth?",
+          "choices": [
+            "Interrupt",
+            "Share history and culture",
+            "Only riddles",
+            "Replace dialogue"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the ring affect power?",
+          "choices": [
+            "Makes him strong",
+            "Lets him move unseen",
+            "Forces dwarves to obey",
+            "Pushes Gandalf away"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does hardship change Bilbo\u2019s view of home?",
+          "choices": [
+            "Never wants home",
+            "Wants constant adventure",
+            "Appreciates home more",
+            "Forgets Shire"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why are key decisions made in conversations?",
+          "choices": [
+            "Battles never matter",
+            "Characters fear fighting",
+            "Shows words shape events",
+            "Removes conflict"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why choose a humble hobbit as hero?",
+          "choices": [
+            "Show unlikely people can be heroes",
+            "Make story dull",
+            "Prove hobbits strongest",
+            "Avoid danger"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why include many races?",
+          "choices": [
+            "Confuse readers",
+            "Create rich world",
+            "Keep groups apart",
+            "Exclude humans"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include detailed landscapes?",
+          "choices": [
+            "Let readers feel journey",
+            "Avoid characters",
+            "Hide clues",
+            "Stay in one place"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message about greed?",
+          "choices": [
+            "Greed is generous",
+            "Greed creates harmony",
+            "Greed corrupts and causes conflict",
+            "Greed irrelevant"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why show Bilbo giving the Arkenstone?",
+          "choices": [
+            "He doesn\u2019t care",
+            "Forced by Bard",
+            "Shows doing right is hard",
+            "Remove jewel"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is suggested by monsters hoarding wealth?",
+          "choices": [
+            "Treasure should be buried",
+            "Selfish wealth is harmful",
+            "Gold is useless",
+            "Only monsters deserve riches"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why include humor and comfort?",
+          "choices": [
+            "Joy matters even in hardship",
+            "Distract readers",
+            "Mock fear",
+            "Remove danger"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson about leadership?",
+          "choices": [
+            "Leaders think only of themselves",
+            "Good leadership balances fairness and courage",
+            "Leaders ignore people",
+            "All leaders same"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why end with Bilbo changed?",
+          "choices": [
+            "Adventures ruin people",
+            "Experiences set people apart",
+            "Shire gone",
+            "Bilbo regrets everything"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why show Bilbo surviving by cleverness?",
+          "choices": [
+            "Intelligence and courage matter",
+            "Strength irrelevant",
+            "Bilbo weak",
+            "Only wizards change events"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why write a quest story?",
+          "choices": [
+            "No characters needed",
+            "Character growth through challenges",
+            "One-room story",
+            "No scenery"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What purpose do eagles serve?",
+          "choices": [
+            "Symbolize unexpected help",
+            "Advertise birds",
+            "Remove danger",
+            "Replace characters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why show flaws in noble characters?",
+          "choices": [
+            "Villains flawless",
+            "Heroes perfect",
+            "Even good people have weaknesses",
+            "Dwarves worst"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Tolkien\u2019s purpose for young readers?",
+          "choices": [
+            "Adventure + themes",
+            "Geography textbook",
+            "Discourage leaving home",
+            "List creatures"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why return Bilbo with wisdom not wealth?",
+          "choices": [
+            "Growth > riches",
+            "Treasure disappears",
+            "Avoid relatives",
+            "Punish Bilbo"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

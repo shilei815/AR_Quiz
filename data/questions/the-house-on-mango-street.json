@@ -1,0 +1,630 @@
+{
+  "title": "The House on Mango Street",
+  "author": "Sandra Cisneros",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the narrator of The House on Mango Street?",
+          "choices": [
+            "Esperanza Cordero",
+            "Marin",
+            "Rachel",
+            "Alicia"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "On which street does Esperanza’s family finally settle?",
+          "choices": [
+            "Garden Avenue",
+            "Loomis Street",
+            "Mango Street",
+            "Peach Street"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Esperanza feel about the house on Mango Street?",
+          "choices": [
+            "She feels indifferent",
+            "She feels proud and satisfied",
+            "She believes it is temporary and perfect",
+            "She is disappointed and wants something better"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the name of Esperanza’s younger sister?",
+          "choices": [
+            "Lucy",
+            "Ruthie",
+            "Minerva",
+            "Nenny"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Who are the sisters Esperanza befriends early in the book?",
+          "choices": [
+            "Sally and Minerva",
+            "Lucy and Rachel",
+            "Alicia and Marin",
+            "Ruthie and Esperanza"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Esperanza often do to express herself?",
+          "choices": [
+            "She sings in public",
+            "She writes poems and stories",
+            "She dances at school events",
+            "She paints murals"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Who is the girl that Esperanza admires but later realizes is trapped in an unhappy marriage?",
+          "choices": [
+            "Sally",
+            "Minerva",
+            "Alicia",
+            "Marin"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which character studies at the university while still living at home?",
+          "choices": [
+            "Alicia",
+            "Sally",
+            "Ruthie",
+            "Nenny"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What object does Esperanza associate with shame at a baptism party?",
+          "choices": [
+            "High-heeled shoes",
+            "A necklace",
+            "A fancy dress",
+            "A purse"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who warns Esperanza about the dangers girls face as they grow up?",
+          "choices": [
+            "Her great-grandmother",
+            "Alicia",
+            "Sally",
+            "A neighborhood aunt"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What nickname does Esperanza dislike?",
+          "choices": [
+            "The English version of her name",
+            "Hope",
+            "Little Mango",
+            "Esperanza the Brave"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Esperanza promise herself she will have one day?",
+          "choices": [
+            "A famous career",
+            "A car",
+            "A house of her own",
+            "A large family"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which character is repeatedly abused by her husband?",
+          "choices": [
+            "Lucy",
+            "Ruthie",
+            "Marin",
+            "Minerva"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What role does Nenny play in Esperanza’s life?",
+          "choices": [
+            "She is absent most of the time",
+            "She is completely independent",
+            "She is both a responsibility and a source of frustration",
+            "She is Esperanza’s best friend"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How is the book structured?",
+          "choices": [
+            "As letters",
+            "As a series of short vignettes",
+            "As a continuous diary",
+            "As poems only"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the house on Mango Street symbolize for Esperanza?",
+          "choices": [
+            "Family unity",
+            "Her feelings of limitation and her desire for a better future",
+            "Wealth and luxury",
+            "Permanent happiness"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Esperanza want to leave Mango Street?",
+          "choices": [
+            "She wants independence and escape from limiting expectations",
+            "She hates her culture",
+            "She wants to travel only",
+            "She dislikes her family"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is reinforced by the stories of trapped women?",
+          "choices": [
+            "Education is unnecessary",
+            "Tradition should never change",
+            "Marriage always brings happiness",
+            "Gender roles can limit women’s freedom"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Esperanza’s view of adulthood change?",
+          "choices": [
+            "She believes it brings instant freedom",
+            "She ignores it",
+            "She sees it as purely exciting",
+            "She becomes aware of its dangers and responsibilities"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Esperanza struggle with her name?",
+          "choices": [
+            "It reminds her of school",
+            "It reflects her conflict between cultural identity and self-definition",
+            "It embarrasses her friends",
+            "It is too long to spell"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does writing represent for Esperanza?",
+          "choices": [
+            "A way to impress others",
+            "A way to claim voice, power, and identity",
+            "A distraction",
+            "A school assignment only"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Alicia important to Esperanza’s growth?",
+          "choices": [
+            "She encourages marriage",
+            "She avoids responsibility",
+            "She shows that education offers a path forward",
+            "She rejects her culture"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What theme is emphasized by Esperanza’s embarrassment in social situations?",
+          "choices": [
+            "The value of conformity",
+            "The joy of adolescence",
+            "The importance of popularity",
+            "The pain of poverty and social judgment"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Esperanza’s relationship with Nenny affect her maturity?",
+          "choices": [
+            "It forces her to take responsibility and confront frustration",
+            "It isolates her",
+            "It makes her selfish",
+            "It prevents her growth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Esperanza learn about freedom by the end?",
+          "choices": [
+            "Freedom is rebellion",
+            "Freedom is wealth",
+            "True freedom requires self-awareness and compassion",
+            "Freedom means leaving without looking back"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does Esperanza feel sympathy for Sally despite her choices?",
+          "choices": [
+            "She envies Sally’s marriage",
+            "She understands how fear and control limit Sally’s options",
+            "She admires Sally’s beauty only",
+            "She disapproves completely"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What theme connects many of the neighborhood stories?",
+          "choices": [
+            "The excitement of city life",
+            "The importance of fame",
+            "The benefits of tradition",
+            "The struggle to define oneself within social limits"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Esperanza’s identity develop throughout the book?",
+          "choices": [
+            "She loses interest in her goals",
+            "She rejects her past entirely",
+            "She moves from insecurity toward self-definition",
+            "She becomes more dependent"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Mango Street represent beyond a physical place?",
+          "choices": [
+            "A prison only",
+            "A shared experience shaping identity and memory",
+            "A perfect home",
+            "A temporary shelter"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which statement best captures a central theme of the book?",
+          "choices": [
+            "Dreams are unrealistic",
+            "Finding one’s voice is essential to overcoming limitation",
+            "Community has no value",
+            "Leaving home solves all problems"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why does Cisneros use short vignettes instead of chapters?",
+          "choices": [
+            "To reflect memory, voice, and moments of growth",
+            "To avoid character development",
+            "To speed up the plot",
+            "To simplify grammar"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the first vignette shape expectations for the book?",
+          "choices": [
+            "It focuses on action",
+            "It introduces romance",
+            "It introduces Esperanza’s dissatisfaction and longing",
+            "It resolves the conflict"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why are adult women’s stories important to Esperanza’s understanding?",
+          "choices": [
+            "They are comic relief",
+            "They confuse her",
+            "They are background only",
+            "They serve as warnings and lessons"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Cisneros balance hope and realism?",
+          "choices": [
+            "By showing dreams alongside harsh truths",
+            "By ending all stories happily",
+            "By focusing only on joy",
+            "By avoiding conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Esperanza’s desire for a house of her own significant?",
+          "choices": [
+            "It symbolizes autonomy and creative freedom",
+            "It shows materialism",
+            "It reflects family rejection",
+            "It represents wealth"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does language reinforce cultural identity?",
+          "choices": [
+            "By focusing on formal English",
+            "By rejecting Spanish words",
+            "By avoiding symbolism",
+            "Through bilingual expression and rhythm"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Esperanza sometimes feel ashamed of her neighborhood?",
+          "choices": [
+            "She believes it is unsafe",
+            "She dislikes community",
+            "Social stigma influences self-perception",
+            "She wants attention"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the significance of Esperanza observing rather than acting?",
+          "choices": [
+            "It shows passivity only",
+            "It shows her developing awareness and reflection",
+            "It prevents growth",
+            "It avoids responsibility"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How do moments of humor affect the narrative?",
+          "choices": [
+            "They soften harsh realities and humanize characters",
+            "They distract from themes",
+            "They confuse tone",
+            "They remove seriousness"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Esperanza’s voice change toward the end?",
+          "choices": [
+            "She gains confidence and clarity",
+            "She becomes cynical",
+            "She becomes angry only",
+            "She loses interest"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the neighborhood teach Esperanza?",
+          "choices": [
+            "It shapes her values even as she plans to leave",
+            "It defines her future fully",
+            "It has no influence",
+            "It limits her completely"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Cisneros avoid a traditional plot climax?",
+          "choices": [
+            "The story focuses on internal growth rather than events",
+            "It is unfinished",
+            "It avoids resolution",
+            "There is no conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Esperanza redefine home by the end?",
+          "choices": [
+            "As a physical structure only",
+            "As something she can create through words and choice",
+            "As a burden",
+            "As an obligation"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is memory so important in the book?",
+          "choices": [
+            "It preserves identity and experience",
+            "It is unreliable",
+            "It causes pain only",
+            "It traps characters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What makes the book a coming-of-age story?",
+          "choices": [
+            "Her age alone",
+            "Her departure",
+            "Esperanza’s growing self-awareness and independence",
+            "Her friendships"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Sandra Cisneros write The House on Mango Street?",
+          "choices": [
+            "To write autobiography only",
+            "To criticize cities",
+            "To give voice to young Latina girls and their experiences",
+            "To entertain without message"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the purpose of focusing on a female narrator?",
+          "choices": [
+            "To exclude male voices",
+            "To simplify the story",
+            "To focus on romance",
+            "To highlight gendered expectations and limitations"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Cisneros include many female perspectives?",
+          "choices": [
+            "To confuse readers",
+            "To avoid Esperanza’s story",
+            "To criticize marriage only",
+            "To show varied paths and challenges women face"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What message does the novel send about education?",
+          "choices": [
+            "Education solves everything",
+            "Education separates families",
+            "Education offers possibility but not instant escape",
+            "Education is unnecessary"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is cultural identity central to the novel?",
+          "choices": [
+            "It shapes how Esperanza sees herself and her future",
+            "It causes conflict only",
+            "It is unimportant",
+            "It disappears with age"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the author’s purpose in using poetic language?",
+          "choices": [
+            "To reflect a young voice and emotional truth",
+            "To replace narrative",
+            "To complicate meaning",
+            "To impress critics"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Cisneros portray flawed adults?",
+          "choices": [
+            "To show how cycles of limitation continue",
+            "To criticize authority",
+            "To judge parents",
+            "To avoid optimism"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What responsibility does Esperanza feel toward Mango Street?",
+          "choices": [
+            "To return and help those who cannot leave",
+            "To forget it entirely",
+            "To condemn it",
+            "To escape permanently"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the novel resist a neat ending?",
+          "choices": [
+            "It ends abruptly",
+            "Growth is ongoing and complex",
+            "It avoids hope",
+            "It lacks resolution"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What social issue is most central to the book?",
+          "choices": [
+            "Immigration law",
+            "School discipline",
+            "Crime rates",
+            "Identity formation within poverty and gender roles"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Cisneros emphasize voice and storytelling?",
+          "choices": [
+            "To criticize language",
+            "To show stories empower marginalized people",
+            "To avoid history",
+            "To replace action"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the effect of Esperanza planning to leave but not rejecting Mango Street?",
+          "choices": [
+            "It balances independence with empathy",
+            "It weakens theme",
+            "It confuses readers",
+            "It creates contradiction"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Cisneros include childlike observations?",
+          "choices": [
+            "To oversimplify issues",
+            "To avoid seriousness",
+            "To appeal to younger readers only",
+            "To maintain authenticity of perspective"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the book suggest about success?",
+          "choices": [
+            "Success requires forgetting the past",
+            "Success is independence alone",
+            "Success includes remembering one’s roots",
+            "Success is wealth"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Overall, what is Cisneros’s main purpose?",
+          "choices": [
+            "To write a romance",
+            "To explore voice, identity, and belonging through a young girl’s perspective",
+            "To argue against tradition",
+            "To document history"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

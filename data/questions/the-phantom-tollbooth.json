@@ -1,0 +1,430 @@
+{
+  "title": "The Phantom Tollbooth",
+  "author": "Norton Juster",
+  "grade": "4th-5th Grade",
+  "lexile": "1000L",
+  "arLevel": "6.7",
+  "totalQuestions": 40,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character of The Phantom Tollbooth?",
+          "choices": [
+            "Milo",
+            "Tock",
+            "The Humbug",
+            "Rhyme"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does Milo receive that begins his adventure?",
+          "choices": [
+            "A book of riddles",
+            "A mysterious tollbooth",
+            "A golden key",
+            "A talking dog"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is unusual about Tock, Milo’s companion?",
+          "choices": [
+            "He has a clock in his body",
+            "He can fly",
+            "He speaks in rhymes",
+            "He changes colors"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who joins Milo and Tock on their journey?",
+          "choices": [
+            "The Humbug",
+            "The Mathemagician",
+            "The Spelling Bee",
+            "The Senses Taker"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What two princesses are missing in the story?",
+          "choices": [
+            "Rhyme and Reason",
+            "Hope and Truth",
+            "Wisdom and Wit",
+            "Time and Tide"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Where does Milo first go after entering the tollbooth?",
+          "choices": [
+            "The Doldrums",
+            "Digitopolis",
+            "Dictionopolis",
+            "The Mountains of Ignorance"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who rules Dictionopolis?",
+          "choices": [
+            "King Azaz the Unabridged",
+            "The Mathemagician",
+            "The Humbug",
+            "Tock"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Who rules Digitopolis?",
+          "choices": [
+            "King Azaz",
+            "The Mathemagician",
+            "The Humbug",
+            "The Senses Taker"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What land do Milo and his friends travel through where nothing happens?",
+          "choices": [
+            "The Mountains of Ignorance",
+            "The Castle in the Air",
+            "The Doldrums",
+            "The Valley of Sound"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Milo’s main quest in the story?",
+          "choices": [
+            "To rescue the princesses Rhyme and Reason",
+            "To defeat the Mathemagician",
+            "To learn mathematics",
+            "To become king"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What theme is represented by Milo’s boredom at the beginning of the story?",
+          "choices": [
+            "The dangers of curiosity",
+            "The struggle of wealth",
+            "The importance of imagination and curiosity",
+            "The joy of laziness"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What lesson does Milo learn in Dictionopolis?",
+          "choices": [
+            "That words are powerful and must be used carefully",
+            "That numbers are unimportant",
+            "That silence is better than speech",
+            "That words have no meaning"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Milo learn in Digitopolis?",
+          "choices": [
+            "That numbers are just as important as words",
+            "That numbers are meaningless",
+            "That words are better than numbers",
+            "That numbers create boredom"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the conflict between King Azaz and the Mathemagician symbolize?",
+          "choices": [
+            "The struggle between wealth and poverty",
+            "The balance and importance of words and numbers",
+            "The fight between good and evil",
+            "The value of silence"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why do the princesses Rhyme and Reason matter to the Kingdom of Wisdom?",
+          "choices": [
+            "They bring balance, wisdom, and harmony to all decisions",
+            "They guard the treasure",
+            "They punish wrongdoers",
+            "They control the weather"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the meaning behind the land of the Doldrums?",
+          "choices": [
+            "It shows what happens when people stop thinking and being curious",
+            "It represents wealth",
+            "It represents joy",
+            "It shows the power of numbers"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is represented by the Valley of Sound?",
+          "choices": [
+            "The importance of speech and expression",
+            "The danger of numbers",
+            "The joy of silence",
+            "The futility of travel"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Milo chosen for the quest to rescue Rhyme and Reason?",
+          "choices": [
+            "Because he is young and curious, and his growth mirrors the kingdom’s hope",
+            "Because he is rich",
+            "Because he is a king",
+            "Because he already knows everything"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is shown in Milo’s rescue of Rhyme and Reason?",
+          "choices": [
+            "That wisdom and understanding are necessary for harmony",
+            "That numbers defeat words",
+            "That kings are always right",
+            "That imagination is useless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Milo learn by the end of the book?",
+          "choices": [
+            "That life is full of interesting things to learn and discover if you are curious",
+            "That boredom is permanent",
+            "That words are meaningless",
+            "That numbers are useless"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "Why is Milo’s journey important for his character?",
+          "choices": [
+            "It changes him from being bored and uninterested to curious and eager to learn",
+            "It makes him rich",
+            "It makes him king",
+            "It shows he dislikes words"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the significance of Tock’s clock?",
+          "choices": [
+            "It reminds Milo of the value of time and not to waste it",
+            "It shows Tock is magical",
+            "It annoys the Humbug",
+            "It represents boredom"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the Humbug included in Milo’s journey?",
+          "choices": [
+            "To provide comic relief and also show flaws like arrogance and cowardice",
+            "To teach numbers",
+            "To defeat the Mathemagician",
+            "To guard the princesses"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why do Milo and Tock free the Soundkeeper’s vault of sounds?",
+          "choices": [
+            "To show the importance of expression and the dangers of suppressing voices",
+            "To get rich",
+            "To punish the Humbug",
+            "To rescue the princesses"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson is taught through the Mountains of Ignorance?",
+          "choices": [
+            "That ignorance and fear must be overcome by knowledge and bravery",
+            "That travel is useless",
+            "That kings are always right",
+            "That numbers are meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is the return of Rhyme and Reason significant?",
+          "choices": [
+            "Because it restores harmony and balance to the Kingdom of Wisdom",
+            "Because they punish the Mathemagician",
+            "Because they make Milo king",
+            "Because they destroy the Doldrums"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does Milo’s attitude toward life change after the journey?",
+          "choices": [
+            "He sees the world as full of possibilities and no longer feels bored",
+            "He dislikes learning",
+            "He avoids responsibility",
+            "He wants to return to the Doldrums"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include so many puns and wordplay in the story?",
+          "choices": [
+            "To entertain readers while showing the richness of language and thought",
+            "To confuse readers",
+            "To make the story longer",
+            "To discourage reading"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson does Milo learn about time from Tock?",
+          "choices": [
+            "That time is valuable and should be used wisely",
+            "That time is endless",
+            "That time doesn’t matter",
+            "That clocks are meaningless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is it important that Milo finds the world outside his window interesting at the end?",
+          "choices": [
+            "Because it shows his growth and appreciation for learning and curiosity in everyday life",
+            "Because he dislikes travel",
+            "Because he wants to escape again",
+            "Because he dislikes words"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why did Norton Juster likely write The Phantom Tollbooth?",
+          "choices": [
+            "To inspire curiosity, imagination, and a love for learning in children",
+            "To teach only numbers",
+            "To discourage reading",
+            "To criticize kings"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the author want readers to understand about boredom?",
+          "choices": [
+            "That boredom comes from not engaging with the world’s possibilities",
+            "That boredom is permanent",
+            "That boredom is useful",
+            "That boredom is always fun"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author make children the heroes of the story?",
+          "choices": [
+            "To show that curiosity and imagination in children can lead to wisdom and growth",
+            "To criticize adults",
+            "To make the story shorter",
+            "To avoid complex themes"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is humor and wordplay essential to the novel?",
+          "choices": [
+            "Because it makes learning enjoyable and emphasizes the richness of language",
+            "To confuse readers",
+            "To make Milo seem silly",
+            "To hide serious messages"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What message does the author convey through Milo’s transformation?",
+          "choices": [
+            "That anyone can find joy and meaning in life by being curious and engaged",
+            "That boredom is better",
+            "That imagination is useless",
+            "That numbers solve everything"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author emphasize the importance of Rhyme and Reason?",
+          "choices": [
+            "To show that wisdom and balance are vital for a society to thrive",
+            "To criticize kings",
+            "To highlight numbers only",
+            "To make the story longer"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What lesson about learning is reinforced throughout the novel?",
+          "choices": [
+            "That learning can be fun, imaginative, and rewarding",
+            "That learning is boring",
+            "That learning is only for adults",
+            "That learning is useless"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the story end with Milo’s world unchanged but his view different?",
+          "choices": [
+            "To show that the greatest changes come from within, in how we see the world",
+            "To make the ending sad",
+            "To avoid responsibility",
+            "To criticize adults"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the author want readers to realize about imagination?",
+          "choices": [
+            "That imagination opens doors to learning and possibilities",
+            "That imagination is dangerous",
+            "That imagination is useless",
+            "That imagination causes boredom"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the overall message of The Phantom Tollbooth?",
+          "choices": [
+            "That curiosity, imagination, and wisdom bring meaning and joy to life",
+            "That boredom is permanent",
+            "That numbers and words are meaningless",
+            "That travel is pointless"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

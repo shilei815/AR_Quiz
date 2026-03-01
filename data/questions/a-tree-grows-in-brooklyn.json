@@ -1,0 +1,630 @@
+{
+  "title": "A Tree Grows in Brooklyn",
+  "author": "Betty Smith",
+  "grade": "6th-7th Grade",
+  "lexile": "810L",
+  "arLevel": "5.8",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who is the main character whose childhood and coming-of-age the novel follows?",
+          "choices": [
+            "Sissy Rommely",
+            "Katie Nolan",
+            "Flossie Finucane",
+            "Francie Nolan"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "In what borough of New York City does the Nolan family live?",
+          "choices": [
+            "The Bronx",
+            "Brooklyn",
+            "Manhattan",
+            "Queens"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the name of Francie’s younger brother?",
+          "choices": [
+            "Joey Nolan",
+            "Mickey Nolan",
+            "Eddie Nolan",
+            "Neeley Nolan"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is Francie’s mother’s first name?",
+          "choices": [
+            "Margy",
+            "Joanna",
+            "Katie",
+            "Eileen"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is Francie’s father’s first name?",
+          "choices": [
+            "Patrick",
+            "Thomas",
+            "Michael",
+            "Johnny"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which habit is Francie especially known for early in the book?",
+          "choices": [
+            "Training pigeons to deliver messages",
+            "Playing violin on street corners",
+            "Selling newspapers at the ferry station",
+            "Collecting library books and reading widely"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Katie Nolan do to help support the family?",
+          "choices": [
+            "She teaches at the neighborhood school",
+            "She runs a bakery out of their apartment",
+            "She works as a cleaning woman and takes on steady jobs",
+            "She owns a small grocery store"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is one reason the family’s money is often uncertain?",
+          "choices": [
+            "They keep moving to different cities each month",
+            "Neeley spends all their savings on toys",
+            "Johnny’s work is irregular and he struggles with drinking",
+            "Katie refuses to work outside the home"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Where does Francie often go for books, even when the family has little money?",
+          "choices": [
+            "The public library",
+            "A bookstore on Fifth Avenue",
+            "A private school library",
+            "A newspaper office"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Which family member is known for strong opinions about respectability and manners and is connected to the Rommely side?",
+          "choices": [
+            "Aunt Ro",
+            "Grandma Rommely",
+            "Aunt Sissy",
+            "Aunt Evy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the Nolan family’s last name?",
+          "choices": [
+            "Finucane",
+            "Rommely",
+            "O’Connor",
+            "Nolan"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Francie sometimes do with junk and small items she finds around the neighborhood?",
+          "choices": [
+            "She hides items so her brother cannot find them",
+            "She sells everything only to buy candy",
+            "She throws everything away immediately",
+            "She collects them and imagines stories, often saving small treasures"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Which school-related challenge does Francie face?",
+          "choices": [
+            "She is placed in a class far above her age",
+            "She refuses to learn to read at all",
+            "She is sometimes judged for being poor and for how she speaks or dresses",
+            "She is expelled for fighting every week"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is a major dream Francie holds onto throughout her childhood?",
+          "choices": [
+            "To move to California and work on ranches",
+            "To become the mayor of Brooklyn",
+            "To become a professional boxer",
+            "To become educated and build a better life through learning"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the title’s “tree” most directly refer to in the setting of the story?",
+          "choices": [
+            "A tough tree growing in the courtyard/tenement area, surviving in harsh conditions",
+            "A Christmas tree in the Nolan apartment",
+            "A tree Francie plants on a farm",
+            "An apple orchard outside the city"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "What does the tree growing in Brooklyn most strongly symbolize in the novel?",
+          "choices": [
+            "The importance of having perfect manners",
+            "The ability to endure and grow despite hardship",
+            "The belief that city life is always easy",
+            "The idea that money solves all problems"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Katie often push Francie hard in school and at home?",
+          "choices": [
+            "She wants Francie to become famous quickly",
+            "She thinks school is a waste and wants to prove it",
+            "She dislikes Francie and prefers Neeley only",
+            "She believes education is the surest path out of poverty, even if it requires strict discipline"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does Francie’s love of reading shape her response to poverty?",
+          "choices": [
+            "Reading makes her ignore her family completely",
+            "Reading causes her to stop caring about learning",
+            "Books give her imagination and hope, helping her make meaning when life feels unfair",
+            "Books teach her to lie to everyone"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Johnny Nolan both loved and feared within the family?",
+          "choices": [
+            "He is absent and never returns home",
+            "He is wealthy and uses money to control people",
+            "He is strict and never shows affection, so everyone avoids him",
+            "He is charming and affectionate, but his drinking and instability create real risk and disappointment"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What theme is developed through Francie noticing beauty in ordinary or difficult places?",
+          "choices": [
+            "Hope and resilience—finding light even when circumstances are harsh",
+            "Revenge against people who are different",
+            "The idea that rules do not matter",
+            "The belief that feelings should always be hidden"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do the Rommely relatives help develop one of the novel’s main ideas?",
+          "choices": [
+            "They show different survival strategies and values within poverty, especially pride, love, and independence",
+            "They show that only rich relatives matter",
+            "They represent the legal system of the neighborhood",
+            "They prove that family should be avoided"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the novel suggest about respectability and appearances in the neighborhood?",
+          "choices": [
+            "They can protect dignity, but they can also hide suffering and pressure people to pretend",
+            "They are more important than safety and health",
+            "They always guarantee happiness",
+            "They never matter to anyone"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Francie’s perspective as a child important to the story’s themes?",
+          "choices": [
+            "A child narrator prevents serious topics from appearing",
+            "It allows the story to ignore family relationships",
+            "It makes the book a mystery about criminals",
+            "Her honest observations reveal how unfairness and kindness can exist side by side, and her growth shows learning to understand complexity"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Katie’s different treatment of Francie and Neeley most strongly highlight?",
+          "choices": [
+            "That Francie does not love her family",
+            "That the family is not actually poor",
+            "How parents’ fears and hopes can shape children differently, even within the same family",
+            "That Neeley is always more intelligent than Francie"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "When Francie keeps returning to the library, what broader idea is reinforced?",
+          "choices": [
+            "Books are only for wealthy people",
+            "Access to learning and stories can be a lifeline and a form of freedom",
+            "Libraries are dangerous places for children",
+            "Reading is less important than luck"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the novel suggest about community life in the tenements?",
+          "choices": [
+            "Everyone is isolated and never speaks to each other",
+            "Community life has no influence on families",
+            "It can be harsh and judgmental, but it also includes solidarity, humor, and shared survival",
+            "People are always kind and never gossip"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is the story’s setting in early-1900s Brooklyn significant to its themes?",
+          "choices": [
+            "It removes the need for family support",
+            "It proves that city life is identical to farm life",
+            "It shows a world with no poverty at all",
+            "It reflects immigrant struggles, class barriers, and limited opportunities, making perseverance and education especially meaningful"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Francie’s habit of carefully observing adults reveal about growing up?",
+          "choices": [
+            "Growing up means never questioning adults",
+            "Adults always behave consistently",
+            "Children learn by watching contradictions—how people can be generous, cruel, brave, and weak at the same time",
+            "Children should not notice adult behavior"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which statement best captures a central theme of the novel?",
+          "choices": [
+            "The past should always be forgotten completely",
+            "Luck determines everything and effort is useless",
+            "A person can grow strong and compassionate even when life is unfair, especially through family love and education",
+            "People should avoid relationships to stay safe"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the “tree” image connect to Francie’s life specifically?",
+          "choices": [
+            "Like the tree, she learns to keep reaching for growth despite poor soil, setbacks, and limited resources",
+            "She hates the tree and wants to cut it down",
+            "She believes the tree is magical and grants wishes instantly",
+            "She plans to move the tree to a different city"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Betty Smith use detailed descriptions of everyday routines (shopping, school, chores) to strengthen the novel?",
+          "choices": [
+            "They are included only to teach cooking skills",
+            "They make the setting feel real and show how poverty shapes daily choices, not just big events",
+            "They prove that the family is secretly wealthy",
+            "They distract readers so nothing serious happens"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Katie insist on particular standards (cleanliness, manners, schooling) even when money is scarce?",
+          "choices": [
+            "She sees dignity and discipline as a shield against hardship and judgment",
+            "She is trying to punish her children",
+            "She believes rules are more important than love",
+            "She wants to impress rich people at parties"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What role does Johnny Nolan’s storytelling and charm play in Francie’s development?",
+          "choices": [
+            "It gives her warmth and imagination, but it also creates painful contrasts when his responsibilities are unmet",
+            "It teaches her to hate books and music",
+            "It convinces her to leave school forever",
+            "It prevents her from forming any friendships"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel portray the relationship between poverty and opportunity?",
+          "choices": [
+            "Opportunity is guaranteed to everyone equally",
+            "Money never affects anyone’s future",
+            "Poverty limits choices and creates constant pressure, but small openings—like education—can still change a life over time",
+            "Poverty automatically makes people dishonest"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Francie sometimes embarrassed by her neighborhood and family situation?",
+          "choices": [
+            "She thinks Brooklyn is the richest place on earth",
+            "She does not like being around any people at all",
+            "She senses how social class affects how others judge her, and she wants belonging without shame",
+            "She dislikes learning and wants to quit school"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How do Francie’s observations of adult conversations create dramatic irony?",
+          "choices": [
+            "They prevent readers from understanding anything",
+            "They turn the novel into a fantasy story",
+            "They make the adults appear perfect and flawless",
+            "Readers often understand the seriousness of issues (money, illness, addiction) before Francie fully does"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the contrast between Francie’s imagination and her real environment accomplish?",
+          "choices": [
+            "It proves that imagination is harmful and should be avoided",
+            "It highlights resilience: imagination becomes a coping tool while reality demands practical strength",
+            "It shows that reality never matters to her",
+            "It removes all conflict from the story"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel complicate the idea of “good” and “bad” people?",
+          "choices": [
+            "It shows characters with mixed traits—kindness and cruelty, strength and weakness—making moral judgment more complex",
+            "It suggests that only children can be kind",
+            "It labels every character as purely evil or purely good",
+            "It argues that morals are unimportant"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why is Francie’s relationship with her brother important to her growth?",
+          "choices": [
+            "It exists only so the story can include fights",
+            "It provides companionship and loyalty, and their differences reveal multiple ways children respond to hardship",
+            "It is unimportant and disappears quickly",
+            "It prevents Francie from going to school"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does the novel show about the cost of pride in a struggling family?",
+          "choices": [
+            "Pride is never mentioned in the story",
+            "Pride always leads to instant success",
+            "Pride eliminates all conflict in families",
+            "Pride can preserve dignity, but it can also keep people from asking for help or admitting need"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "How does education function as both a hope and a conflict in Francie’s life?",
+          "choices": [
+            "It removes her need for family support",
+            "It makes her dislike reading and writing",
+            "It offers a path forward, but it also exposes her to judgment, differences in class, and painful awareness of inequality",
+            "It forces her family to move away from Brooklyn"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Which choice best describes how setting influences character in the novel?",
+          "choices": [
+            "Brooklyn provides endless wealth and comfort to everyone",
+            "The setting has no effect; characters would be the same anywhere",
+            "The crowded tenements and street life shape the Nolans’ resourcefulness, caution, and dreams",
+            "The setting prevents anyone from feeling emotions"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the novel use small moments of kindness to balance its harsh realities?",
+          "choices": [
+            "Kindness always solves every problem immediately",
+            "Kindness never appears in the story at all",
+            "Kindness is shown only by wealthy strangers",
+            "Kindness appears as brief but meaningful relief, showing that compassion can exist even in difficult communities"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does Francie’s coming-of-age feel gradual rather than sudden?",
+          "choices": [
+            "She learns only through formal tests at school",
+            "Her maturity grows through many small lessons—loss, responsibility, observation, and persistence—accumulated over time",
+            "She never changes across the entire novel",
+            "She becomes an adult overnight after one event"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What deeper idea is emphasized by the recurring presence of the tree in a harsh courtyard?",
+          "choices": [
+            "Nature always provides easy comfort",
+            "Life persists; growth can happen in unfriendly conditions when something keeps reaching for light",
+            "Trees are more important than people",
+            "The neighborhood is perfect and needs no change"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might the author choose to tell Francie’s story with a strong focus on sensory detail and everyday scenes?",
+          "choices": [
+            "To turn the novel into a travel guide for tourists",
+            "To immerse readers in the lived experience of poverty and childhood so the themes feel earned and personal",
+            "To keep the plot from moving forward at all",
+            "To avoid developing the characters"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is a likely purpose of portraying Johnny Nolan as lovable but unreliable?",
+          "choices": [
+            "To show that mistakes never have consequences",
+            "To prove that all fathers are the same",
+            "To suggest that families do not matter",
+            "To explore how a child can deeply love a flawed parent and how charm does not erase responsibility"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the author include multiple generations and extended family members (like the Rommelys)?",
+          "choices": [
+            "To confuse the reader with extra names",
+            "To replace the main characters halfway through",
+            "To show how family history, culture, and different values shape survival and identity",
+            "To focus only on family gossip"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the author most likely aiming to show by including both joyful and painful moments in Francie’s childhood?",
+          "choices": [
+            "That suffering is entertaining to watch",
+            "That childhood is complex—wonder and hardship can exist together, shaping who a person becomes",
+            "That pain should never be discussed",
+            "That joy only belongs to rich families"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why might the author emphasize Francie’s reading life and library visits?",
+          "choices": [
+            "To argue that books are better than people",
+            "To show that libraries are dangerous",
+            "To suggest that school is unnecessary",
+            "To highlight education and imagination as tools for self-improvement and survival"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What purpose does the title most likely serve beyond describing a setting detail?",
+          "choices": [
+            "It promises a mystery about a missing tree",
+            "It suggests the story is about gardening lessons",
+            "It implies the plot is mainly about cutting down trees",
+            "It introduces a central symbol of persistence and growth, preparing readers to see Francie’s resilience reflected in the tree"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the author portray the neighborhood as both supportive and judgmental?",
+          "choices": [
+            "To claim that communities are always perfect",
+            "To make the setting feel unreal and dreamlike",
+            "To argue that neighbors never influence families",
+            "To show the realism of community life: people can help one another while also enforcing harsh social expectations"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is one likely reason the novel is structured as a series of episodes rather than a single fast-moving plot?",
+          "choices": [
+            "It mirrors how memory and childhood work—growth comes from many moments, not just one turning point",
+            "It is designed to hide the main character",
+            "The novel is meant to be read out of order only",
+            "The author forgot to connect the chapters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why might the author include contrasting parenting approaches and values within the same family world?",
+          "choices": [
+            "To examine how different beliefs about dignity, discipline, and love affect children’s choices and confidence",
+            "To avoid any emotional scenes",
+            "To show that children never notice adults",
+            "To prove that only one parenting style is correct"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the author’s portrayal of poverty avoid making the story one-dimensional?",
+          "choices": [
+            "By turning poverty into a magical adventure",
+            "By showing humor, pride, love, and ambition alongside hunger and stress, the novel presents a full human experience",
+            "By ignoring the effects of money entirely",
+            "By focusing only on sadness in every chapter"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why is Francie’s voice (and perspective) essential to the author’s purpose?",
+          "choices": [
+            "It allows readers to experience the world with curiosity and honesty, making social issues feel personal rather than abstract",
+            "It makes the novel only about adults",
+            "It keeps the reader from understanding any themes",
+            "It removes emotion from the story"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is a likely purpose of including the theme of education as a long-term effort rather than an instant solution?",
+          "choices": [
+            "To show that change is possible but gradual, requiring persistence, opportunity, and support",
+            "To argue that school fixes everything immediately",
+            "To suggest learning is unimportant",
+            "To show that only luck matters"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author include scenes that show class differences in small interactions (clothing, speech, manners)?",
+          "choices": [
+            "To teach fashion design skills",
+            "To prove that manners are the only theme of the book",
+            "To show that class differences do not exist",
+            "To illustrate how social hierarchy operates quietly in daily life and shapes how children see themselves"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the author most likely encouraging readers to feel toward Francie and her family?",
+          "choices": [
+            "Indifference because the characters are unrealistic",
+            "Suspicion that the family is lying about everything",
+            "Anger at Francie for being poor",
+            "Empathy and respect for their struggle, along with awareness of how society shapes opportunity"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Overall, what message is most consistent with the author’s purpose in the novel?",
+          "choices": [
+            "Growing up means becoming emotionally numb",
+            "A person can be shaped by hardship and still grow toward dignity, learning, and hope through family bonds and determination",
+            "People should never depend on education or community",
+            "Success comes only from being born wealthy"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "title": "The Book Thief",
+  "author": "Markus Zusak",
+  "grade": "6th-7th Grade",
+  "lexile": "",
+  "arLevel": "",
+  "totalQuestions": 60,
+  "sections": [
+    {
+      "title": "Fact Recall",
+      "questions": [
+        {
+          "text": "Who narrates most of the novel The Book Thief?",
+          "choices": [
+            "Death",
+            "Rudy Steiner",
+            "Hans Hubermann",
+            "Liesel Meminger"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of the girl who becomes the “book thief”?",
+          "choices": [
+            "Liesel Meminger",
+            "Trudy Steiner",
+            "Rosa Hubermann",
+            "Ilsa Hermann"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "In what country is the story primarily set?",
+          "choices": [
+            "Austria",
+            "Poland",
+            "France",
+            "Germany"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the name of the town near Munich where Liesel lives for much of the book?",
+          "choices": [
+            "Dresden",
+            "Berlin",
+            "Molching",
+            "Hamburg"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What street does Liesel live on with her foster parents?",
+          "choices": [
+            "River Lane",
+            "Victory Road",
+            "Himmel Street",
+            "Linden Street"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who are Liesel’s foster parents?",
+          "choices": [
+            "Alex and Marta Steiner",
+            "Walter and Ilsa Hermann",
+            "Hans and Rosa Hubermann",
+            "Franz and Greta Diller"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What instrument is Hans Hubermann known for playing?",
+          "choices": [
+            "Accordion",
+            "Trumpet",
+            "Violin",
+            "Piano"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the name of Liesel’s best friend who loves running and calls her “Saumensch” at times?",
+          "choices": [
+            "Tommy Müller",
+            "Rudy Steiner",
+            "Max Vandenburg",
+            "Franz Deutscher"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the first book Liesel steals (or takes) early in the story?",
+          "choices": [
+            "The Shoulder Shrug",
+            "The Whistler",
+            "Mein Kampf",
+            "The Gravedigger’s Handbook"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Where does the Hubermann family hide Max Vandenburg?",
+          "choices": [
+            "In the mayor’s attic",
+            "In a shed behind the house",
+            "In their basement",
+            "In the school building"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Who is the mayor’s wife who becomes important to Liesel’s love of reading?",
+          "choices": [
+            "Ilsa Hermann",
+            "Trudy Müller",
+            "Rosa Hubermann",
+            "Paula Steiner"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What event leads to a public fire and a book-burning in Molching?",
+          "choices": [
+            "A church ceremony",
+            "A wedding feast",
+            "A Nazi celebration and propaganda event",
+            "A harvest festival"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Liesel often do for Ilsa Hermann in exchange for access to books?",
+          "choices": [
+            "Bring food from the market",
+            "Deliver and collect the laundry",
+            "Write letters to the mayor",
+            "Teach her how to read aloud"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What is the Jewish man’s name that Liesel’s family shelters?",
+          "choices": [
+            "Walter Hermann",
+            "Max Vandenburg",
+            "Otto Steiner",
+            "Erik Vandenburg"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What happens to Himmel Street near the end of the novel?",
+          "choices": [
+            "It is bombed during an air raid",
+            "It burns in a huge accidental fire",
+            "It is flooded by a river",
+            "It is evacuated because of a plague"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Inference & Theme",
+      "questions": [
+        {
+          "text": "Why is Death an effective narrator for this story?",
+          "choices": [
+            "Death is a comedic character who makes the plot lighthearted",
+            "Death is Liesel’s imaginary friend and only appears in dreams",
+            "Death is a Nazi officer who explains government rules",
+            "Death can observe many lives and highlight the meaning of human suffering and compassion"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does Liesel’s book stealing most strongly symbolize over time?",
+          "choices": [
+            "A plan to impress the Nazi Party leaders",
+            "A desire to become wealthy by selling books",
+            "Her hunger for words and a way to claim power in a world trying to silence people",
+            "A way to avoid schoolwork and responsibility"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does Hans Hubermann’s kindness shape the novel’s message?",
+          "choices": [
+            "It suggests that kindness is only possible for rich families",
+            "It shows that ordinary people can choose decency even when fear and propaganda pressure them",
+            "It shows that rules should always be broken without thinking",
+            "It proves that kindness always prevents tragedy"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Rudy’s repeated request for a kiss matter thematically?",
+          "choices": [
+            "It reflects innocence and hope, even as war and violence close in around the children",
+            "It shows that romance is the main plot of the novel",
+            "It proves Rudy does not value friendship",
+            "It is meant to make Liesel look selfish only"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What theme is emphasized by the friendship between Liesel and Max?",
+          "choices": [
+            "Words and stories can sustain people and create human connection even in hiding and danger",
+            "Friendship is impossible during wartime",
+            "Only family relationships matter",
+            "Hope comes only from military victory"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the setting of Nazi Germany add to the story’s themes about words?",
+          "choices": [
+            "It shows that reading is always safe and encouraged",
+            "It suggests that only soldiers influence society",
+            "It proves that books are unimportant in history",
+            "It shows how language can be used for propaganda and control, but also for comfort and resistance"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Liesel’s relationship with Rosa important to her growth?",
+          "choices": [
+            "Rosa forces Liesel to steal books for money",
+            "Rosa trains Liesel to become a Nazi leader",
+            "Rosa never changes and stays purely cruel",
+            "Rosa’s tough love and hidden care teach Liesel what real family can look like under stress"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What does the recurring image of the accordion suggest about Hans?",
+          "choices": [
+            "It is a clue that Hans is secretly wealthy",
+            "It represents violence and destruction",
+            "It represents memory, comfort, and the way music can hold a family together",
+            "It symbolizes Hans’s desire to escape to another country"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the novel spend time on small, everyday moments (snowmen, soccer, reading)?",
+          "choices": [
+            "They make the characters human and show how people search for normal life during catastrophe",
+            "They are included only to delay the plot",
+            "They suggest the war is not serious",
+            "They replace the need for any conflict"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the frequent danger of being discovered reveal about courage?",
+          "choices": [
+            "Courage can be quiet and daily—choosing to help, hide, or speak carefully despite fear",
+            "Courage requires public speeches and medals",
+            "Courage is always loud and violent",
+            "Courage is only possible for adults"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the novel portray the power of books and stories?",
+          "choices": [
+            "As tools that can heal, connect, and resist cruelty, even when they cannot stop war",
+            "As entertainment with no deeper impact",
+            "As dangerous objects that always cause harm",
+            "As items valuable only for money"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What does the contrast between Nazi slogans and Liesel’s reading experiences show?",
+          "choices": [
+            "Words can be used to manipulate crowds, but they can also build empathy and truth",
+            "Reading makes people weak and confused",
+            "All words are equally meaningless",
+            "Propaganda always fails immediately"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does Liesel feel torn at times between belonging and questioning the Nazis?",
+          "choices": [
+            "Because she wants to become a Nazi leader quickly",
+            "Because she believes the Nazis are always kind",
+            "Because she hates school and blames politics for it",
+            "Because she wants safety and acceptance, but she also sees injustice and the pain it causes"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What central theme is reinforced by the ending’s losses?",
+          "choices": [
+            "Hard work guarantees happiness",
+            "Love and human connection matter deeply, even when life is unfair and fragile",
+            "Family bonds are less important than success",
+            "War has no effect on ordinary people"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Which statement best captures a major theme of The Book Thief?",
+          "choices": [
+            "Words can both destroy and save, and ordinary people still have moral choices in dark times",
+            "History is decided only by powerful leaders",
+            "Children are unaffected by war",
+            "Books have no real power in society"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "title": "Deeper Comprehension",
+      "questions": [
+        {
+          "text": "How does Death’s habit of revealing outcomes early affect the reader?",
+          "choices": [
+            "It removes all emotional impact from the story",
+            "It makes the plot impossible to understand",
+            "It shifts focus from suspense to meaning, making readers watch how and why tragedy happens",
+            "It turns the novel into a mystery to solve"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why is Liesel’s struggle to read at first important to her character arc?",
+          "choices": [
+            "Learning to read becomes a pathway to identity, confidence, and connection with Hans",
+            "It shows school is unnecessary for her",
+            "It proves she is lazy and refuses to learn",
+            "It exists only as a minor detail with no effect"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "What is the narrative effect of mixing humor with devastating events?",
+          "choices": [
+            "It prevents readers from taking the story seriously",
+            "It reflects real life, where warmth and cruelty can exist together, deepening the heartbreak",
+            "It replaces the need for character development",
+            "It is included only to make war seem funny"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the basement function symbolically in the novel?",
+          "choices": [
+            "It is only a storage area with no meaning",
+            "It is both a hiding place of fear and a sheltered space where friendship and stories grow",
+            "It symbolizes the Nazi government’s power",
+            "It represents freedom and endless travel"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Why does Max’s illness and weakness matter to the plot and themes?",
+          "choices": [
+            "It makes the Hubermanns immediately betray him",
+            "It turns the story into a medical drama only",
+            "It increases the danger of discovery and shows the physical cost of hiding and persecution",
+            "It proves Max does not want to survive"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does Hans’s public act of giving bread to a Jewish prisoner reveal?",
+          "choices": [
+            "His compassion is real but risky, showing how even small kindness can bring consequences",
+            "He is secretly trying to get arrested on purpose",
+            "He is following orders from Captain Beatty",
+            "He supports Nazi cruelty and wants attention"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How do the “book thief” episodes change in meaning as Liesel matures?",
+          "choices": [
+            "They show she wants to become a criminal for fun",
+            "They become less important and vanish entirely",
+            "They mainly help her earn money",
+            "They move from impulsive taking to intentional acts tied to grief, resistance, and identity"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why is Ilsa Hermann’s library significant beyond being a place with books?",
+          "choices": [
+            "It is used to store weapons for the war",
+            "It becomes a refuge where Liesel experiences dignity, choice, and the value of words",
+            "It is where Liesel joins the Nazi Party",
+            "It is where Max is hidden"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "What does Rudy’s “Jesse Owens” moment reveal about Nazi ideology and childhood?",
+          "choices": [
+            "Rudy wants to become a famous Nazi athlete",
+            "Children can admire truth and greatness even when propaganda teaches hatred and lies",
+            "Rudy is afraid of running and avoids sports",
+            "Nazi ideology makes all children identical in every way"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "How does the novel show the danger of complicity in an oppressive society?",
+          "choices": [
+            "Everyone secretly resists all the time",
+            "Fear disappears once people read books",
+            "Ordinary routines and silence can support cruelty when people choose comfort over moral action",
+            "Complicity is impossible because only leaders matter"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why are Liesel’s readings to neighbors during air raids important?",
+          "choices": [
+            "They are used to signal planes with secret codes",
+            "They prove that reading stops bombs",
+            "They create brief community and calm, showing words as comfort when death is near",
+            "They are meant to distract guards from the basement"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "How does the character of Rosa challenge stereotypes about love?",
+          "choices": [
+            "She is kind only to strangers, not family",
+            "She changes instantly after one event",
+            "Her harsh exterior hides fierce loyalty, showing love can be protective without being gentle",
+            "She never cares about anyone in the story"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the significance of Liesel writing her own story?",
+          "choices": [
+            "It is done only to earn money from publishers",
+            "It is a trick to fool the Nazis",
+            "It proves she wants to become famous as a child",
+            "It is an act of reclaiming voice—turning survival and memory into testimony"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the novel repeatedly connect words to violence and salvation?",
+          "choices": [
+            "To show language is morally powerful: it can fuel hatred or build empathy and resistance",
+            "To argue words are meaningless compared to weapons",
+            "To suggest people should stop speaking entirely",
+            "To claim books are always dangerous"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "How does the final bombing scene deepen the novel’s central message?",
+          "choices": [
+            "It rewards the characters for good behavior",
+            "It turns the story into a simple adventure ending",
+            "It proves the war was not real and was imagined",
+            "It shows the sudden, unfair reach of war and makes surviving relationships and stories feel even more precious"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "title": "Author's Purpose",
+      "questions": [
+        {
+          "text": "Why might Markus Zusak choose Death as a narrator instead of a human character?",
+          "choices": [
+            "To make Death the main villain to defeat",
+            "To avoid describing historical context",
+            "To offer a wide, reflective view of mortality and to make readers think about what human lives mean",
+            "To turn the story into a horror novel"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is a likely purpose of setting the novel during Nazi Germany and World War II?",
+          "choices": [
+            "To explore how ordinary people live under propaganda, fear, and moral testing",
+            "To show that war is always exciting and glamorous",
+            "To avoid discussing family relationships",
+            "To focus only on military battles"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author emphasize books, stories, and reading throughout the novel?",
+          "choices": [
+            "To claim reading is the only important skill in life",
+            "To argue schools should be closed",
+            "To promote one specific brand of books",
+            "To highlight how words can shape identity and offer resistance, comfort, and connection"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What purpose does the character of Hans Hubermann serve?",
+          "choices": [
+            "He is included only to make Liesel jealous",
+            "He exists mainly to provide comic relief",
+            "He represents the Nazi government’s strongest leader",
+            "He models quiet moral courage and shows how love can be expressed through small daily acts"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the author include Rudy’s humor and games alongside grim events?",
+          "choices": [
+            "To show Rudy is the main hero of the war",
+            "To distract readers from the themes",
+            "To protect the sense of childhood while showing how war intrudes, making tragedy sharper",
+            "To suggest war is not serious"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What is the purpose of portraying Ilsa Hermann as both distant and generous?",
+          "choices": [
+            "To prove rich people are always cruel",
+            "To make Liesel stop reading permanently",
+            "To show grief can isolate people, and compassion can still be offered through shared love of words",
+            "To turn the story into a courtroom drama"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why might the author show different kinds of “stealing” (bread, books, moments of safety)?",
+          "choices": [
+            "To encourage readers to steal in real life",
+            "To argue laws never matter",
+            "To emphasize scarcity and moral complexity—survival sometimes requires taking, but motives matter",
+            "To show theft is always heroic"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "What does the author accomplish by revealing some deaths ahead of time?",
+          "choices": [
+            "He makes the book shorter",
+            "He turns the story into a puzzle to solve",
+            "He removes all emotion from the reader",
+            "He builds dread and reflection, directing attention to choices and meaning rather than surprise"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "Why does the novel focus on ordinary neighbors rather than famous historical leaders?",
+          "choices": [
+            "To claim leaders never influence history",
+            "To avoid any reference to war",
+            "To make the setting feel unimportant",
+            "To show history’s impact on everyday lives and highlight small acts of humanity under pressure"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the author’s likely purpose in including Max’s illustrated stories and drawings?",
+          "choices": [
+            "To provide an art lesson on shading",
+            "To distract from the main plot of book theft",
+            "To show storytelling as survival and to give voice to someone forced into silence",
+            "To prove Max is a professional illustrator for a newspaper"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Why does the author show the Hitler Youth experience through children’s eyes?",
+          "choices": [
+            "To show that school is always safe",
+            "To celebrate the program as purely positive",
+            "To suggest children cannot be influenced by adults",
+            "To reveal how propaganda shapes identity and belonging, especially for young people"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What is the purpose of the recurring idea that words can be both “beautiful” and “dangerous”?",
+          "choices": [
+            "To warn that language can manipulate or heal, depending on how it is used",
+            "To argue that silence is always better",
+            "To claim books are physically hazardous",
+            "To suggest people should stop learning vocabulary"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Why does the author end with Liesel surviving and remembering?",
+          "choices": [
+            "To show that only luck matters in war",
+            "To imply Liesel forgets everything quickly",
+            "To create a cheerful ending with no sadness",
+            "To emphasize testimony and memory—survival carries responsibility to tell and honor the lost"
+          ],
+          "correct": 3
+        },
+        {
+          "text": "What message does the novel offer about courage?",
+          "choices": [
+            "Courage belongs only to soldiers",
+            "Courage requires winning fights in public",
+            "Courage can be small, private, and persistent—helping, reading, hiding, and caring despite fear",
+            "Courage means never feeling afraid"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Overall, what is the author’s main purpose in The Book Thief?",
+          "choices": [
+            "To argue that books are unimportant compared to action",
+            "To explore how words, love, and moral choices matter in dark times, and to show how stories preserve humanity",
+            "To write a simple mystery about missing books",
+            "To provide a detailed military history of World War II"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}
